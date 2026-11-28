@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-11-28T08:26:59.161Z",
-  "entryCount": 40,
+  "updatedAt": "2026-11-28T18:21:11.845Z",
+  "entryCount": 41,
   "entries": {
     "757310": {
       "rank": 43,
@@ -52,6 +52,13 @@
       "name": "Aquamarine: Explorer's Edition",
       "releaseDate": "2022-01-20",
       "source": "historical"
+    },
+    "1420310": {
+      "rank": 5394,
+      "estimate": "<7k",
+      "name": "Quiet Rehabilitation",
+      "releaseDate": "2026-11-28",
+      "source": "tracked"
     },
     "1526430": {
       "rank": 1269,
