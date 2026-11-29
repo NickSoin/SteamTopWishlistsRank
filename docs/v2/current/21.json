@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "current",
-  "updatedAt": "2026-11-28T18:21:11.845Z",
-  "entryCount": 21,
+  "updatedAt": "2026-11-29T01:30:31.626Z",
+  "entryCount": 22,
   "entries": {
     "719160": {
       "rank": 3764,
@@ -15,12 +15,12 @@
       "name": "Lost Railway"
     },
     "1988350": {
-      "rank": 1802,
+      "rank": 1806,
       "estimate": "15k+",
       "name": "Driven Affairs"
     },
     "2233390": {
-      "rank": 1409,
+      "rank": 1413,
       "estimate": "25k+",
       "name": "Nuclear Sub"
     },
@@ -30,22 +30,22 @@
       "name": "Mainland"
     },
     "2600820": {
-      "rank": 4224,
+      "rank": 4207,
       "estimate": "<7k",
       "name": "The Journey Home"
     },
     "2605900": {
-      "rank": 1624,
+      "rank": 1625,
       "estimate": "15k+",
       "name": "DIGESTED"
     },
     "2686570": {
-      "rank": 889,
+      "rank": 887,
       "estimate": "40k+",
       "name": "Waltz and Jam"
     },
     "2958550": {
-      "rank": 1269,
+      "rank": 1270,
       "estimate": "25k+",
       "name": "Deeper"
     },
@@ -55,32 +55,32 @@
       "name": "KARANEKO"
     },
     "3255610": {
-      "rank": 4726,
+      "rank": 4731,
       "estimate": "<7k",
       "name": "Tower of Silence"
     },
     "3310870": {
-      "rank": 5059,
+      "rank": 5062,
       "estimate": "<7k",
       "name": "DICTOCRACY"
     },
     "3557060": {
-      "rank": 4088,
+      "rank": 4087,
       "estimate": "<7k",
       "name": "Lull: Rest After Crying"
     },
     "3563470": {
-      "rank": 1439,
+      "rank": 1436,
       "estimate": "25k+",
       "name": "RAEV: Kingdom on the Distant Shores"
     },
     "3742990": {
-      "rank": 1020,
+      "rank": 1019,
       "estimate": "25k+",
       "name": "Mimic in the Dungeon"
     },
     "3947120": {
-      "rank": 4445,
+      "rank": 4449,
       "estimate": "<7k",
       "name": "Dead of Darkness 2"
     },
@@ -90,17 +90,17 @@
       "name": "Model Kit Studio"
     },
     "4056250": {
-      "rank": 2962,
+      "rank": 2967,
       "estimate": "7k+",
       "name": "空想森林FANTASY FOREST"
     },
     "4475020": {
-      "rank": 3406,
+      "rank": 3408,
       "estimate": "<7k",
       "name": "Dream Hackers VR"
     },
     "4620600": {
-      "rank": 1633,
+      "rank": 1637,
       "estimate": "15k+",
       "name": "Dynamite Day"
     },
@@ -108,6 +108,11 @@
       "rank": 5038,
       "estimate": "<7k",
       "name": "Alter-Egoism of Apocalypse"
+    },
+    "5372890": {
+      "rank": 5715,
+      "estimate": "<7k",
+      "name": "Amberfall: Village Defense"
     }
   }
 }

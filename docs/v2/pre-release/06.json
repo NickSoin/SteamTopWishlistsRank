@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-11-28T18:21:11.845Z",
-  "entryCount": 40,
+  "updatedAt": "2026-11-29T01:30:31.626Z",
+  "entryCount": 41,
   "entries": {
     "1040200": {
       "rank": 65,
@@ -248,6 +248,13 @@
       "estimate": "15k+",
       "name": "Spy Drops Gaiden",
       "releaseDate": "2026-10-12",
+      "source": "tracked"
+    },
+    "4155330": {
+      "rank": 6632,
+      "estimate": "<7k",
+      "name": "Pulse Citadel",
+      "releaseDate": "2026-11-28",
       "source": "tracked"
     },
     "4223590": {
