@@ -1,31 +1,31 @@
 {
   "schemaVersion": 2,
   "kind": "current",
-  "updatedAt": "2026-11-29T01:30:31.626Z",
-  "entryCount": 16,
+  "updatedAt": "2026-11-29T14:50:58.306Z",
+  "entryCount": 18,
   "entries": {
     "988960": {
-      "rank": 2002,
+      "rank": 2004,
       "estimate": "7k+",
       "name": "Silenced"
     },
     "1043460": {
-      "rank": 2024,
+      "rank": 2028,
       "estimate": "7k+",
       "name": "Anchor"
     },
     "1347230": {
-      "rank": 4384,
+      "rank": 4395,
       "estimate": "<7k",
       "name": "Estranged: Arctic Cold"
     },
     "2098690": {
-      "rank": 2990,
+      "rank": 2989,
       "estimate": "7k+",
       "name": "CALME"
     },
     "2201980": {
-      "rank": 4581,
+      "rank": 4583,
       "estimate": "<7k",
       "name": "Hentai Beach 2"
     },
@@ -35,12 +35,12 @@
       "name": "The Last General"
     },
     "2731290": {
-      "rank": 1960,
+      "rank": 1965,
       "estimate": "15k+",
       "name": "Kanjozoku - Wangan Runners"
     },
     "2791230": {
-      "rank": 2451,
+      "rank": 2454,
       "estimate": "7k+",
       "name": "Path of Ambition: The Sun Rise"
     },
@@ -50,12 +50,12 @@
       "name": "Crazy Taxi: World Tour"
     },
     "3327160": {
-      "rank": 3411,
+      "rank": 3417,
       "estimate": "<7k",
       "name": "Syndicate of Souls"
     },
     "3819700": {
-      "rank": 1122,
+      "rank": 1121,
       "estimate": "25k+",
       "name": "Village 51"
     },
@@ -65,24 +65,34 @@
       "name": "Quiet Express: Cabin 909"
     },
     "4213930": {
-      "rank": 1984,
+      "rank": 1987,
       "estimate": "15k+",
       "name": "Salty Dogs"
     },
     "4247140": {
-      "rank": 948,
+      "rank": 947,
       "estimate": "40k+",
       "name": "Everlasting Summer 2"
     },
     "4461560": {
-      "rank": 4785,
+      "rank": 4782,
       "estimate": "<7k",
       "name": "Remothered: Broken Porcelain Remastered"
     },
     "4933700": {
-      "rank": 4126,
+      "rank": 4133,
       "estimate": "<7k",
       "name": "Wasteland Gunsmith Simulator"
+    },
+    "5576650": {
+      "rank": 5367,
+      "estimate": "<7k",
+      "name": "PAIN(T)"
+    },
+    "5589520": {
+      "rank": 5287,
+      "estimate": "<7k",
+      "name": "50 Trillion Grains Of Sand"
     }
   }
 }
