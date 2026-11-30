@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-11-29T22:20:08.937Z",
-  "entryCount": 44,
+  "updatedAt": "2026-11-30T08:47:20.721Z",
+  "entryCount": 45,
   "entries": {
     "771700": {
       "rank": 1063,
@@ -265,6 +265,13 @@
       "estimate": "<7k",
       "name": "Casino Casualty",
       "releaseDate": "2026-07-16",
+      "source": "tracked"
+    },
+    "4264000": {
+      "rank": 564,
+      "estimate": "40k+",
+      "name": "Orion Blue",
+      "releaseDate": "2026-11-29",
       "source": "tracked"
     },
     "4358310": {

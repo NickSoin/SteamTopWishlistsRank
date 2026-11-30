@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-11-29T22:20:08.937Z",
-  "entryCount": 35,
+  "updatedAt": "2026-11-30T08:47:20.721Z",
+  "entryCount": 36,
   "entries": {
     "894620": {
       "rank": 1864,
@@ -253,6 +253,13 @@
       "estimate": "80k+",
       "name": "Moo Who?",
       "releaseDate": "2026-08-21",
+      "source": "tracked"
+    },
+    "5189950": {
+      "rank": 274,
+      "estimate": "80k+",
+      "name": "Winx Club - Moonlight Quest",
+      "releaseDate": "2026-11-29",
       "source": "tracked"
     }
   }

@@ -1,31 +1,31 @@
 {
   "schemaVersion": 2,
   "kind": "current",
-  "updatedAt": "2026-11-29T22:20:08.937Z",
-  "entryCount": 23,
+  "updatedAt": "2026-11-30T08:47:20.721Z",
+  "entryCount": 25,
   "entries": {
     "1601770": {
-      "rank": 4528,
+      "rank": 4531,
       "estimate": "<7k",
       "name": "RUNNER"
     },
     "1865770": {
-      "rank": 2097,
+      "rank": 2099,
       "estimate": "7k+",
       "name": "Ragnarok V: Returns"
     },
     "1979350": {
-      "rank": 3320,
+      "rank": 3323,
       "estimate": "<7k",
       "name": "Astro World"
     },
     "2073150": {
-      "rank": 1074,
+      "rank": 1069,
       "estimate": "25k+",
       "name": "Eldritch Empathy"
     },
     "2083470": {
-      "rank": 5388,
+      "rank": 5393,
       "estimate": "<7k",
       "name": "UTTER INVERSE"
     },
@@ -35,17 +35,17 @@
       "name": "Police Station Simulator"
     },
     "2190640": {
-      "rank": 4657,
+      "rank": 4658,
       "estimate": "<7k",
       "name": "Cosmic Holidays"
     },
     "2522740": {
-      "rank": 4594,
+      "rank": 4600,
       "estimate": "<7k",
       "name": "HoneySun"
     },
     "2960250": {
-      "rank": 691,
+      "rank": 689,
       "estimate": "40k+",
       "name": "Tempus Triad"
     },
@@ -55,7 +55,7 @@
       "name": "Hawthorn"
     },
     "3131640": {
-      "rank": 373,
+      "rank": 372,
       "estimate": "80k+",
       "name": "Deus Ex Remastered"
     },
@@ -64,23 +64,28 @@
       "estimate": "25k+",
       "name": "Echoes Below"
     },
+    "3320420": {
+      "rank": 5806,
+      "estimate": "<7k",
+      "name": "Resort of Temptation"
+    },
     "3321290": {
-      "rank": 5555,
+      "rank": 5553,
       "estimate": "<7k",
       "name": "Cold Sweat"
     },
     "3603730": {
-      "rank": 4001,
+      "rank": 4004,
       "estimate": "<7k",
       "name": "GCR3 Geoff Crammond"
     },
     "3608090": {
-      "rank": 5633,
+      "rank": 5639,
       "estimate": "<7k",
       "name": "Ultimate Lemon Basket"
     },
     "3619580": {
-      "rank": 1295,
+      "rank": 1296,
       "estimate": "25k+",
       "name": "The Apocalypse"
     },
@@ -90,34 +95,39 @@
       "name": "PANGIT"
     },
     "3856200": {
-      "rank": 5688,
+      "rank": 5689,
       "estimate": "<7k",
       "name": "SOKO 1977: Anti-Terror Task Force"
     },
     "4225360": {
-      "rank": 2733,
+      "rank": 2732,
       "estimate": "7k+",
       "name": "RGB: EXECUTION"
     },
     "4301840": {
-      "rank": 5494,
+      "rank": 5493,
       "estimate": "<7k",
       "name": "Operation Together VR"
     },
     "4572170": {
-      "rank": 4573,
+      "rank": 4575,
       "estimate": "<7k",
       "name": "Infinity Bounce"
     },
     "4810160": {
-      "rank": 2625,
+      "rank": 2616,
       "estimate": "7k+",
       "name": "DABA Land of Water Scar"
     },
     "5210800": {
-      "rank": 3291,
+      "rank": 3292,
       "estimate": "<7k",
       "name": "SYSTEM INTRUDER"
+    },
+    "5538810": {
+      "rank": 5264,
+      "estimate": "<7k",
+      "name": "Drain It All"
     }
   }
 }

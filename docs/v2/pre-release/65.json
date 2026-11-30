@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-11-29T22:20:08.937Z",
-  "entryCount": 45,
+  "updatedAt": "2026-11-30T08:47:20.721Z",
+  "entryCount": 46,
   "entries": {
     "301280": {
       "rank": 574,
@@ -277,6 +277,13 @@
       "estimate": "<7k",
       "name": "Airport Manager Simulator 2026",
       "releaseDate": "2026-08-12",
+      "source": "tracked"
+    },
+    "4416070": {
+      "rank": 4376,
+      "estimate": "<7k",
+      "name": "Naishitai: The parts I'm missing.",
+      "releaseDate": "2026-11-29",
       "source": "tracked"
     },
     "4423580": {
