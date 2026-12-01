@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-11-30T23:48:25.660Z",
-  "entryCount": 32,
+  "updatedAt": "2026-12-01T16:34:14.633Z",
+  "entryCount": 33,
   "entries": {
     "883230": {
       "rank": 1500,
@@ -179,6 +179,13 @@
       "estimate": "40k+",
       "name": "AURA 2: Lust of the Gods",
       "releaseDate": "2026-10-30",
+      "source": "tracked"
+    },
+    "3856480": {
+      "rank": 5761,
+      "estimate": "<7k",
+      "name": "Soulcery: Deck of Shadows",
+      "releaseDate": "2026-11-30",
       "source": "tracked"
     },
     "4178790": {

@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-11-30T23:48:25.660Z",
-  "entryCount": 49,
+  "updatedAt": "2026-12-01T16:34:14.633Z",
+  "entryCount": 50,
   "entries": {
     "774791": {
       "rank": 539,
@@ -219,6 +219,13 @@
       "estimate": "<7k",
       "name": "Hunter: The Reckoning — Day For Night",
       "releaseDate": "2026-09-17",
+      "source": "tracked"
+    },
+    "3161310": {
+      "rank": 35,
+      "estimate": "600k+",
+      "name": "Hela: of Mice & Magic",
+      "releaseDate": "2026-12-01",
       "source": "tracked"
     },
     "3195300": {

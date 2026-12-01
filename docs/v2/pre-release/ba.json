@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-11-30T23:48:25.660Z",
-  "entryCount": 36,
+  "updatedAt": "2026-12-01T16:34:14.633Z",
+  "entryCount": 37,
   "entries": {
     "820520": {
       "rank": 553,
@@ -170,6 +170,13 @@
       "estimate": "7k+",
       "name": "Murders & Mistresses",
       "releaseDate": "2026-09-25",
+      "source": "tracked"
+    },
+    "3989790": {
+      "rank": 1858,
+      "estimate": "15k+",
+      "name": "Cranked",
+      "releaseDate": "2026-12-01",
       "source": "tracked"
     },
     "4084160": {

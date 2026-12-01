@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-11-30T23:48:25.660Z",
-  "entryCount": 26,
+  "updatedAt": "2026-12-01T16:34:14.633Z",
+  "entryCount": 28,
   "entries": {
     "898890": {
       "rank": 231,
@@ -101,6 +101,20 @@
       "name": "Dungeons of Blood and Dream",
       "releaseDate": "2024-11-11",
       "source": "historical"
+    },
+    "2540650": {
+      "rank": 2331,
+      "estimate": "7k+",
+      "name": "Keyframes",
+      "releaseDate": "2026-12-01",
+      "source": "tracked"
+    },
+    "2594620": {
+      "rank": 1154,
+      "estimate": "25k+",
+      "name": "Figure Drawing Garden",
+      "releaseDate": "2026-12-01",
+      "source": "tracked"
     },
     "2799720": {
       "rank": 1293,

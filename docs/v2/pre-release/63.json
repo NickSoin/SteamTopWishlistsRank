@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-11-30T23:48:25.660Z",
-  "entryCount": 46,
+  "updatedAt": "2026-12-01T16:34:14.633Z",
+  "entryCount": 47,
   "entries": {
     "814380": {
       "rank": 1,
@@ -326,6 +326,13 @@
       "estimate": "25k+",
       "name": "Me and You",
       "releaseDate": "2026-11-25",
+      "source": "tracked"
+    },
+    "5343650": {
+      "rank": 1094,
+      "estimate": "25k+",
+      "name": "Mile High Club",
+      "releaseDate": "2026-12-01",
       "source": "tracked"
     }
   }

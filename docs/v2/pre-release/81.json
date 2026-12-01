@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-11-30T23:48:25.660Z",
-  "entryCount": 33,
+  "updatedAt": "2026-12-01T16:34:14.633Z",
+  "entryCount": 34,
   "entries": {
     "819190": {
       "rank": 3,
@@ -225,6 +225,13 @@
       "estimate": "15k+",
       "name": "Escape Simulator 2: Apocalypse DLC",
       "releaseDate": "2026-09-21",
+      "source": "tracked"
+    },
+    "4670120": {
+      "rank": 5074,
+      "estimate": "<7k",
+      "name": "Still With Me",
+      "releaseDate": "2026-12-01",
       "source": "tracked"
     },
     "4941420": {

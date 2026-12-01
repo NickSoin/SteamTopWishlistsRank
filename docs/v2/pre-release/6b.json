@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-11-30T23:48:25.660Z",
-  "entryCount": 30,
+  "updatedAt": "2026-12-01T16:34:14.633Z",
+  "entryCount": 31,
   "entries": {
     "1173790": {
       "rank": 382,
@@ -170,6 +170,13 @@
       "estimate": "<7k",
       "name": "Heartstop Tour",
       "releaseDate": "2026-07-14",
+      "source": "tracked"
+    },
+    "4346780": {
+      "rank": 8069,
+      "estimate": "<7k",
+      "name": "Supernatural Haven",
+      "releaseDate": "2026-12-01",
       "source": "tracked"
     },
     "4354710": {

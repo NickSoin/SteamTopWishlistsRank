@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-11-30T23:48:25.660Z",
-  "entryCount": 44,
+  "updatedAt": "2026-12-01T16:34:14.633Z",
+  "entryCount": 45,
   "entries": {
     "844980": {
       "rank": 112,
@@ -254,6 +254,13 @@
       "estimate": "25k+",
       "name": "Iron Blight",
       "releaseDate": "2026-08-24",
+      "source": "tracked"
+    },
+    "4012970": {
+      "rank": 2710,
+      "estimate": "7k+",
+      "name": "Messy Room Princess ~Reform or Ruin H-Simulation~",
+      "releaseDate": "2026-11-30",
       "source": "tracked"
     },
     "4256150": {

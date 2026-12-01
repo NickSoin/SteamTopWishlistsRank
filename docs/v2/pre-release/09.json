@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-11-30T23:48:25.660Z",
-  "entryCount": 35,
+  "updatedAt": "2026-12-01T16:34:14.633Z",
+  "entryCount": 36,
   "entries": {
     "581660": {
       "rank": 122,
@@ -172,6 +172,13 @@
       "estimate": "15k+",
       "name": "Grail",
       "releaseDate": "2026-09-01",
+      "source": "tracked"
+    },
+    "3891160": {
+      "rank": 473,
+      "estimate": "80k+",
+      "name": "CRYMELIGHT",
+      "releaseDate": "2026-12-01",
       "source": "tracked"
     },
     "3962420": {

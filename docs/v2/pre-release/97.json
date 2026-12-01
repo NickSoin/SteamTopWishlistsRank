@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-11-30T23:48:25.660Z",
-  "entryCount": 31,
+  "updatedAt": "2026-12-01T16:34:14.633Z",
+  "entryCount": 32,
   "entries": {
     "488860": {
       "rank": 116,
@@ -214,6 +214,13 @@
       "estimate": "25k+",
       "name": "Project Tomorrow",
       "releaseDate": "2026-11-09",
+      "source": "tracked"
+    },
+    "4742120": {
+      "rank": 1226,
+      "estimate": "25k+",
+      "name": "Kingdom Two Crowns: Pharaoh Lands",
+      "releaseDate": "2026-12-01",
       "source": "tracked"
     },
     "4834850": {

@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-11-30T23:48:25.660Z",
-  "entryCount": 33,
+  "updatedAt": "2026-12-01T16:34:14.633Z",
+  "entryCount": 34,
   "entries": {
     "808010": {
       "rank": 992,
@@ -135,6 +135,13 @@
       "estimate": "40k+",
       "name": "HellSlave II: Judgment of the Archon",
       "releaseDate": "2026-08-04",
+      "source": "tracked"
+    },
+    "3473440": {
+      "rank": 9869,
+      "estimate": "<7k",
+      "name": "Sparrow Warfare",
+      "releaseDate": "2026-12-01",
       "source": "tracked"
     },
     "3667050": {

@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-11-30T23:48:25.660Z",
-  "entryCount": 53,
+  "updatedAt": "2026-12-01T16:34:14.633Z",
+  "entryCount": 54,
   "entries": {
     "607080": {
       "rank": 2,
@@ -297,6 +297,13 @@
       "name": "Backseat Drivers",
       "releaseDate": "2025-10-09",
       "source": "historical"
+    },
+    "3601810": {
+      "rank": 1848,
+      "estimate": "15k+",
+      "name": "Clear the Snow",
+      "releaseDate": "2026-11-30",
+      "source": "tracked"
     },
     "3681010": {
       "rank": 46,

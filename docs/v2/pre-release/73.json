@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-11-30T23:48:25.660Z",
-  "entryCount": 35,
+  "updatedAt": "2026-12-01T16:34:14.633Z",
+  "entryCount": 36,
   "entries": {
     "427940": {
       "rank": 24,
@@ -233,6 +233,13 @@
       "estimate": "<7k",
       "name": "CYBER92 DATAWAR",
       "releaseDate": "2026-07-09",
+      "source": "tracked"
+    },
+    "4671460": {
+      "rank": 9446,
+      "estimate": "<7k",
+      "name": "李商隐：青袍玉珂传",
+      "releaseDate": "2026-11-30",
       "source": "tracked"
     },
     "5006850": {

@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-11-30T23:48:25.660Z",
-  "entryCount": 41,
+  "updatedAt": "2026-12-01T16:34:14.633Z",
+  "entryCount": 42,
   "entries": {
     "437440": {
       "rank": 1017,
@@ -291,6 +291,13 @@
       "estimate": "7k+",
       "name": "Jyoka -Castle town-",
       "releaseDate": "2026-11-15",
+      "source": "tracked"
+    },
+    "5347650": {
+      "rank": 2699,
+      "estimate": "7k+",
+      "name": "Steel Umbrella",
+      "releaseDate": "2026-12-01",
       "source": "tracked"
     }
   }

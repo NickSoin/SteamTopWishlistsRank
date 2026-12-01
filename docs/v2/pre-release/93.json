@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-11-30T23:48:25.660Z",
-  "entryCount": 40,
+  "updatedAt": "2026-12-01T16:34:14.633Z",
+  "entryCount": 41,
   "entries": {
     "473750": {
       "rank": 1164,
@@ -284,6 +284,13 @@
       "estimate": "<7k",
       "name": "Pack a Plush!",
       "releaseDate": "2026-10-28",
+      "source": "tracked"
+    },
+    "5443800": {
+      "rank": 5637,
+      "estimate": "<7k",
+      "name": "T.S.K Commander",
+      "releaseDate": "2026-11-30",
       "source": "tracked"
     }
   }

@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-11-30T23:48:25.660Z",
-  "entryCount": 51,
+  "updatedAt": "2026-12-01T16:34:14.633Z",
+  "entryCount": 52,
   "entries": {
     "467740": {
       "rank": 10,
@@ -219,6 +219,13 @@
       "estimate": "<7k",
       "name": "Food Delivery Simulator 2026 - Prologue",
       "releaseDate": "2026-11-02",
+      "source": "tracked"
+    },
+    "3980550": {
+      "rank": 9209,
+      "estimate": "<7k",
+      "name": "Who Am I",
+      "releaseDate": "2026-12-01",
       "source": "tracked"
     },
     "4086480": {
