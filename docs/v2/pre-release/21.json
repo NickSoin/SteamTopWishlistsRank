@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-11-30T08:47:20.721Z",
-  "entryCount": 35,
+  "updatedAt": "2026-11-30T23:48:25.660Z",
+  "entryCount": 36,
   "entries": {
     "924980": {
       "rank": 34,
@@ -247,6 +247,13 @@
       "estimate": "7k+",
       "name": "Deep Rock Galactic: Survivor - Knockout Expansion",
       "releaseDate": "2026-11-17",
+      "source": "tracked"
+    },
+    "5372890": {
+      "rank": 4996,
+      "estimate": "<7k",
+      "name": "Amberfall: Village Defense",
+      "releaseDate": "2026-11-30",
       "source": "tracked"
     }
   }

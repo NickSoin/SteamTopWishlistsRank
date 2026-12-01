@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "current",
-  "updatedAt": "2026-11-30T08:47:20.721Z",
-  "entryCount": 25,
+  "updatedAt": "2026-11-30T23:48:25.660Z",
+  "entryCount": 26,
   "entries": {
     "1233680": {
       "rank": 3995,
@@ -12,54 +12,54 @@
       "wishlistUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1788311419050228"
     },
     "1316440": {
-      "rank": 3521,
+      "rank": 3526,
       "estimate": "<7k",
       "name": "Lonefarm"
     },
     "2052510": {
-      "rank": 4661,
+      "rank": 4662,
       "estimate": "<7k",
       "name": "The Magistrate"
     },
     "2087880": {
-      "rank": 2334,
+      "rank": 2337,
       "estimate": "7k+",
       "name": "Ending Tau"
     },
     "2243990": {
-      "rank": 1375,
+      "rank": 1376,
       "estimate": "25k+",
       "name": "Withersworn"
     },
     "2252710": {
-      "rank": 3928,
+      "rank": 3927,
       "estimate": "<7k",
       "name": "Hotel Simulator"
     },
     "2355020": {
-      "rank": 739,
+      "rank": 737,
       "estimate": "40k+",
       "name": "Lost Hellden",
       "actualWishlists": 50000,
       "wishlistUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1818118366173761"
     },
     "2356810": {
-      "rank": 2202,
+      "rank": 2207,
       "estimate": "7k+",
       "name": "Tales Of Shadowland"
     },
     "2414440": {
-      "rank": 1628,
+      "rank": 1627,
       "estimate": "15k+",
       "name": "Soulgasm"
     },
     "2591790": {
-      "rank": 912,
+      "rank": 911,
       "estimate": "40k+",
       "name": "ANIMAL USE PROTOCOL"
     },
     "2987920": {
-      "rank": 2339,
+      "rank": 2305,
       "estimate": "7k+",
       "name": "FPV Military Kamikaze Drone Simulator"
     },
@@ -74,7 +74,7 @@
       "name": "KYORA"
     },
     "3371070": {
-      "rank": 3676,
+      "rank": 3679,
       "estimate": "<7k",
       "name": "You Sure You Wanna Drink This?"
     },
@@ -84,17 +84,17 @@
       "name": "Drownlight"
     },
     "3681610": {
-      "rank": 326,
+      "rank": 320,
       "estimate": "80k+",
       "name": "DRAGON QUEST MONSTERS: The Withered World"
     },
     "3845010": {
-      "rank": 807,
+      "rank": 804,
       "estimate": "40k+",
       "name": "Lofsöng"
     },
     "3869500": {
-      "rank": 1425,
+      "rank": 1424,
       "estimate": "25k+",
       "name": "VOIMA"
     },
@@ -104,17 +104,17 @@
       "name": "Saturday AM: Battle Manga"
     },
     "4083240": {
-      "rank": 5543,
+      "rank": 5542,
       "estimate": "<7k",
       "name": "ERROR:Ai.lien"
     },
     "4112270": {
-      "rank": 465,
+      "rank": 463,
       "estimate": "80k+",
       "name": "Resilient"
     },
     "4227280": {
-      "rank": 2870,
+      "rank": 2875,
       "estimate": "7k+",
       "name": "Bash Moto"
     },
@@ -124,14 +124,19 @@
       "name": "Dear Passengers"
     },
     "4630150": {
-      "rank": 3173,
+      "rank": 3175,
       "estimate": "<7k",
       "name": "The Life You Missed"
     },
     "4639980": {
-      "rank": 3679,
+      "rank": 3684,
       "estimate": "<7k",
       "name": "Red Light On"
+    },
+    "4839490": {
+      "rank": 5672,
+      "estimate": "<7k",
+      "name": "Sugar Lies"
     }
   }
 }

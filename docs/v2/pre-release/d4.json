@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-11-30T08:47:20.721Z",
-  "entryCount": 36,
+  "updatedAt": "2026-11-30T23:48:25.660Z",
+  "entryCount": 37,
   "entries": {
     "493520": {
       "rank": 14,
@@ -228,6 +228,13 @@
       "estimate": "7k+",
       "name": "Sushiamo",
       "releaseDate": "2026-11-04",
+      "source": "tracked"
+    },
+    "4561890": {
+      "rank": 8794,
+      "estimate": "<7k",
+      "name": "Pastry Pile Up",
+      "releaseDate": "2026-11-30",
       "source": "tracked"
     },
     "4673140": {

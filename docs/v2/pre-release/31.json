@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-11-30T08:47:20.721Z",
-  "entryCount": 33,
+  "updatedAt": "2026-11-30T23:48:25.660Z",
+  "entryCount": 34,
   "entries": {
     "747660": {
       "rank": 193,
@@ -235,6 +235,13 @@
       "estimate": "15k+",
       "name": "Carpet Cleaning Simulator",
       "releaseDate": "2026-07-12",
+      "source": "tracked"
+    },
+    "5146640": {
+      "rank": 2754,
+      "estimate": "7k+",
+      "name": "Farm Saga",
+      "releaseDate": "2026-11-30",
       "source": "tracked"
     }
   }

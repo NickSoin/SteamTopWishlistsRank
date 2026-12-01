@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-11-30T08:47:20.721Z",
-  "entryCount": 41,
+  "updatedAt": "2026-11-30T23:48:25.660Z",
+  "entryCount": 42,
   "entries": {
     "1083870": {
       "rank": 379,
@@ -233,6 +233,13 @@
       "estimate": "<7k",
       "name": "Inky's Sleep",
       "releaseDate": "2026-10-21",
+      "source": "tracked"
+    },
+    "4269330": {
+      "rank": 8687,
+      "estimate": "<7k",
+      "name": "Shmandala",
+      "releaseDate": "2026-11-30",
       "source": "tracked"
     },
     "4270970": {

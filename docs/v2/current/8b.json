@@ -1,11 +1,16 @@
 {
   "schemaVersion": 2,
   "kind": "current",
-  "updatedAt": "2026-11-30T08:47:20.721Z",
-  "entryCount": 16,
+  "updatedAt": "2026-11-30T23:48:25.660Z",
+  "entryCount": 17,
   "entries": {
+    "1372870": {
+      "rank": 5787,
+      "estimate": "<7k",
+      "name": "game"
+    },
     "1511480": {
-      "rank": 772,
+      "rank": 770,
       "estimate": "40k+",
       "name": "AlterLife"
     },
@@ -15,7 +20,7 @@
       "name": "Saveseeker"
     },
     "1578870": {
-      "rank": 3725,
+      "rank": 3727,
       "estimate": "<7k",
       "name": "Shadowman®: Darque Legacy"
     },
@@ -30,17 +35,17 @@
       "name": "The Darkest Star"
     },
     "1735080": {
-      "rank": 4085,
+      "rank": 4088,
       "estimate": "<7k",
       "name": "High Elo Girls"
     },
     "2165130": {
-      "rank": 3903,
+      "rank": 3901,
       "estimate": "<7k",
       "name": "Hymn to the Earless God"
     },
     "2246370": {
-      "rank": 1846,
+      "rank": 1845,
       "estimate": "15k+",
       "name": "Music Power Up"
     },
@@ -50,37 +55,37 @@
       "name": "WTF - Waifu Tactical Force"
     },
     "2499260": {
-      "rank": 3868,
+      "rank": 3866,
       "estimate": "<7k",
       "name": "Menyr"
     },
     "3987430": {
-      "rank": 3774,
+      "rank": 3756,
       "estimate": "<7k",
       "name": "Roads & Riches: Traveling Merchant Simulator"
     },
     "4417350": {
-      "rank": 1367,
+      "rank": 1366,
       "estimate": "25k+",
       "name": "Another Dead World"
     },
     "4554510": {
-      "rank": 3594,
+      "rank": 3590,
       "estimate": "<7k",
       "name": "SHIFU: Traffic Masters"
     },
     "5069130": {
-      "rank": 1482,
+      "rank": 1478,
       "estimate": "25k+",
       "name": "Magna Conquest"
     },
     "5175020": {
-      "rank": 5506,
+      "rank": 5504,
       "estimate": "<7k",
       "name": "義妹生活 Days with My Lo-Fi Sister"
     },
     "5314650": {
-      "rank": 1418,
+      "rank": 1411,
       "estimate": "25k+",
       "name": "Ultrapolis"
     }

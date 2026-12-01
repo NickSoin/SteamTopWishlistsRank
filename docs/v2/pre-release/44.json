@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-11-30T08:47:20.721Z",
-  "entryCount": 33,
+  "updatedAt": "2026-11-30T23:48:25.660Z",
+  "entryCount": 34,
   "entries": {
     "499180": {
       "rank": 937,
@@ -233,6 +233,13 @@
       "estimate": "<7k",
       "name": "Escape Line",
       "releaseDate": "2026-06-09",
+      "source": "tracked"
+    },
+    "5129200": {
+      "rank": 4505,
+      "estimate": "<7k",
+      "name": "President FC: Football Club Owner",
+      "releaseDate": "2026-11-30",
       "source": "tracked"
     }
   }
