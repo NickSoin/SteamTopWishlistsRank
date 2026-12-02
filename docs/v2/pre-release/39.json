@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-01T16:34:14.633Z",
-  "entryCount": 36,
+  "updatedAt": "2026-12-02T16:33:58.160Z",
+  "entryCount": 37,
   "entries": {
     "1003590": {
       "rank": 343,
@@ -247,6 +247,13 @@
       "estimate": "<7k",
       "name": "lovely bakery",
       "releaseDate": "2026-06-27",
+      "source": "tracked"
+    },
+    "4714820": {
+      "rank": 4317,
+      "estimate": "<7k",
+      "name": "SuperReap",
+      "releaseDate": "2026-12-01",
       "source": "tracked"
     },
     "5210790": {

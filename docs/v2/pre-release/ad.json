@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-01T16:34:14.633Z",
-  "entryCount": 52,
+  "updatedAt": "2026-12-02T16:33:58.160Z",
+  "entryCount": 53,
   "entries": {
     "658920": {
       "rank": 716,
@@ -296,6 +296,13 @@
       "estimate": "15k+",
       "name": "OK👍 Boomer",
       "releaseDate": "2026-06-25",
+      "source": "tracked"
+    },
+    "4255190": {
+      "rank": 6350,
+      "estimate": "<7k",
+      "name": "Cats Around Us: Yarn Ball",
+      "releaseDate": "2026-12-02",
       "source": "tracked"
     },
     "4272720": {

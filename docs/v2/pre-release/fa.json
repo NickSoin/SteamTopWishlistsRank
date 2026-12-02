@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-01T16:34:14.633Z",
-  "entryCount": 38,
+  "updatedAt": "2026-12-02T16:33:58.160Z",
+  "entryCount": 39,
   "entries": {
     "506480": {
       "rank": 980,
@@ -272,6 +272,13 @@
       "estimate": "<7k",
       "name": "Overhatched",
       "releaseDate": "2026-08-21",
+      "source": "tracked"
+    },
+    "5207980": {
+      "rank": 2625,
+      "estimate": "7k+",
+      "name": "OUTLIER",
+      "releaseDate": "2026-12-01",
       "source": "tracked"
     }
   }

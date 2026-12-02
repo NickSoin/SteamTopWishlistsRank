@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-01T16:34:14.633Z",
-  "entryCount": 58,
+  "updatedAt": "2026-12-02T16:33:58.160Z",
+  "entryCount": 59,
   "entries": {
     "976890": {
       "rank": 70,
@@ -358,6 +358,13 @@
       "estimate": "80k+",
       "name": "Warhammer 40,000: Darktide - Skitarii Class",
       "releaseDate": "2026-06-23",
+      "source": "tracked"
+    },
+    "4372450": {
+      "rank": 9091,
+      "estimate": "<7k",
+      "name": "Almarti: Trade in the Woods",
+      "releaseDate": "2026-12-01",
       "source": "tracked"
     },
     "4483020": {

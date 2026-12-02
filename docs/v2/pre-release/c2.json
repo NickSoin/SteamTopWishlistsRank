@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-01T16:34:14.633Z",
-  "entryCount": 31,
+  "updatedAt": "2026-12-02T16:33:58.160Z",
+  "entryCount": 32,
   "entries": {
     "834910": {
       "rank": 9,
@@ -221,6 +221,13 @@
       "estimate": "<7k",
       "name": "MARVEL Cosmic Invasion - The Siege of Castle Doom",
       "releaseDate": "2026-11-10",
+      "source": "tracked"
+    },
+    "5535320": {
+      "rank": 4486,
+      "estimate": "<7k",
+      "name": "Tidy Up Christmas Shop",
+      "releaseDate": "2026-12-01",
       "source": "tracked"
     }
   }

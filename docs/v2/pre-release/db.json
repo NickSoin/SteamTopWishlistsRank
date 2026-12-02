@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-01T16:34:14.633Z",
-  "entryCount": 45,
+  "updatedAt": "2026-12-02T16:33:58.160Z",
+  "entryCount": 46,
   "entries": {
     "771700": {
       "rank": 1063,
@@ -40,6 +40,13 @@
       "name": "SUPER PEOPLE",
       "releaseDate": "2022-10-08",
       "source": "historical"
+    },
+    "1209970": {
+      "rank": 113,
+      "estimate": "200k+",
+      "name": "Blind Descent",
+      "releaseDate": "2026-12-02",
+      "source": "tracked"
     },
     "1266700": {
       "rank": 127,

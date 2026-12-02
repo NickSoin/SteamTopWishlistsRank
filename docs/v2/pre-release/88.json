@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-01T16:34:14.633Z",
-  "entryCount": 33,
+  "updatedAt": "2026-12-02T16:33:58.160Z",
+  "entryCount": 34,
   "entries": {
     "900040": {
       "rank": 60,
@@ -226,6 +226,13 @@
       "estimate": "<7k",
       "name": "0.5%",
       "releaseDate": "2026-06-12",
+      "source": "tracked"
+    },
+    "5061290": {
+      "rank": 1791,
+      "estimate": "15k+",
+      "name": "Roll for Order: Sort Every Set!",
+      "releaseDate": "2026-12-01",
       "source": "tracked"
     },
     "5343400": {

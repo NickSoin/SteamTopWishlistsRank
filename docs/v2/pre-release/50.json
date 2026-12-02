@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-01T16:34:14.633Z",
-  "entryCount": 37,
+  "updatedAt": "2026-12-02T16:33:58.160Z",
+  "entryCount": 38,
   "entries": {
     "950180": {
       "rank": 218,
@@ -123,6 +123,13 @@
       "estimate": "<7k",
       "name": "ToonSouls Maker",
       "releaseDate": "2026-09-18",
+      "source": "tracked"
+    },
+    "2849750": {
+      "rank": 1130,
+      "estimate": "25k+",
+      "name": "KILLDOZER SIMULATOR",
+      "releaseDate": "2026-12-01",
       "source": "tracked"
     },
     "2897700": {

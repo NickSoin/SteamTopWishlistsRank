@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-01T16:34:14.633Z",
-  "entryCount": 38,
+  "updatedAt": "2026-12-02T16:33:58.160Z",
+  "entryCount": 39,
   "entries": {
     "1034140": {
       "rank": 13,
@@ -185,6 +185,13 @@
       "name": "Anoxia Station",
       "releaseDate": "2025-05-09",
       "source": "historical"
+    },
+    "2938980": {
+      "rank": 1296,
+      "estimate": "25k+",
+      "name": "Unfriendly Friend",
+      "releaseDate": "2026-12-02",
+      "source": "tracked"
     },
     "2946220": {
       "rank": 1820,

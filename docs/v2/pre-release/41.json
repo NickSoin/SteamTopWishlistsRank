@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-01T16:34:14.633Z",
-  "entryCount": 41,
+  "updatedAt": "2026-12-02T16:33:58.160Z",
+  "entryCount": 42,
   "entries": {
     "338820": {
       "rank": 1245,
@@ -291,6 +291,13 @@
       "estimate": "<7k",
       "name": "PLACE TO FIT",
       "releaseDate": "2026-08-26",
+      "source": "tracked"
+    },
+    "5185230": {
+      "rank": 3823,
+      "estimate": "<7k",
+      "name": "Agent X",
+      "releaseDate": "2026-12-01",
       "source": "tracked"
     }
   }

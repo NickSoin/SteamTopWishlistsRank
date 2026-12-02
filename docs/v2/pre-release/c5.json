@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-01T16:34:14.633Z",
-  "entryCount": 51,
+  "updatedAt": "2026-12-02T16:33:58.160Z",
+  "entryCount": 52,
   "entries": {
     "595500": {
       "rank": 511,
@@ -356,6 +356,13 @@
       "estimate": "40k+",
       "name": "Rock Band Simulator",
       "releaseDate": "2026-11-20",
+      "source": "tracked"
+    },
+    "4809070": {
+      "rank": 4243,
+      "estimate": "<7k",
+      "name": "Idle Pixel Battle",
+      "releaseDate": "2026-12-02",
       "source": "tracked"
     },
     "5191820": {

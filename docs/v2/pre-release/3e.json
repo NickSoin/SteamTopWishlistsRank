@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-01T16:34:14.633Z",
-  "entryCount": 47,
+  "updatedAt": "2026-12-02T16:33:58.160Z",
+  "entryCount": 48,
   "entries": {
     "690370": {
       "rank": 17,
@@ -289,6 +289,13 @@
       "estimate": "7k+",
       "name": "FEED THE QUEEN",
       "releaseDate": "2026-05-25",
+      "source": "tracked"
+    },
+    "4264410": {
+      "rank": 1654,
+      "estimate": "15k+",
+      "name": "STEP THEATER",
+      "releaseDate": "2026-12-02",
       "source": "tracked"
     },
     "4278600": {

@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-01T16:34:14.633Z",
-  "entryCount": 55,
+  "updatedAt": "2026-12-02T16:33:58.160Z",
+  "entryCount": 56,
   "entries": {
     "651490": {
       "rank": 270,
@@ -324,6 +324,13 @@
       "estimate": "<7k",
       "name": "Anna - Chapter 2",
       "releaseDate": "2026-09-25",
+      "source": "tracked"
+    },
+    "4414620": {
+      "rank": 516,
+      "estimate": "40k+",
+      "name": "Book Nook",
+      "releaseDate": "2026-12-01",
       "source": "tracked"
     },
     "4424740": {

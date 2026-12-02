@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-01T16:34:14.633Z",
-  "entryCount": 42,
+  "updatedAt": "2026-12-02T16:33:58.160Z",
+  "entryCount": 43,
   "entries": {
     "930280": {
       "rank": 438,
@@ -191,6 +191,13 @@
       "name": "Cash Cleaner Simulator",
       "releaseDate": "2025-05-08",
       "source": "historical"
+    },
+    "2500500": {
+      "rank": 2462,
+      "estimate": "7k+",
+      "name": "Survival Of Runt",
+      "releaseDate": "2026-12-01",
+      "source": "tracked"
     },
     "2657170": {
       "rank": 2488,

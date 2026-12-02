@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-01T16:34:14.633Z",
-  "entryCount": 54,
+  "updatedAt": "2026-12-02T16:33:58.160Z",
+  "entryCount": 55,
   "entries": {
     "607080": {
       "rank": 2,
@@ -268,6 +268,13 @@
       "estimate": "<7k",
       "name": "Bugscraper",
       "releaseDate": "2026-06-30",
+      "source": "tracked"
+    },
+    "3005720": {
+      "rank": 9727,
+      "estimate": "<7k",
+      "name": "Ink Escape: Coven Conundrum",
+      "releaseDate": "2026-12-02",
       "source": "tracked"
     },
     "3196370": {

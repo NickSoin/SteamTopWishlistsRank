@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-01T16:34:14.633Z",
-  "entryCount": 42,
+  "updatedAt": "2026-12-02T16:33:58.160Z",
+  "entryCount": 43,
   "entries": {
     "1432910": {
       "rank": 1208,
@@ -163,6 +163,13 @@
       "name": "Hollywood Animal",
       "releaseDate": "2025-04-10",
       "source": "historical"
+    },
+    "2732480": {
+      "rank": 2221,
+      "estimate": "7k+",
+      "name": "Emery Hearts",
+      "releaseDate": "2026-12-01",
+      "source": "tracked"
     },
     "2827810": {
       "rank": 801,

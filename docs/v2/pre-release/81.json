@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-01T16:34:14.633Z",
-  "entryCount": 34,
+  "updatedAt": "2026-12-02T16:33:58.160Z",
+  "entryCount": 35,
   "entries": {
     "819190": {
       "rank": 3,
@@ -68,6 +68,13 @@
       "name": "Cross Blitz",
       "releaseDate": "2025-11-24",
       "source": "historical"
+    },
+    "1647220": {
+      "rank": 1536,
+      "estimate": "15k+",
+      "name": "Once,in Times of Chaos",
+      "releaseDate": "2026-12-01",
+      "source": "tracked"
     },
     "1698350": {
       "rank": 1814,

@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-01T16:34:14.633Z",
-  "entryCount": 40,
+  "updatedAt": "2026-12-02T16:33:58.160Z",
+  "entryCount": 41,
   "entries": {
     "1170080": {
       "rank": 986,
@@ -261,6 +261,13 @@
       "estimate": "<7k",
       "name": "Night Record: Thin Walls",
       "releaseDate": "2026-09-19",
+      "source": "tracked"
+    },
+    "4818620": {
+      "rank": 5727,
+      "estimate": "<7k",
+      "name": "WBS26 Wrestling Booker Simulator",
+      "releaseDate": "2026-12-01",
       "source": "tracked"
     },
     "4885910": {

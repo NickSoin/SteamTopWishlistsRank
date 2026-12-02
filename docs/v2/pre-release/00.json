@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-01T16:34:14.633Z",
-  "entryCount": 42,
+  "updatedAt": "2026-12-02T16:33:58.160Z",
+  "entryCount": 43,
   "entries": {
     "763180": {
       "rank": 734,
@@ -184,6 +184,13 @@
       "estimate": "25k+",
       "name": "Theos: Cities Of Myth",
       "releaseDate": "2026-11-04",
+      "source": "tracked"
+    },
+    "3098340": {
+      "rank": 9692,
+      "estimate": "<7k",
+      "name": "Shadow of the Matrix",
+      "releaseDate": "2026-12-02",
       "source": "tracked"
     },
     "3141330": {

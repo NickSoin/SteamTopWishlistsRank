@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-01T16:34:14.633Z",
-  "entryCount": 39,
+  "updatedAt": "2026-12-02T16:33:58.160Z",
+  "entryCount": 40,
   "entries": {
     "1062090": {
       "rank": 3,
@@ -52,6 +52,13 @@
       "name": "Elder Ring",
       "releaseDate": "2025-05-22",
       "source": "historical"
+    },
+    "1835670": {
+      "rank": 5388,
+      "estimate": "<7k",
+      "name": "Fall Up",
+      "releaseDate": "2026-12-02",
+      "source": "tracked"
     },
     "1904790": {
       "rank": 659,

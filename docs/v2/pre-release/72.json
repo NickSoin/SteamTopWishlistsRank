@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-01T16:34:14.633Z",
-  "entryCount": 30,
+  "updatedAt": "2026-12-02T16:33:58.160Z",
+  "entryCount": 31,
   "entries": {
     "917820": {
       "rank": 7584,
@@ -195,6 +195,13 @@
       "estimate": "80k+",
       "name": "Hearth and Hamlet",
       "releaseDate": "2026-08-19",
+      "source": "tracked"
+    },
+    "4544310": {
+      "rank": 3558,
+      "estimate": "<7k",
+      "name": "Cities: Skylines II - Park Adventures",
+      "releaseDate": "2026-12-02",
       "source": "tracked"
     },
     "4551150": {

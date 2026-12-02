@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-01T16:34:14.633Z",
-  "entryCount": 42,
+  "updatedAt": "2026-12-02T16:33:58.160Z",
+  "entryCount": 43,
   "entries": {
     "669330": {
       "rank": 422,
@@ -261,6 +261,13 @@
       "estimate": "25k+",
       "name": "Dream of Corpse Lady - Deity's Three Egos",
       "releaseDate": "2026-06-19",
+      "source": "tracked"
+    },
+    "4684610": {
+      "rank": 3736,
+      "estimate": "<7k",
+      "name": "A Knight's Fury - The Vaults of Venom",
+      "releaseDate": "2026-12-01",
       "source": "tracked"
     },
     "4685950": {

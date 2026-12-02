@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-01T16:34:14.633Z",
-  "entryCount": 33,
+  "updatedAt": "2026-12-02T16:33:58.160Z",
+  "entryCount": 34,
   "entries": {
     "883230": {
       "rank": 1500,
@@ -221,6 +221,13 @@
       "estimate": "<7k",
       "name": "Miracle Brave: Beast Defense Line",
       "releaseDate": "2026-07-01",
+      "source": "tracked"
+    },
+    "4726580": {
+      "rank": 2464,
+      "estimate": "7k+",
+      "name": "Cielle is Not Happy",
+      "releaseDate": "2026-12-01",
       "source": "tracked"
     },
     "4739500": {

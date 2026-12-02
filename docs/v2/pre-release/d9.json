@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-01T16:34:14.633Z",
-  "entryCount": 34,
+  "updatedAt": "2026-12-02T16:33:58.160Z",
+  "entryCount": 35,
   "entries": {
     "974480": {
       "rank": 197,
@@ -242,6 +242,13 @@
       "estimate": "<7k",
       "name": "Evenicle - Next Fragment Medica",
       "releaseDate": "2026-11-09",
+      "source": "tracked"
+    },
+    "5566040": {
+      "rank": 2456,
+      "estimate": "7k+",
+      "name": "inZOI: Spotlight",
+      "releaseDate": "2026-12-02",
       "source": "tracked"
     }
   }

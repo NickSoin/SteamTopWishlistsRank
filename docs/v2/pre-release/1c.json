@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-01T16:34:14.633Z",
-  "entryCount": 31,
+  "updatedAt": "2026-12-02T16:33:58.160Z",
+  "entryCount": 33,
   "entries": {
     "897450": {
       "rank": 15,
@@ -219,6 +219,20 @@
       "estimate": "7k+",
       "name": "Oops… I Hooked Up with a Mermaid 🎣😳",
       "releaseDate": "2026-11-07",
+      "source": "tracked"
+    },
+    "4982840": {
+      "rank": 2997,
+      "estimate": "7k+",
+      "name": "Tidy Wizard: A Place For Every Plate",
+      "releaseDate": "2026-12-02",
+      "source": "tracked"
+    },
+    "5282710": {
+      "rank": 2788,
+      "estimate": "7k+",
+      "name": "Quiet Bloom",
+      "releaseDate": "2026-12-02",
       "source": "tracked"
     }
   }

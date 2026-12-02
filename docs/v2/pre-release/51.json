@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-01T16:34:14.633Z",
-  "entryCount": 52,
+  "updatedAt": "2026-12-02T16:33:58.160Z",
+  "entryCount": 53,
   "entries": {
     "467740": {
       "rank": 10,
@@ -205,6 +205,13 @@
       "estimate": "40k+",
       "name": "Horses of Hoofprint Bay",
       "releaseDate": "2026-11-04",
+      "source": "tracked"
+    },
+    "3755200": {
+      "rank": 4801,
+      "estimate": "<7k",
+      "name": "Cannon Keep",
+      "releaseDate": "2026-12-02",
       "source": "tracked"
     },
     "3869000": {

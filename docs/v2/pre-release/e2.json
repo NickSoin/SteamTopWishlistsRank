@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-01T16:34:14.633Z",
-  "entryCount": 39,
+  "updatedAt": "2026-12-02T16:33:58.160Z",
+  "entryCount": 40,
   "entries": {
     "975370": {
       "rank": 8,
@@ -151,6 +151,13 @@
       "estimate": "<7k",
       "name": "幻想郷大激突 : Touhou Impact",
       "releaseDate": "2026-11-18",
+      "source": "tracked"
+    },
+    "2974540": {
+      "rank": 4008,
+      "estimate": "<7k",
+      "name": "Night Machine",
+      "releaseDate": "2026-12-02",
       "source": "tracked"
     },
     "3027670": {

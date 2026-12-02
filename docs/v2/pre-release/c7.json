@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-01T16:34:14.633Z",
-  "entryCount": 41,
+  "updatedAt": "2026-12-02T16:33:58.160Z",
+  "entryCount": 42,
   "entries": {
     "1119840": {
       "rank": 247,
@@ -289,6 +289,13 @@
       "estimate": "25k+",
       "name": "Aura Farming",
       "releaseDate": "2026-06-24",
+      "source": "tracked"
+    },
+    "5238790": {
+      "rank": 4251,
+      "estimate": "<7k",
+      "name": "Everlasting Curse",
+      "releaseDate": "2026-12-01",
       "source": "tracked"
     }
   }

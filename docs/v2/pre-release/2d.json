@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-01T16:34:14.633Z",
-  "entryCount": 44,
+  "updatedAt": "2026-12-02T16:33:58.160Z",
+  "entryCount": 46,
   "entries": {
     "1084160": {
       "rank": 99,
@@ -305,11 +305,25 @@
       "releaseDate": "2026-06-13",
       "source": "tracked"
     },
+    "4868390": {
+      "rank": 2771,
+      "estimate": "7k+",
+      "name": "Mini Monuments",
+      "releaseDate": "2026-12-02",
+      "source": "tracked"
+    },
     "5019180": {
       "rank": 567,
       "estimate": "40k+",
       "name": "Epic Seven",
       "releaseDate": "2026-10-28",
+      "source": "tracked"
+    },
+    "5478710": {
+      "rank": 5418,
+      "estimate": "<7k",
+      "name": "EXOSECTOR",
+      "releaseDate": "2026-12-02",
       "source": "tracked"
     }
   }
