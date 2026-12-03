@@ -1,113 +1,118 @@
 {
   "schemaVersion": 2,
   "kind": "current",
-  "updatedAt": "2026-12-02T16:33:58.160Z",
-  "entryCount": 21,
+  "updatedAt": "2026-12-03T20:38:54.719Z",
+  "entryCount": 22,
   "entries": {
     "1237250": {
-      "rank": 2785,
+      "rank": 2770,
       "estimate": "7k+",
       "name": "Cloudscape"
     },
     "1545500": {
-      "rank": 4017,
+      "rank": 3994,
       "estimate": "<7k",
       "name": "Ignis Universia: Spa of Destiny"
     },
     "1879940": {
-      "rank": 872,
+      "rank": 864,
       "estimate": "40k+",
       "name": "Dark Mass"
     },
     "1946440": {
-      "rank": 3445,
+      "rank": 3430,
       "estimate": "<7k",
       "name": "Starfall Protocol"
     },
     "1997330": {
-      "rank": 2792,
+      "rank": 2777,
       "estimate": "7k+",
       "name": "OMUT"
     },
     "2315900": {
-      "rank": 3600,
+      "rank": 3578,
       "estimate": "<7k",
       "name": "Wholesome Monster Girl Academia"
     },
     "2822770": {
-      "rank": 4114,
+      "rank": 4090,
       "estimate": "<7k",
       "name": "Dead Faces"
     },
     "3041220": {
-      "rank": 3619,
+      "rank": 3598,
       "estimate": "<7k",
       "name": "Stratagem Lost"
     },
     "3240610": {
-      "rank": 2508,
+      "rank": 2468,
       "estimate": "7k+",
       "name": "Memoria Wake"
     },
     "3357950": {
-      "rank": 2752,
+      "rank": 2736,
       "estimate": "7k+",
       "name": "Made in Lucifer City"
     },
     "3370180": {
-      "rank": 3108,
+      "rank": 3094,
       "estimate": "<7k",
       "name": "Angelic Agency: Soul Salvation Unit"
     },
     "3603710": {
-      "rank": 4310,
+      "rank": 4283,
       "estimate": "<7k",
       "name": "GCR1 Geoff Crammond"
     },
     "3734580": {
-      "rank": 4696,
+      "rank": 4667,
       "estimate": "<7k",
       "name": "My Axion Shop"
     },
     "3817560": {
-      "rank": 4532,
+      "rank": 4500,
       "estimate": "<7k",
       "name": "Race of the Nine Worlds"
     },
     "3846360": {
-      "rank": 1018,
+      "rank": 1010,
       "estimate": "25k+",
       "name": "The Goblin Tavern"
     },
     "3990360": {
-      "rank": 1809,
+      "rank": 1796,
       "estimate": "15k+",
       "name": "The Darkside Detective: Backside of the Moon"
     },
     "4521110": {
-      "rank": 4232,
+      "rank": 4187,
       "estimate": "<7k",
       "name": "The Polar Darkness"
     },
     "4821940": {
-      "rank": 3412,
+      "rank": 3339,
       "estimate": "<7k",
       "name": "Mikael The Apprentice Merchant"
     },
     "4891730": {
-      "rank": 5237,
+      "rank": 4573,
       "estimate": "<7k",
       "name": "Somnium Space"
     },
     "5115260": {
-      "rank": 5660,
+      "rank": 5632,
       "estimate": "<7k",
       "name": "Party Box"
     },
     "5344530": {
-      "rank": 1271,
+      "rank": 1250,
       "estimate": "25k+",
       "name": "WarFront"
+    },
+    "5586390": {
+      "rank": 5424,
+      "estimate": "<7k",
+      "name": "Can We Cook?"
     }
   }
 }

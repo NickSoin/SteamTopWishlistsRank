@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-02T16:33:58.160Z",
-  "entryCount": 33,
+  "updatedAt": "2026-12-03T20:38:54.719Z",
+  "entryCount": 34,
   "entries": {
     "897450": {
       "rank": 15,
@@ -225,6 +225,13 @@
       "rank": 2997,
       "estimate": "7k+",
       "name": "Tidy Wizard: A Place For Every Plate",
+      "releaseDate": "2026-12-02",
+      "source": "tracked"
+    },
+    "4996610": {
+      "rank": 2423,
+      "estimate": "7k+",
+      "name": "SEVEN DAYS: Strange Locked-Room Life",
       "releaseDate": "2026-12-02",
       "source": "tracked"
     },

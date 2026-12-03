@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-02T16:33:58.160Z",
-  "entryCount": 42,
+  "updatedAt": "2026-12-03T20:38:54.719Z",
+  "entryCount": 43,
   "entries": {
     "851850": {
       "rank": 23,
@@ -243,6 +243,13 @@
       "estimate": "7k+",
       "name": "Ward Off Evil",
       "releaseDate": "2026-10-21",
+      "source": "tracked"
+    },
+    "3681610": {
+      "rank": 314,
+      "estimate": "80k+",
+      "name": "DRAGON QUEST MONSTERS: The Withered World",
+      "releaseDate": "2026-12-03",
       "source": "tracked"
     },
     "3815550": {

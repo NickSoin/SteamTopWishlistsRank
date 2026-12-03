@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-02T16:33:58.160Z",
-  "entryCount": 39,
+  "updatedAt": "2026-12-03T20:38:54.719Z",
+  "entryCount": 40,
   "entries": {
     "979690": {
       "rank": 26,
@@ -157,6 +157,13 @@
       "name": "Forgotten Mines",
       "releaseDate": "2024-07-23",
       "source": "historical"
+    },
+    "2272360": {
+      "rank": 15,
+      "estimate": "800k+",
+      "name": "Warhammer 40,000: Dawn of War IV",
+      "releaseDate": "2026-12-03",
+      "source": "tracked"
     },
     "2445900": {
       "rank": 1170,

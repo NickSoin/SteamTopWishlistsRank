@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-02T16:33:58.160Z",
-  "entryCount": 41,
+  "updatedAt": "2026-12-03T20:38:54.719Z",
+  "entryCount": 42,
   "entries": {
     "773370": {
       "rank": 126,
@@ -265,6 +265,13 @@
       "estimate": "<7k",
       "name": "Garden Cleanup Simulator",
       "releaseDate": "2026-10-08",
+      "source": "tracked"
+    },
+    "4614970": {
+      "rank": 5114,
+      "estimate": "<7k",
+      "name": "Plink Lab",
+      "releaseDate": "2026-12-03",
       "source": "tracked"
     },
     "4794380": {

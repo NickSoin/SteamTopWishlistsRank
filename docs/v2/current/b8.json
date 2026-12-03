@@ -1,86 +1,91 @@
 {
   "schemaVersion": 2,
   "kind": "current",
-  "updatedAt": "2026-12-02T16:33:58.160Z",
-  "entryCount": 16,
+  "updatedAt": "2026-12-03T20:38:54.719Z",
+  "entryCount": 17,
   "entries": {
     "914210": {
-      "rank": 207,
+      "rank": 203,
       "estimate": "80k+",
       "name": "N1RV Ann-A: Cyberpunk Bartender Action"
     },
     "1840880": {
-      "rank": 418,
+      "rank": 410,
       "estimate": "80k+",
       "name": "Freaked Fleapit"
     },
     "2231980": {
-      "rank": 853,
+      "rank": 839,
       "estimate": "40k+",
       "name": "HELLREAPER"
     },
     "2265170": {
-      "rank": 2422,
+      "rank": 2409,
       "estimate": "7k+",
       "name": "Cataclysm Era"
     },
     "2402470": {
-      "rank": 253,
+      "rank": 249,
       "estimate": "80k+",
       "name": "World of Anterra"
     },
     "2429600": {
-      "rank": 4216,
+      "rank": 4197,
       "estimate": "<7k",
       "name": "Herdles"
     },
     "2431740": {
-      "rank": 4245,
+      "rank": 4219,
       "estimate": "<7k",
       "name": "Couch Planes"
     },
     "2706400": {
-      "rank": 1157,
+      "rank": 1147,
       "estimate": "25k+",
       "name": "A Silent Desolation"
     },
     "3035150": {
-      "rank": 5175,
+      "rank": 5135,
       "estimate": "<7k",
       "name": "Welding Simulator"
     },
     "3149550": {
-      "rank": 3051,
+      "rank": 3044,
       "estimate": "<7k",
       "name": "Comix Zero"
     },
     "3344890": {
-      "rank": 5313,
+      "rank": 5277,
       "estimate": "<7k",
       "name": "NetEscape"
     },
     "3650180": {
-      "rank": 4645,
+      "rank": 4616,
       "estimate": "<7k",
       "name": "Mage Blast"
     },
     "3952330": {
-      "rank": 4558,
+      "rank": 4526,
       "estimate": "<7k",
       "name": "Cosmo Vulpes"
     },
     "4202540": {
-      "rank": 2019,
+      "rank": 2007,
       "estimate": "7k+",
       "name": "Anhedonia: Sanctuary of Ash"
     },
     "4317220": {
-      "rank": 4551,
+      "rank": 4520,
       "estimate": "<7k",
       "name": "Hundred Nights: DIFU"
     },
+    "4737150": {
+      "rank": 5606,
+      "estimate": "<7k",
+      "name": "Shunt & Haul: Rail Logistics"
+    },
     "4856150": {
-      "rank": 2770,
+      "rank": 2753,
       "estimate": "7k+",
       "name": "White Creek"
     }

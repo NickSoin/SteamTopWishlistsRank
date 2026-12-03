@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-02T16:33:58.160Z",
-  "entryCount": 40,
+  "updatedAt": "2026-12-03T20:38:54.719Z",
+  "entryCount": 41,
   "entries": {
     "380110": {
       "rank": 1474,
@@ -155,6 +155,13 @@
       "estimate": "<7k",
       "name": "Zankoi's Chronicles",
       "releaseDate": "2026-08-14",
+      "source": "tracked"
+    },
+    "2710920": {
+      "rank": 900,
+      "estimate": "40k+",
+      "name": "Aeterna Lucis",
+      "releaseDate": "2026-12-03",
       "source": "tracked"
     },
     "3381130": {

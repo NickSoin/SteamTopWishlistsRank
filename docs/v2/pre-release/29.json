@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-02T16:33:58.160Z",
-  "entryCount": 45,
+  "updatedAt": "2026-12-03T20:38:54.719Z",
+  "entryCount": 46,
   "entries": {
     "927350": {
       "rank": 30,
@@ -268,6 +268,13 @@
       "estimate": "<7k",
       "name": "StellarUniversity:FurryHearts",
       "releaseDate": "2026-07-01",
+      "source": "tracked"
+    },
+    "4542740": {
+      "rank": 800,
+      "estimate": "40k+",
+      "name": "Dinghai: The Ocean Pillar",
+      "releaseDate": "2026-12-02",
       "source": "tracked"
     },
     "4607690": {

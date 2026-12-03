@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-02T16:33:58.160Z",
-  "entryCount": 47,
+  "updatedAt": "2026-12-03T20:38:54.719Z",
+  "entryCount": 48,
   "entries": {
     "809090": {
       "rank": 1225,
@@ -335,6 +335,13 @@
       "estimate": "<7k",
       "name": "Starlathe",
       "releaseDate": "2026-10-01",
+      "source": "tracked"
+    },
+    "5288650": {
+      "rank": 5494,
+      "estimate": "<7k",
+      "name": "Love Locks",
+      "releaseDate": "2026-12-03",
       "source": "tracked"
     }
   }

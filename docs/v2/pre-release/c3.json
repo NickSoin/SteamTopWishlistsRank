@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-02T16:33:58.160Z",
-  "entryCount": 35,
+  "updatedAt": "2026-12-03T20:38:54.719Z",
+  "entryCount": 36,
   "entries": {
     "499170": {
       "rank": 201,
@@ -136,6 +136,13 @@
       "name": "Drill Keeper",
       "releaseDate": "2026-01-01",
       "source": "historical"
+    },
+    "2738170": {
+      "rank": 302,
+      "estimate": "80k+",
+      "name": "Edge of Memories",
+      "releaseDate": "2026-12-03",
+      "source": "tracked"
     },
     "2897240": {
       "rank": 2402,

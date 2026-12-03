@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-02T16:33:58.160Z",
-  "entryCount": 38,
+  "updatedAt": "2026-12-03T20:38:54.719Z",
+  "entryCount": 39,
   "entries": {
     "924750": {
       "rank": 198,
@@ -253,6 +253,13 @@
       "estimate": "<7k",
       "name": "Unseasonable Flowering",
       "releaseDate": "2026-09-03",
+      "source": "tracked"
+    },
+    "4515280": {
+      "rank": 2074,
+      "estimate": "7k+",
+      "name": "Suzerain Stories: The Neutral Lens",
+      "releaseDate": "2026-12-03",
       "source": "tracked"
     },
     "4565210": {

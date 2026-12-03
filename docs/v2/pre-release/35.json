@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-02T16:33:58.160Z",
-  "entryCount": 58,
+  "updatedAt": "2026-12-03T20:38:54.719Z",
+  "entryCount": 59,
   "entries": {
     "671860": {
       "rank": 22,
@@ -317,6 +317,13 @@
       "estimate": "<7k",
       "name": "Landlord Simulator",
       "releaseDate": "2026-07-06",
+      "source": "tracked"
+    },
+    "4194840": {
+      "rank": 7129,
+      "estimate": "<7k",
+      "name": "Mombo Combo Legacy",
+      "releaseDate": "2026-12-02",
       "source": "tracked"
     },
     "4232900": {

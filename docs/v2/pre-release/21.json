@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-02T16:33:58.160Z",
-  "entryCount": 36,
+  "updatedAt": "2026-12-03T20:38:54.719Z",
+  "entryCount": 38,
   "entries": {
     "924980": {
       "rank": 34,
@@ -130,12 +130,26 @@
       "releaseDate": "2023-11-06",
       "source": "historical"
     },
+    "2600820": {
+      "rank": 3986,
+      "estimate": "<7k",
+      "name": "The Journey Home",
+      "releaseDate": "2026-12-03",
+      "source": "tracked"
+    },
     "2605900": {
       "rank": 1070,
       "estimate": "25k+",
       "name": "DIGESTED",
       "releaseDate": "2026-01-01",
       "source": "historical"
+    },
+    "2686570": {
+      "rank": 835,
+      "estimate": "40k+",
+      "name": "Waltz and Jam",
+      "releaseDate": "2026-12-02",
+      "source": "tracked"
     },
     "2702300": {
       "rank": 1363,

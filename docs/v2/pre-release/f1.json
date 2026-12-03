@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-02T16:33:58.160Z",
-  "entryCount": 34,
+  "updatedAt": "2026-12-03T20:38:54.719Z",
+  "entryCount": 36,
   "entries": {
     "751630": {
       "rank": 64,
@@ -179,6 +179,13 @@
       "releaseDate": "2025-09-22",
       "source": "historical"
     },
+    "3465440": {
+      "rank": 2026,
+      "estimate": "7k+",
+      "name": "CitaDrill",
+      "releaseDate": "2026-12-03",
+      "source": "tracked"
+    },
     "3537620": {
       "rank": 9406,
       "estimate": "<7k",
@@ -233,6 +240,13 @@
       "estimate": "<7k",
       "name": "Chess: Three Kingdom",
       "releaseDate": "2026-11-04",
+      "source": "tracked"
+    },
+    "5152560": {
+      "rank": 1034,
+      "estimate": "25k+",
+      "name": "Quadrillion Carrots",
+      "releaseDate": "2026-12-03",
       "source": "tracked"
     },
     "5316540": {

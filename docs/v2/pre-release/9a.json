@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-02T16:33:58.160Z",
-  "entryCount": 42,
+  "updatedAt": "2026-12-03T20:38:54.719Z",
+  "entryCount": 44,
   "entries": {
     "928000": {
       "rank": 773,
@@ -223,6 +223,13 @@
       "releaseDate": "2026-08-17",
       "source": "tracked"
     },
+    "4189120": {
+      "rank": 271,
+      "estimate": "80k+",
+      "name": "Debauchery & Magic",
+      "releaseDate": "2026-12-03",
+      "source": "tracked"
+    },
     "4241420": {
       "rank": 2667,
       "estimate": "7k+",
@@ -298,6 +305,13 @@
       "estimate": "<7k",
       "name": "Arteria",
       "releaseDate": "2026-11-13",
+      "source": "tracked"
+    },
+    "5450560": {
+      "rank": 3661,
+      "estimate": "<7k",
+      "name": "Escape the Walls",
+      "releaseDate": "2026-12-03",
       "source": "tracked"
     }
   }

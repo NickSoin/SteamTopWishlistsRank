@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-02T16:33:58.160Z",
-  "entryCount": 32,
+  "updatedAt": "2026-12-03T20:38:54.719Z",
+  "entryCount": 33,
   "entries": {
     "377300": {
       "rank": 106,
@@ -214,6 +214,13 @@
       "estimate": "<7k",
       "name": "Vitavania",
       "releaseDate": "2026-11-12",
+      "source": "tracked"
+    },
+    "4262480": {
+      "rank": 7011,
+      "estimate": "<7k",
+      "name": "Sneaker Store Simulator",
+      "releaseDate": "2026-12-02",
       "source": "tracked"
     },
     "4429670": {

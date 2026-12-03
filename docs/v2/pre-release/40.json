@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-02T16:33:58.160Z",
-  "entryCount": 58,
+  "updatedAt": "2026-12-03T20:38:54.719Z",
+  "entryCount": 59,
   "entries": {
     "720660": {
       "rank": 1007,
@@ -333,6 +333,13 @@
       "estimate": "<7k",
       "name": "Meow Familiar World",
       "releaseDate": "2026-08-27",
+      "source": "tracked"
+    },
+    "4200960": {
+      "rank": 430,
+      "estimate": "80k+",
+      "name": "Thief: The Dark Project Remastered",
+      "releaseDate": "2026-12-03",
       "source": "tracked"
     },
     "4258680": {

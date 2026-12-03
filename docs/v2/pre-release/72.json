@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-02T16:33:58.160Z",
-  "entryCount": 31,
+  "updatedAt": "2026-12-03T20:38:54.719Z",
+  "entryCount": 32,
   "entries": {
     "917820": {
       "rank": 7584,
@@ -195,6 +195,13 @@
       "estimate": "80k+",
       "name": "Hearth and Hamlet",
       "releaseDate": "2026-08-19",
+      "source": "tracked"
+    },
+    "4461460": {
+      "rank": 396,
+      "estimate": "80k+",
+      "name": "Fantasy Blacksmith Simulator",
+      "releaseDate": "2026-12-03",
       "source": "tracked"
     },
     "4544310": {

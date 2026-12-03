@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-02T16:33:58.160Z",
-  "entryCount": 37,
+  "updatedAt": "2026-12-03T20:38:54.719Z",
+  "entryCount": 38,
   "entries": {
     "532790": {
       "rank": 3,
@@ -237,6 +237,13 @@
       "estimate": "<7k",
       "name": "One Last Hand",
       "releaseDate": "2026-08-14",
+      "source": "tracked"
+    },
+    "4245470": {
+      "rank": 3947,
+      "estimate": "<7k",
+      "name": "Horny For Change",
+      "releaseDate": "2026-12-02",
       "source": "tracked"
     },
     "4498140": {

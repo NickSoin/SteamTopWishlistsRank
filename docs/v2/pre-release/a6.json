@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-02T16:33:58.160Z",
-  "entryCount": 43,
+  "updatedAt": "2026-12-03T20:38:54.719Z",
+  "entryCount": 44,
   "entries": {
     "871540": {
       "rank": 824,
@@ -284,6 +284,13 @@
       "estimate": "<7k",
       "name": "ArcaneBound",
       "releaseDate": "2026-11-23",
+      "source": "tracked"
+    },
+    "4556380": {
+      "rank": 1119,
+      "estimate": "25k+",
+      "name": "PowerWash Simulator 2 - Barbie™ Pack",
+      "releaseDate": "2026-12-03",
       "source": "tracked"
     },
     "4602120": {

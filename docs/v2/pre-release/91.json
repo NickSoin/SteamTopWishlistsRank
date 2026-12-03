@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-02T16:33:58.160Z",
-  "entryCount": 28,
+  "updatedAt": "2026-12-03T20:38:54.719Z",
+  "entryCount": 29,
   "entries": {
     "1086940": {
       "rank": 3,
@@ -198,6 +198,13 @@
       "estimate": "15k+",
       "name": "TUNG",
       "releaseDate": "2026-08-11",
+      "source": "tracked"
+    },
+    "4536480": {
+      "rank": 4053,
+      "estimate": "<7k",
+      "name": "All Rats on Deck",
+      "releaseDate": "2026-12-03",
       "source": "tracked"
     }
   }
