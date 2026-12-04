@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-03T20:38:54.719Z",
-  "entryCount": 43,
+  "updatedAt": "2026-12-04T13:31:17.280Z",
+  "entryCount": 44,
   "entries": {
     "427410": {
       "rank": 31,
@@ -275,6 +275,13 @@
       "estimate": "40k+",
       "name": "Warhammer 40,000: Darktide - Skitarii Class Deluxe Edition",
       "releaseDate": "2026-06-23",
+      "source": "tracked"
+    },
+    "4424750": {
+      "rank": 869,
+      "estimate": "40k+",
+      "name": "Moeka: Exposure’s Temptation",
+      "releaseDate": "2026-12-04",
       "source": "tracked"
     },
     "4672030": {

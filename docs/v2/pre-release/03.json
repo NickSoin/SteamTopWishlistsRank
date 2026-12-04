@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-03T20:38:54.719Z",
-  "entryCount": 40,
+  "updatedAt": "2026-12-04T13:31:17.280Z",
+  "entryCount": 41,
   "entries": {
     "979690": {
       "rank": 26,
@@ -254,6 +254,13 @@
       "estimate": "<7k",
       "name": "Market Moe",
       "releaseDate": "2026-11-11",
+      "source": "tracked"
+    },
+    "4219400": {
+      "rank": 2365,
+      "estimate": "7k+",
+      "name": "A Dazzling Affair: Forbidden Trysts with a Coworker",
+      "releaseDate": "2026-12-03",
       "source": "tracked"
     },
     "4337050": {

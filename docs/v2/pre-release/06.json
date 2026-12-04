@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-03T20:38:54.719Z",
-  "entryCount": 42,
+  "updatedAt": "2026-12-04T13:31:17.280Z",
+  "entryCount": 43,
   "entries": {
     "1040200": {
       "rank": 65,
@@ -283,6 +283,13 @@
       "estimate": "<7k",
       "name": "Bowling Alley Simulator",
       "releaseDate": "2026-07-14",
+      "source": "tracked"
+    },
+    "4565900": {
+      "rank": 9834,
+      "estimate": "<7k",
+      "name": "SkateFPS",
+      "releaseDate": "2026-12-03",
       "source": "tracked"
     },
     "4609770": {

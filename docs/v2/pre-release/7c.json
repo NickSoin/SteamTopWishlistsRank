@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-03T20:38:54.719Z",
-  "entryCount": 59,
+  "updatedAt": "2026-12-04T13:31:17.280Z",
+  "entryCount": 60,
   "entries": {
     "748020": {
       "rank": 911,
@@ -414,6 +414,13 @@
       "estimate": "7k+",
       "name": "Just a Little Longer",
       "releaseDate": "2026-06-19",
+      "source": "tracked"
+    },
+    "5275590": {
+      "rank": 288,
+      "estimate": "80k+",
+      "name": "Dirt Town",
+      "releaseDate": "2026-12-04",
       "source": "tracked"
     },
     "5472580": {

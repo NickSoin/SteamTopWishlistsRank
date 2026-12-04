@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-03T20:38:54.719Z",
-  "entryCount": 36,
+  "updatedAt": "2026-12-04T13:31:17.280Z",
+  "entryCount": 37,
   "entries": {
     "691790": {
       "rank": 310,
@@ -240,6 +240,13 @@
       "estimate": "<7k",
       "name": "Legacy of Sail",
       "releaseDate": "2026-07-30",
+      "source": "tracked"
+    },
+    "4533230": {
+      "rank": 2628,
+      "estimate": "7k+",
+      "name": "Farmed & Dangerous",
+      "releaseDate": "2026-12-03",
       "source": "tracked"
     },
     "4575870": {

@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-03T20:38:54.719Z",
-  "entryCount": 40,
+  "updatedAt": "2026-12-04T13:31:17.280Z",
+  "entryCount": 41,
   "entries": {
     "315210": {
       "rank": 48,
@@ -236,6 +236,13 @@
       "name": "Innocent Grape",
       "releaseDate": "2024-06-21",
       "source": "historical"
+    },
+    "3604100": {
+      "rank": 7909,
+      "estimate": "<7k",
+      "name": "Et le grain mourut",
+      "releaseDate": "2026-12-04",
+      "source": "tracked"
     },
     "4370860": {
       "rank": 7423,

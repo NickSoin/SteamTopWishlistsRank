@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-03T20:38:54.719Z",
-  "entryCount": 37,
+  "updatedAt": "2026-12-04T13:31:17.280Z",
+  "entryCount": 38,
   "entries": {
     "820520": {
       "rank": 553,
@@ -150,6 +150,13 @@
       "name": "Folie Fatale",
       "releaseDate": "2024-05-30",
       "source": "historical"
+    },
+    "2921670": {
+      "rank": 3689,
+      "estimate": "<7k",
+      "name": "Cultivation Realm: Card Survival",
+      "releaseDate": "2026-12-04",
+      "source": "tracked"
     },
     "3014580": {
       "rank": 1584,

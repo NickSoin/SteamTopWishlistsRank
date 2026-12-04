@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-03T20:38:54.719Z",
-  "entryCount": 42,
+  "updatedAt": "2026-12-04T13:31:17.280Z",
+  "entryCount": 43,
   "entries": {
     "473750": {
       "rank": 1164,
@@ -235,6 +235,13 @@
       "estimate": "200k+",
       "name": "How to Fish",
       "releaseDate": "2026-08-20",
+      "source": "tracked"
+    },
+    "4040480": {
+      "rank": 4827,
+      "estimate": "<7k",
+      "name": "桂冠之人 Laureate",
+      "releaseDate": "2026-12-03",
       "source": "tracked"
     },
     "4056810": {

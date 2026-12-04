@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-03T20:38:54.719Z",
-  "entryCount": 37,
+  "updatedAt": "2026-12-04T13:31:17.280Z",
+  "entryCount": 38,
   "entries": {
     "844260": {
       "rank": 74,
@@ -195,6 +195,13 @@
       "estimate": "<7k",
       "name": "Black Friday Janitor: Clean the Whole Mall",
       "releaseDate": "2026-09-09",
+      "source": "tracked"
+    },
+    "3484610": {
+      "rank": 3305,
+      "estimate": "<7k",
+      "name": "Akashic Slingshot",
+      "releaseDate": "2026-12-03",
       "source": "tracked"
     },
     "3515530": {

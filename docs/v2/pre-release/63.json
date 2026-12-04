@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-03T20:38:54.719Z",
-  "entryCount": 47,
+  "updatedAt": "2026-12-04T13:31:17.280Z",
+  "entryCount": 48,
   "entries": {
     "814380": {
       "rank": 1,
@@ -284,6 +284,13 @@
       "estimate": "15k+",
       "name": "Bottled by Bears",
       "releaseDate": "2026-11-12",
+      "source": "tracked"
+    },
+    "4419990": {
+      "rank": 5716,
+      "estimate": "<7k",
+      "name": "The Heroic Tale of Illumina: 0",
+      "releaseDate": "2026-12-03",
       "source": "tracked"
     },
     "4467560": {

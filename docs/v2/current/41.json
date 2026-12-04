@@ -1,41 +1,41 @@
 {
   "schemaVersion": 2,
   "kind": "current",
-  "updatedAt": "2026-12-03T20:38:54.719Z",
-  "entryCount": 17,
+  "updatedAt": "2026-12-04T13:31:17.280Z",
+  "entryCount": 18,
   "entries": {
     "1607930": {
-      "rank": 3416,
+      "rank": 3417,
       "estimate": "<7k",
       "name": "Drake's Odds: Survive"
     },
     "2170390": {
-      "rank": 3779,
+      "rank": 3780,
       "estimate": "<7k",
       "name": "EXIL"
     },
     "2271150": {
-      "rank": 1897,
+      "rank": 1898,
       "estimate": "15k+",
       "name": "Loya"
     },
     "2549040": {
-      "rank": 1984,
+      "rank": 1987,
       "estimate": "15k+",
       "name": "Night of the Slayers"
     },
     "2685100": {
-      "rank": 1108,
+      "rank": 1109,
       "estimate": "25k+",
       "name": "NOIR BLOOM"
     },
     "2855020": {
-      "rank": 2911,
+      "rank": 2915,
       "estimate": "7k+",
       "name": "Haymaker"
     },
     "2876290": {
-      "rank": 2240,
+      "rank": 2242,
       "estimate": "7k+",
       "name": "Sojourn Past"
     },
@@ -45,17 +45,17 @@
       "name": "Gold Mining Simulator 2"
     },
     "2914820": {
-      "rank": 542,
+      "rank": 541,
       "estimate": "40k+",
       "name": "M.I.N.S.K."
     },
     "3058660": {
-      "rank": 491,
+      "rank": 490,
       "estimate": "80k+",
       "name": "HARK THE GHOUL"
     },
     "3541250": {
-      "rank": 1639,
+      "rank": 1640,
       "estimate": "15k+",
       "name": "Welcome to Brightville"
     },
@@ -65,29 +65,34 @@
       "name": "Out of Love"
     },
     "3887130": {
-      "rank": 4271,
+      "rank": 4275,
       "estimate": "<7k",
       "name": "Fluffy Escape: Cryptic Cube"
     },
     "4115300": {
-      "rank": 638,
+      "rank": 639,
       "estimate": "40k+",
       "name": "A Date with Death 2: REMNANTS"
     },
     "4200800": {
-      "rank": 3067,
+      "rank": 3068,
       "estimate": "<7k",
       "name": "Alice at the End of Her Life"
     },
     "4448200": {
-      "rank": 4698,
+      "rank": 4703,
       "estimate": "<7k",
       "name": "Coffee Raccoons"
     },
     "5054190": {
-      "rank": 2281,
+      "rank": 2279,
       "estimate": "7k+",
       "name": "Mermade"
+    },
+    "5191240": {
+      "rank": 5656,
+      "estimate": "<7k",
+      "name": "Tidy Up The Christmas Shop"
     }
   }
 }
