@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-04T13:31:17.280Z",
-  "entryCount": 46,
+  "updatedAt": "2026-12-04T22:48:54.500Z",
+  "entryCount": 48,
   "entries": {
     "680420": {
       "rank": 15,
@@ -264,6 +264,13 @@
       "releaseDate": "2026-07-29",
       "source": "tracked"
     },
+    "4264060": {
+      "rank": 3616,
+      "estimate": "<7k",
+      "name": "Town of Tinysville",
+      "releaseDate": "2026-12-04",
+      "source": "tracked"
+    },
     "4283650": {
       "rank": 3347,
       "estimate": "<7k",
@@ -290,6 +297,13 @@
       "estimate": "<7k",
       "name": "Incremental Retro Racing",
       "releaseDate": "2026-07-28",
+      "source": "tracked"
+    },
+    "4544470": {
+      "rank": 1075,
+      "estimate": "25k+",
+      "name": "veadotube",
+      "releaseDate": "2026-12-04",
       "source": "tracked"
     },
     "4547080": {

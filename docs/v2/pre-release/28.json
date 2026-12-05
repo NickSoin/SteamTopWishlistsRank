@@ -1,9 +1,16 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-04T13:31:17.280Z",
-  "entryCount": 33,
+  "updatedAt": "2026-12-04T22:48:54.500Z",
+  "entryCount": 35,
   "entries": {
+    "757550": {
+      "rank": 1171,
+      "estimate": "25k+",
+      "name": "Football Story",
+      "releaseDate": "2026-12-04",
+      "source": "tracked"
+    },
     "812440": {
       "rank": 138,
       "estimate": "200k+",
@@ -223,6 +230,13 @@
       "estimate": "<7k",
       "name": "Brick Buddies",
       "releaseDate": "2026-11-08",
+      "source": "tracked"
+    },
+    "4914230": {
+      "rank": 4189,
+      "estimate": "<7k",
+      "name": "A Tidy Konbini",
+      "releaseDate": "2026-12-04",
       "source": "tracked"
     },
     "4992070": {

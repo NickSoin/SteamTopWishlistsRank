@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-04T13:31:17.280Z",
-  "entryCount": 39,
+  "updatedAt": "2026-12-04T22:48:54.500Z",
+  "entryCount": 40,
   "entries": {
     "671970": {
       "rank": 44,
@@ -270,6 +270,13 @@
       "estimate": "40k+",
       "name": "Vampire Survivors: Legacy of the Bloodmoon",
       "releaseDate": "2026-08-28",
+      "source": "tracked"
+    },
+    "5226410": {
+      "rank": 4502,
+      "estimate": "<7k",
+      "name": "Golden Trivia Show",
+      "releaseDate": "2026-12-04",
       "source": "tracked"
     },
     "5524170": {

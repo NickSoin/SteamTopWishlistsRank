@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-04T13:31:17.280Z",
-  "entryCount": 62,
+  "updatedAt": "2026-12-04T22:48:54.500Z",
+  "entryCount": 63,
   "entries": {
     "837350": {
       "rank": 1172,
@@ -414,6 +414,13 @@
       "estimate": "<7k",
       "name": "[Bober Bros] Last Pill Bar",
       "releaseDate": "2026-08-31",
+      "source": "tracked"
+    },
+    "4607810": {
+      "rank": 9885,
+      "estimate": "<7k",
+      "name": "Lizard Simulator",
+      "releaseDate": "2026-12-04",
       "source": "tracked"
     },
     "4629490": {

@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-04T13:31:17.280Z",
-  "entryCount": 36,
+  "updatedAt": "2026-12-04T22:48:54.500Z",
+  "entryCount": 37,
   "entries": {
     "897730": {
       "rank": 9,
@@ -254,6 +254,13 @@
       "estimate": "15k+",
       "name": "Aleef: Desktop Pet Collector",
       "releaseDate": "2026-11-11",
+      "source": "tracked"
+    },
+    "5011450": {
+      "rank": 4207,
+      "estimate": "<7k",
+      "name": "Check Please!",
+      "releaseDate": "2026-12-04",
       "source": "tracked"
     }
   }

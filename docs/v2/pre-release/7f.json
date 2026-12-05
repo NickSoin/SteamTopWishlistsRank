@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-04T13:31:17.280Z",
-  "entryCount": 40,
+  "updatedAt": "2026-12-04T22:48:54.500Z",
+  "entryCount": 41,
   "entries": {
     "1167100": {
       "rank": 379,
@@ -277,6 +277,13 @@
       "estimate": "<7k",
       "name": "Return to Lumia",
       "releaseDate": "2026-06-18",
+      "source": "tracked"
+    },
+    "4821940": {
+      "rank": 3339,
+      "estimate": "<7k",
+      "name": "Mikael The Apprentice Merchant",
+      "releaseDate": "2026-12-04",
       "source": "tracked"
     },
     "5221510": {

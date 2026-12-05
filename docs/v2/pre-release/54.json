@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-04T13:31:17.280Z",
-  "entryCount": 46,
+  "updatedAt": "2026-12-04T22:48:54.500Z",
+  "entryCount": 47,
   "entries": {
     "889750": {
       "rank": 90,
@@ -254,6 +254,13 @@
       "estimate": "<7k",
       "name": "All That Time",
       "releaseDate": "2026-06-10",
+      "source": "tracked"
+    },
+    "4206100": {
+      "rank": 9331,
+      "estimate": "<7k",
+      "name": "SlotsNStocks",
+      "releaseDate": "2026-12-04",
       "source": "tracked"
     },
     "4229200": {

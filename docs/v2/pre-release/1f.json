@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-04T13:31:17.280Z",
-  "entryCount": 52,
+  "updatedAt": "2026-12-04T22:48:54.500Z",
+  "entryCount": 53,
   "entries": {
     "830540": {
       "rank": 1466,
@@ -374,6 +374,13 @@
       "estimate": "15k+",
       "name": "War Room: Tactical Sandbox",
       "releaseDate": "2026-06-29",
+      "source": "tracked"
+    },
+    "5096020": {
+      "rank": 3308,
+      "estimate": "<7k",
+      "name": "LYSSA: Goddess of Rage",
+      "releaseDate": "2026-12-04",
       "source": "tracked"
     }
   }

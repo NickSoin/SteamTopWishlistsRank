@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-04T13:31:17.280Z",
-  "entryCount": 33,
+  "updatedAt": "2026-12-04T22:48:54.500Z",
+  "entryCount": 34,
   "entries": {
     "456140": {
       "rank": 2301,
@@ -235,6 +235,13 @@
       "estimate": "15k+",
       "name": "GroundInFlames",
       "releaseDate": "2026-11-10",
+      "source": "tracked"
+    },
+    "5427110": {
+      "rank": 560,
+      "estimate": "40k+",
+      "name": "Lost Bitcoin",
+      "releaseDate": "2026-12-04",
       "source": "tracked"
     }
   }

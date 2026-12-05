@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-04T13:31:17.280Z",
-  "entryCount": 39,
+  "updatedAt": "2026-12-04T22:48:54.500Z",
+  "entryCount": 40,
   "entries": {
     "615530": {
       "rank": 223,
@@ -263,6 +263,13 @@
       "estimate": "7k+",
       "name": "GANA FORCE",
       "releaseDate": "2026-11-20",
+      "source": "tracked"
+    },
+    "4833220": {
+      "rank": 3224,
+      "estimate": "<7k",
+      "name": "My Own Hero Party",
+      "releaseDate": "2026-12-04",
       "source": "tracked"
     },
     "4867650": {

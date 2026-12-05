@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-04T13:31:17.280Z",
-  "entryCount": 40,
+  "updatedAt": "2026-12-04T22:48:54.500Z",
+  "entryCount": 41,
   "entries": {
     "485400": {
       "rank": 112,
@@ -267,6 +267,13 @@
       "estimate": "<7k",
       "name": "Metro Architect",
       "releaseDate": "2026-07-17",
+      "source": "tracked"
+    },
+    "4737150": {
+      "rank": 5297,
+      "estimate": "<7k",
+      "name": "Shunt & Haul: Rail Logistics",
+      "releaseDate": "2026-12-04",
       "source": "tracked"
     },
     "4845020": {

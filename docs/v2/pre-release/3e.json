@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-04T13:31:17.280Z",
-  "entryCount": 49,
+  "updatedAt": "2026-12-04T22:48:54.500Z",
+  "entryCount": 50,
   "entries": {
     "690370": {
       "rank": 17,
@@ -282,6 +282,13 @@
       "estimate": "80k+",
       "name": "Toto's Journey",
       "releaseDate": "2026-11-18",
+      "source": "tracked"
+    },
+    "3911720": {
+      "rank": 9673,
+      "estimate": "<7k",
+      "name": "100 Cats Lost in Russia Find & Color",
+      "releaseDate": "2026-12-04",
       "source": "tracked"
     },
     "4135750": {

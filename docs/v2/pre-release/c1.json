@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-04T13:31:17.280Z",
-  "entryCount": 33,
+  "updatedAt": "2026-12-04T22:48:54.500Z",
+  "entryCount": 34,
   "entries": {
     "912840": {
       "rank": 1084,
@@ -165,6 +165,13 @@
       "estimate": "<7k",
       "name": "Mr Right Simulator",
       "releaseDate": "2026-05-16",
+      "source": "tracked"
+    },
+    "3589430": {
+      "rank": 1833,
+      "estimate": "15k+",
+      "name": "Heidi's Legacy: Mountains Calling",
+      "releaseDate": "2026-12-04",
       "source": "tracked"
     },
     "3846630": {

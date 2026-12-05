@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-04T13:31:17.280Z",
-  "entryCount": 40,
+  "updatedAt": "2026-12-04T22:48:54.500Z",
+  "entryCount": 41,
   "entries": {
     "779340": {
       "rank": 5,
@@ -205,6 +205,13 @@
       "estimate": "<7k",
       "name": "Pimalai Mansion: หอนี้ ผีไม่ดุ",
       "releaseDate": "2026-06-11",
+      "source": "tracked"
+    },
+    "4018610": {
+      "rank": 653,
+      "estimate": "40k+",
+      "name": "A Game About Digging A Hole™ Together",
+      "releaseDate": "2026-12-04",
       "source": "tracked"
     },
     "4170220": {

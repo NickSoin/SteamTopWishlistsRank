@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-04T13:31:17.280Z",
-  "entryCount": 41,
+  "updatedAt": "2026-12-04T22:48:54.500Z",
+  "entryCount": 42,
   "entries": {
     "315210": {
       "rank": 48,
@@ -241,6 +241,13 @@
       "rank": 7909,
       "estimate": "<7k",
       "name": "Et le grain mourut",
+      "releaseDate": "2026-12-04",
+      "source": "tracked"
+    },
+    "3788110": {
+      "rank": 377,
+      "estimate": "80k+",
+      "name": "DungeonBox",
       "releaseDate": "2026-12-04",
       "source": "tracked"
     },

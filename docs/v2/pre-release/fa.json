@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-04T13:31:17.280Z",
-  "entryCount": 39,
+  "updatedAt": "2026-12-04T22:48:54.500Z",
+  "entryCount": 40,
   "entries": {
     "506480": {
       "rank": 980,
@@ -251,6 +251,13 @@
       "estimate": "600k+",
       "name": "Call of Duty®: Modern Warfare® 4",
       "releaseDate": "2026-10-22",
+      "source": "tracked"
+    },
+    "4504970": {
+      "rank": 214,
+      "estimate": "80k+",
+      "name": "AetherCycle",
+      "releaseDate": "2026-12-04",
       "source": "tracked"
     },
     "4528600": {
