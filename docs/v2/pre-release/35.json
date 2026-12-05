@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-05T08:12:08.018Z",
-  "entryCount": 59,
+  "updatedAt": "2026-12-05T18:51:34.248Z",
+  "entryCount": 60,
   "entries": {
     "671860": {
       "rank": 22,
@@ -324,6 +324,13 @@
       "estimate": "<7k",
       "name": "Mombo Combo Legacy",
       "releaseDate": "2026-12-02",
+      "source": "tracked"
+    },
+    "4207470": {
+      "rank": 2001,
+      "estimate": "7k+",
+      "name": "Void Sirens",
+      "releaseDate": "2026-12-05",
       "source": "tracked"
     },
     "4232900": {

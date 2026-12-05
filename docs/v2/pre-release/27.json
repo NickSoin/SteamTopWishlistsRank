@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-05T08:12:08.018Z",
-  "entryCount": 37,
+  "updatedAt": "2026-12-05T18:51:34.248Z",
+  "entryCount": 38,
   "entries": {
     "648800": {
       "rank": 25,
@@ -263,6 +263,13 @@
       "estimate": "<7k",
       "name": "Livin' the Cream: Ice Cream Simulator",
       "releaseDate": "2026-11-03",
+      "source": "tracked"
+    },
+    "5002300": {
+      "rank": 5131,
+      "estimate": "<7k",
+      "name": "My Otaku Girlfriend",
+      "releaseDate": "2026-12-05",
       "source": "tracked"
     }
   }

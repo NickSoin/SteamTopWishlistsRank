@@ -1,16 +1,16 @@
 {
   "schemaVersion": 2,
   "kind": "current",
-  "updatedAt": "2026-12-05T08:12:08.018Z",
-  "entryCount": 18,
+  "updatedAt": "2026-12-05T18:51:34.248Z",
+  "entryCount": 19,
   "entries": {
     "904510": {
-      "rank": 1404,
+      "rank": 1403,
       "estimate": "25k+",
       "name": "ARTIFICIAL"
     },
     "1418380": {
-      "rank": 3821,
+      "rank": 3825,
       "estimate": "<7k",
       "name": "Forester Simulator"
     },
@@ -20,12 +20,12 @@
       "name": "Referee Simulator"
     },
     "1890780": {
-      "rank": 1783,
+      "rank": 1787,
       "estimate": "15k+",
       "name": "Szrot"
     },
     "2118890": {
-      "rank": 1697,
+      "rank": 1699,
       "estimate": "15k+",
       "name": "Backrooms VHS"
     },
@@ -35,52 +35,57 @@
       "name": "Stormbinders"
     },
     "2229910": {
-      "rank": 2419,
+      "rank": 2423,
       "estimate": "7k+",
       "name": "Demiurgos"
     },
     "3154150": {
-      "rank": 3483,
+      "rank": 3485,
       "estimate": "<7k",
       "name": "Spook-A-Boo"
     },
     "3279330": {
-      "rank": 3533,
+      "rank": 3534,
       "estimate": "<7k",
       "name": "Home Wars: Battlefield"
     },
     "3398880": {
-      "rank": 3278,
+      "rank": 3282,
       "estimate": "<7k",
       "name": "Castle V Castle"
     },
     "3570350": {
-      "rank": 2463,
+      "rank": 2462,
       "estimate": "7k+",
       "name": "Silkgrove"
     },
     "3730680": {
-      "rank": 2628,
+      "rank": 2626,
       "estimate": "7k+",
       "name": "Table Tactics: physics-driven tabletop battles"
     },
     "3746560": {
-      "rank": 1563,
+      "rank": 1565,
       "estimate": "15k+",
       "name": "Ethernia"
     },
     "3798840": {
-      "rank": 2314,
+      "rank": 2316,
       "estimate": "7k+",
       "name": "Reytrieve Odyssey"
     },
     "4060650": {
-      "rank": 4825,
+      "rank": 4824,
       "estimate": "<7k",
       "name": "Serena: Yellow Creek"
     },
+    "4234680": {
+      "rank": 5759,
+      "estimate": "<7k",
+      "name": "Nanjing Massacre: John Rabe's Diary"
+    },
     "4614080": {
-      "rank": 91,
+      "rank": 93,
       "estimate": "300k+",
       "name": "Cartel Pilots Wanted"
     },
@@ -90,7 +95,7 @@
       "name": "Project Rabbit"
     },
     "4940800": {
-      "rank": 5653,
+      "rank": 5656,
       "estimate": "<7k",
       "name": "Global Plates"
     }

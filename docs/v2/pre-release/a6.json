@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-05T08:12:08.018Z",
-  "entryCount": 45,
+  "updatedAt": "2026-12-05T18:51:34.248Z",
+  "entryCount": 46,
   "entries": {
     "871540": {
       "rank": 824,
@@ -312,6 +312,13 @@
       "estimate": "<7k",
       "name": "Too Many Balls",
       "releaseDate": "2026-09-18",
+      "source": "tracked"
+    },
+    "5060390": {
+      "rank": 4007,
+      "estimate": "<7k",
+      "name": "Tiny Bookshop - Arts and Crafts",
+      "releaseDate": "2026-12-05",
       "source": "tracked"
     },
     "5249670": {

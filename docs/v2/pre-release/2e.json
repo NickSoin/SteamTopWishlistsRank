@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-05T08:12:08.018Z",
-  "entryCount": 27,
+  "updatedAt": "2026-12-05T18:51:34.248Z",
+  "entryCount": 28,
   "entries": {
     "1167820": {
       "rank": 635,
@@ -151,6 +151,13 @@
       "estimate": "<7k",
       "name": "Zombie Hamsters",
       "releaseDate": "2026-11-12",
+      "source": "tracked"
+    },
+    "4164330": {
+      "rank": 2064,
+      "estimate": "7k+",
+      "name": "Oomi’s Nook",
+      "releaseDate": "2026-12-05",
       "source": "tracked"
     },
     "4612060": {

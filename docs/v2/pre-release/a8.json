@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-05T08:12:08.018Z",
-  "entryCount": 50,
+  "updatedAt": "2026-12-05T18:51:34.248Z",
+  "entryCount": 51,
   "entries": {
     "730430": {
       "rank": 1072,
@@ -193,6 +193,13 @@
       "estimate": "<7k",
       "name": "The Vast White",
       "releaseDate": "2026-11-11",
+      "source": "tracked"
+    },
+    "3419080": {
+      "rank": 523,
+      "estimate": "40k+",
+      "name": "The Regreening",
+      "releaseDate": "2026-12-05",
       "source": "tracked"
     },
     "3542380": {

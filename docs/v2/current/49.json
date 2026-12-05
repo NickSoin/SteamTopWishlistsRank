@@ -1,21 +1,21 @@
 {
   "schemaVersion": 2,
   "kind": "current",
-  "updatedAt": "2026-12-05T08:12:08.018Z",
-  "entryCount": 24,
+  "updatedAt": "2026-12-05T18:51:34.248Z",
+  "entryCount": 25,
   "entries": {
     "544300": {
-      "rank": 5699,
+      "rank": 5702,
       "estimate": "<7k",
       "name": "Memory of a Broken Dimension"
     },
     "1033540": {
-      "rank": 2516,
+      "rank": 2519,
       "estimate": "7k+",
       "name": "Arvita"
     },
     "1202340": {
-      "rank": 4076,
+      "rank": 4077,
       "estimate": "<7k",
       "name": "Paparazzi Simulator"
     },
@@ -25,17 +25,17 @@
       "name": "Quantum Paradox"
     },
     "1482470": {
-      "rank": 1236,
+      "rank": 1238,
       "estimate": "25k+",
       "name": "Pirates Republic"
     },
     "1982510": {
-      "rank": 5340,
+      "rank": 5345,
       "estimate": "<7k",
       "name": "大戦略SSB"
     },
     "2111430": {
-      "rank": 3640,
+      "rank": 3643,
       "estimate": "<7k",
       "name": "Forgotten house"
     },
@@ -45,7 +45,7 @@
       "name": "Emberville"
     },
     "2403250": {
-      "rank": 4514,
+      "rank": 4522,
       "estimate": "<7k",
       "name": "Armor Attack"
     },
@@ -55,17 +55,17 @@
       "name": "My Arms Are Longer Now"
     },
     "2799050": {
-      "rank": 1353,
+      "rank": 1334,
       "estimate": "25k+",
       "name": "Mourning Tide"
     },
     "3044610": {
-      "rank": 5100,
+      "rank": 5108,
       "estimate": "<7k",
       "name": "Avalon Crew"
     },
     "3533170": {
-      "rank": 5388,
+      "rank": 5392,
       "estimate": "<7k",
       "name": "Garuda Emblem"
     },
@@ -75,42 +75,42 @@
       "name": "Lost Arsenal"
     },
     "3751600": {
-      "rank": 3148,
+      "rank": 3150,
       "estimate": "<7k",
       "name": "Dunwich Horror"
     },
     "3789230": {
-      "rank": 1785,
+      "rank": 1788,
       "estimate": "15k+",
       "name": "Kalit"
     },
     "3804760": {
-      "rank": 1128,
+      "rank": 1127,
       "estimate": "25k+",
       "name": "Feather's Edge"
     },
     "3991970": {
-      "rank": 3579,
+      "rank": 3588,
       "estimate": "<7k",
       "name": "30 Days in Garage"
     },
     "4026510": {
-      "rank": 1829,
+      "rank": 1831,
       "estimate": "15k+",
       "name": "Lucid Falls"
     },
     "4065560": {
-      "rank": 4580,
+      "rank": 4587,
       "estimate": "<7k",
       "name": "Sign of Silence: 99 Nights"
     },
     "4217310": {
-      "rank": 4520,
+      "rank": 4528,
       "estimate": "<7k",
       "name": "Genes of Glory"
     },
     "4374530": {
-      "rank": 951,
+      "rank": 950,
       "estimate": "40k+",
       "name": "Keep It Up!"
     },
@@ -120,9 +120,14 @@
       "name": "Alien: Isolation 2"
     },
     "4801140": {
-      "rank": 3742,
+      "rank": 3746,
       "estimate": "<7k",
       "name": "I Don't Do Quests Anymore..."
+    },
+    "5402540": {
+      "rank": 5691,
+      "estimate": "<7k",
+      "name": "UNFIT"
     }
   }
 }
