@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-04T22:48:54.500Z",
-  "entryCount": 36,
+  "updatedAt": "2026-12-05T08:12:08.018Z",
+  "entryCount": 37,
   "entries": {
     "427940": {
       "rank": 24,
@@ -135,6 +135,13 @@
       "estimate": "<7k",
       "name": "Stratego® Online",
       "releaseDate": "2026-07-20",
+      "source": "tracked"
+    },
+    "2787860": {
+      "rank": 4867,
+      "estimate": "<7k",
+      "name": "Mythical Whalers",
+      "releaseDate": "2026-12-04",
       "source": "tracked"
     },
     "2807960": {

@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-04T22:48:54.500Z",
-  "entryCount": 29,
+  "updatedAt": "2026-12-05T08:12:08.018Z",
+  "entryCount": 30,
   "entries": {
     "1071140": {
       "rank": 202,
@@ -184,6 +184,13 @@
       "estimate": "<7k",
       "name": "In Search of Freedom",
       "releaseDate": "2026-08-29",
+      "source": "tracked"
+    },
+    "4459420": {
+      "rank": 4123,
+      "estimate": "<7k",
+      "name": "Moonlight Cornelia",
+      "releaseDate": "2026-12-04",
       "source": "tracked"
     },
     "4696180": {

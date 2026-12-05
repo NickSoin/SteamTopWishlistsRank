@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-04T22:48:54.500Z",
-  "entryCount": 40,
+  "updatedAt": "2026-12-05T08:12:08.018Z",
+  "entryCount": 41,
   "entries": {
     "252190": {
       "rank": 1772,
@@ -284,6 +284,13 @@
       "estimate": "<7k",
       "name": "Ultimate Blacksmith Tycoon ~The Appraiser-Shopkeeper Conquers the Blacksmith Trade~",
       "releaseDate": "2026-06-13",
+      "source": "tracked"
+    },
+    "5536190": {
+      "rank": 5212,
+      "estimate": "<7k",
+      "name": "Shellcrushers",
+      "releaseDate": "2026-12-04",
       "source": "tracked"
     }
   }

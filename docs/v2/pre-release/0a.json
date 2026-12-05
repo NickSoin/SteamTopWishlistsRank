@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-04T22:48:54.500Z",
-  "entryCount": 34,
+  "updatedAt": "2026-12-05T08:12:08.018Z",
+  "entryCount": 35,
   "entries": {
     "983380": {
       "rank": 234,
@@ -240,6 +240,13 @@
       "estimate": "7k+",
       "name": "Trailmakers - Downtown Drive",
       "releaseDate": "2026-09-24",
+      "source": "tracked"
+    },
+    "5469630": {
+      "rank": 5210,
+      "estimate": "<7k",
+      "name": "ASCII Realms",
+      "releaseDate": "2026-12-04",
       "source": "tracked"
     }
   }

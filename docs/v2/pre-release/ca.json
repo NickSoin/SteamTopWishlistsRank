@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-04T22:48:54.500Z",
-  "entryCount": 41,
+  "updatedAt": "2026-12-05T08:12:08.018Z",
+  "entryCount": 42,
   "entries": {
     "757310": {
       "rank": 43,
@@ -198,6 +198,13 @@
       "estimate": "15k+",
       "name": "Train Sim World® 6: West Coast Main Line Trent Valley: Milton Keynes - Crewe Route Add-On",
       "releaseDate": "2026-06-09",
+      "source": "tracked"
+    },
+    "4071450": {
+      "rank": 2441,
+      "estimate": "7k+",
+      "name": "Pink Light",
+      "releaseDate": "2026-12-04",
       "source": "tracked"
     },
     "4103580": {
