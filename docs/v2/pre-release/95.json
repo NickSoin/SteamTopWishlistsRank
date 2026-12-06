@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-06T01:55:46.549Z",
-  "entryCount": 45,
+  "updatedAt": "2026-12-06T14:40:28.847Z",
+  "entryCount": 46,
   "entries": {
     "729000": {
       "rank": 169,
@@ -228,6 +228,13 @@
       "estimate": "7k+",
       "name": "Ministry of Truth: False Memory",
       "releaseDate": "2026-08-19",
+      "source": "tracked"
+    },
+    "3521810": {
+      "rank": 3051,
+      "estimate": "<7k",
+      "name": "Team Buddies",
+      "releaseDate": "2026-12-06",
       "source": "tracked"
     },
     "3635490": {

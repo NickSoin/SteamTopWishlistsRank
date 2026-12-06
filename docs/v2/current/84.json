@@ -1,36 +1,36 @@
 {
   "schemaVersion": 2,
   "kind": "current",
-  "updatedAt": "2026-12-06T01:55:46.549Z",
-  "entryCount": 21,
+  "updatedAt": "2026-12-06T14:40:28.847Z",
+  "entryCount": 22,
   "entries": {
     "1313210": {
-      "rank": 2035,
+      "rank": 2038,
       "estimate": "7k+",
       "name": "Nimoyd - Survival Sandbox"
     },
     "1327200": {
-      "rank": 2730,
+      "rank": 2739,
       "estimate": "7k+",
       "name": "Redneck Party"
     },
     "1466310": {
-      "rank": 2229,
+      "rank": 2234,
       "estimate": "7k+",
       "name": "AC-130 Gunship Operator"
     },
     "1814690": {
-      "rank": 5625,
+      "rank": 5631,
       "estimate": "<7k",
       "name": "Zid Journey"
     },
     "2111370": {
-      "rank": 4295,
+      "rank": 4307,
       "estimate": "<7k",
       "name": "Covert Critter"
     },
     "2413960": {
-      "rank": 3384,
+      "rank": 3393,
       "estimate": "<7k",
       "name": "Dark"
     },
@@ -40,57 +40,57 @@
       "name": "Canyons"
     },
     "2784150": {
-      "rank": 3484,
+      "rank": 3495,
       "estimate": "<7k",
       "name": "The Last Rose"
     },
     "2823570": {
-      "rank": 3113,
+      "rank": 3118,
       "estimate": "<7k",
       "name": "Netcode Warriors"
     },
     "3091260": {
-      "rank": 2786,
+      "rank": 2796,
       "estimate": "7k+",
       "name": "Darkbound"
     },
     "3123420": {
-      "rank": 2887,
+      "rank": 2804,
       "estimate": "7k+",
       "name": "领航员计划 Navigator Project"
     },
     "3205960": {
-      "rank": 3945,
+      "rank": 3951,
       "estimate": "<7k",
       "name": "Succubus Memories"
     },
     "3630010": {
-      "rank": 1729,
+      "rank": 1730,
       "estimate": "15k+",
       "name": "CoopRooms"
     },
     "3885720": {
-      "rank": 1298,
+      "rank": 1300,
       "estimate": "25k+",
       "name": "Murals"
     },
     "4055780": {
-      "rank": 1647,
+      "rank": 1648,
       "estimate": "15k+",
       "name": "Gunship Origins"
     },
     "4065790": {
-      "rank": 3240,
+      "rank": 3241,
       "estimate": "<7k",
       "name": "Choo Choo Defenders"
     },
     "4234750": {
-      "rank": 726,
+      "rank": 717,
       "estimate": "40k+",
       "name": "Kaiju Princess: Super Survivor Showdown"
     },
     "4271520": {
-      "rank": 803,
+      "rank": 805,
       "estimate": "40k+",
       "name": "The Pines"
     },
@@ -105,9 +105,14 @@
       "name": "Fallgrade"
     },
     "5057350": {
-      "rank": 798,
+      "rank": 797,
       "estimate": "40k+",
       "name": "WonderPaws"
+    },
+    "5643410": {
+      "rank": 5783,
+      "estimate": "<7k",
+      "name": "Drink the Ocean"
     }
   }
 }
