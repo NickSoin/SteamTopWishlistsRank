@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-05T18:51:34.248Z",
-  "entryCount": 38,
+  "updatedAt": "2026-12-06T01:55:46.549Z",
+  "entryCount": 39,
   "entries": {
     "950620": {
       "rank": 254,
@@ -154,6 +154,13 @@
       "name": "Aviassembly",
       "releaseDate": "2025-04-11",
       "source": "historical"
+    },
+    "2698140": {
+      "rank": 7176,
+      "estimate": "<7k",
+      "name": "Graalonline Worlds",
+      "releaseDate": "2026-12-05",
+      "source": "tracked"
     },
     "2704090": {
       "rank": 1475,
