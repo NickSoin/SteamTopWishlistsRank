@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-06T22:32:59.339Z",
-  "entryCount": 47,
+  "updatedAt": "2026-12-07T08:41:30.390Z",
+  "entryCount": 48,
   "entries": {
     "406160": {
       "rank": 927,
@@ -256,6 +256,13 @@
       "estimate": "<7k",
       "name": "Finding Polka",
       "releaseDate": "2026-08-11",
+      "source": "tracked"
+    },
+    "4168190": {
+      "rank": 1064,
+      "estimate": "25k+",
+      "name": "Crimson Banner: War of Liberation",
+      "releaseDate": "2026-12-06",
       "source": "tracked"
     },
     "4239290": {

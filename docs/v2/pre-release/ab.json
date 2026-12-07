@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-06T22:32:59.339Z",
-  "entryCount": 42,
+  "updatedAt": "2026-12-07T08:41:30.390Z",
+  "entryCount": 43,
   "entries": {
     "315210": {
       "rank": 48,
@@ -236,6 +236,13 @@
       "name": "Innocent Grape",
       "releaseDate": "2024-06-21",
       "source": "historical"
+    },
+    "3573190": {
+      "rank": 4590,
+      "estimate": "<7k",
+      "name": "Revive! Onsen Town!",
+      "releaseDate": "2026-12-06",
+      "source": "tracked"
     },
     "3604100": {
       "rank": 7909,

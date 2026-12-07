@@ -1,36 +1,36 @@
 {
   "schemaVersion": 2,
   "kind": "current",
-  "updatedAt": "2026-12-06T22:32:59.339Z",
-  "entryCount": 17,
+  "updatedAt": "2026-12-07T08:41:30.390Z",
+  "entryCount": 19,
   "entries": {
     "705570": {
-      "rank": 5438,
+      "rank": 5442,
       "estimate": "<7k",
       "name": "Tayutama 2-you're the only one- ENG ver."
     },
     "1188950": {
-      "rank": 5555,
+      "rank": 5560,
       "estimate": "<7k",
       "name": "Airhack: Hacking"
     },
     "1234880": {
-      "rank": 4076,
+      "rank": 4079,
       "estimate": "<7k",
       "name": "Troll Hunter VR"
     },
     "1238390": {
-      "rank": 3061,
+      "rank": 3064,
       "estimate": "<7k",
       "name": "This Dead Winter"
     },
     "2120560": {
-      "rank": 4616,
+      "rank": 4623,
       "estimate": "<7k",
       "name": "The Open World Survival Craft Hunters"
     },
     "2353010": {
-      "rank": 1631,
+      "rank": 1632,
       "estimate": "15k+",
       "name": "Pale Dots"
     },
@@ -40,7 +40,7 @@
       "name": "ONTOS"
     },
     "2953140": {
-      "rank": 4327,
+      "rank": 4335,
       "estimate": "<7k",
       "name": "Furry Fairy Tales"
     },
@@ -50,17 +50,17 @@
       "name": "Persona 4 Revival"
     },
     "2991520": {
-      "rank": 4674,
+      "rank": 4677,
       "estimate": "<7k",
       "name": "Loop : Beginning Of Never Ending Journey"
     },
     "3045530": {
-      "rank": 1827,
+      "rank": 1828,
       "estimate": "15k+",
       "name": "HEAVY AS STONE"
     },
     "3969610": {
-      "rank": 3415,
+      "rank": 3418,
       "estimate": "<7k",
       "name": "Job Fit For a Devil"
     },
@@ -70,24 +70,34 @@
       "name": "The Missing Tail"
     },
     "4280370": {
-      "rank": 5309,
+      "rank": 5313,
       "estimate": "<7k",
       "name": "Distantia"
     },
+    "4340180": {
+      "rank": 5654,
+      "estimate": "<7k",
+      "name": "Ash of the Covenant"
+    },
     "4351810": {
-      "rank": 1748,
+      "rank": 1743,
       "estimate": "15k+",
       "name": "A Short Quest"
     },
     "4522410": {
-      "rank": 3400,
+      "rank": 3355,
       "estimate": "<7k",
       "name": "Ember Express"
     },
     "5038420": {
-      "rank": 5616,
+      "rank": 5619,
       "estimate": "<7k",
       "name": "I Hear the Forest"
+    },
+    "5348660": {
+      "rank": 5762,
+      "estimate": "<7k",
+      "name": "Calm Bricks"
     }
   }
 }
