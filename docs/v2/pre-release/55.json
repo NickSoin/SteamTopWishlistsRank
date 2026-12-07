@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-06T14:40:28.847Z",
-  "entryCount": 23,
+  "updatedAt": "2026-12-06T22:32:59.339Z",
+  "entryCount": 24,
   "entries": {
     "699130": {
       "rank": 139,
@@ -156,6 +156,13 @@
       "estimate": "<7k",
       "name": "Airport City Transport Manager",
       "releaseDate": "2026-08-31",
+      "source": "tracked"
+    },
+    "4605230": {
+      "rank": 4948,
+      "estimate": "<7k",
+      "name": "Your Drunken Girl",
+      "releaseDate": "2026-12-06",
       "source": "tracked"
     },
     "5190030": {

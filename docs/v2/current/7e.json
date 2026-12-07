@@ -1,61 +1,61 @@
 {
   "schemaVersion": 2,
   "kind": "current",
-  "updatedAt": "2026-12-06T14:40:28.847Z",
-  "entryCount": 26,
+  "updatedAt": "2026-12-06T22:32:59.339Z",
+  "entryCount": 27,
   "entries": {
     "654860": {
-      "rank": 4532,
+      "rank": 4541,
       "estimate": "<7k",
       "name": "Panic in Puzzle World"
     },
     "1620240": {
-      "rank": 4203,
+      "rank": 4209,
       "estimate": "<7k",
       "name": "Best Mall Simulator"
     },
     "2103670": {
-      "rank": 5734,
+      "rank": 5744,
       "estimate": "<7k",
       "name": "Sword Islands"
     },
     "2140200": {
-      "rank": 4314,
+      "rank": 4322,
       "estimate": "<7k",
       "name": "Resolve"
     },
     "2147700": {
-      "rank": 5222,
+      "rank": 5227,
       "estimate": "<7k",
       "name": "Umbral Core"
     },
     "2273650": {
-      "rank": 3621,
+      "rank": 3627,
       "estimate": "<7k",
       "name": "SCP: JOSIE"
     },
     "2388620": {
-      "rank": 194,
+      "rank": 195,
       "estimate": "200k+",
       "name": "D.O.R.F. Real-Time Strategic Conflict"
     },
     "2749920": {
-      "rank": 982,
+      "rank": 989,
       "estimate": "40k+",
       "name": "The Transylvania Adventure of Simon Quest"
     },
     "2853290": {
-      "rank": 2411,
+      "rank": 2415,
       "estimate": "7k+",
       "name": "Free Stars: Children of Infinity"
     },
     "3151140": {
-      "rank": 1851,
+      "rank": 1850,
       "estimate": "15k+",
       "name": "Shelf Heroes"
     },
     "3197890": {
-      "rank": 1522,
+      "rank": 1523,
       "estimate": "15k+",
       "name": "LURKS WITHIN WALLS"
     },
@@ -65,12 +65,12 @@
       "name": "Bergfried"
     },
     "3765000": {
-      "rank": 3113,
+      "rank": 3114,
       "estimate": "<7k",
       "name": "Seaworks: Trap Season"
     },
     "3851280": {
-      "rank": 5758,
+      "rank": 5766,
       "estimate": "<7k",
       "name": "WHODUNNIT"
     },
@@ -80,59 +80,64 @@
       "name": "Total War: WARHAMMER 40,000"
     },
     "4202270": {
-      "rank": 3739,
+      "rank": 3746,
       "estimate": "<7k",
       "name": "Husk Protocol"
     },
     "4232310": {
-      "rank": 5655,
+      "rank": 5586,
       "estimate": "<7k",
       "name": "StalSide"
     },
     "4377480": {
-      "rank": 1503,
+      "rank": 1502,
       "estimate": "15k+",
       "name": "Burn-9"
     },
     "4564640": {
-      "rank": 1411,
+      "rank": 1413,
       "estimate": "25k+",
       "name": "SATED"
     },
     "4568330": {
-      "rank": 4321,
+      "rank": 4328,
       "estimate": "<7k",
       "name": "Curse Of The Abandoned Floor"
     },
     "4568460": {
-      "rank": 4723,
+      "rank": 4730,
       "estimate": "<7k",
       "name": "TIL THEY CROAK"
     },
     "4765520": {
-      "rank": 4908,
+      "rank": 4912,
       "estimate": "<7k",
       "name": "Beyond The Frame"
     },
     "4788240": {
-      "rank": 337,
+      "rank": 339,
       "estimate": "80k+",
       "name": "Night Shift Hospital"
     },
     "5149680": {
-      "rank": 4499,
+      "rank": 4438,
       "estimate": "<7k",
       "name": "Kiosco Simulator"
     },
     "5458740": {
-      "rank": 3057,
-      "estimate": "<7k",
+      "rank": 2888,
+      "estimate": "7k+",
       "name": "DataCenter Tycoon"
     },
     "5496250": {
-      "rank": 1100,
+      "rank": 1084,
       "estimate": "25k+",
       "name": "D1AL+ogue : Hardwire"
+    },
+    "5568300": {
+      "rank": 5681,
+      "estimate": "<7k",
+      "name": "Rig'n'Roll: GOLD"
     }
   }
 }
