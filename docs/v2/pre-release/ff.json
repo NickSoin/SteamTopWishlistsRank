@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-07T08:41:30.390Z",
-  "entryCount": 50,
+  "updatedAt": "2026-12-08T00:11:14.923Z",
+  "entryCount": 52,
   "entries": {
     "553540": {
       "rank": 73,
@@ -328,6 +328,13 @@
       "releaseDate": "2026-11-05",
       "source": "tracked"
     },
+    "5026140": {
+      "rank": 1050,
+      "estimate": "25k+",
+      "name": "Warhammer 40,000: Darktide - Sisters Novitiate Class",
+      "releaseDate": "2026-12-07",
+      "source": "tracked"
+    },
     "5064340": {
       "rank": 570,
       "estimate": "40k+",
@@ -340,6 +347,13 @@
       "estimate": "25k+",
       "name": "Disney Dreamlight Valley: The Keepsake Sea",
       "releaseDate": "2026-11-18",
+      "source": "tracked"
+    },
+    "5117550": {
+      "rank": 525,
+      "estimate": "40k+",
+      "name": "Fart Together",
+      "releaseDate": "2026-12-07",
       "source": "tracked"
     },
     "5193770": {

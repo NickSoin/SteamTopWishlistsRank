@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-07T08:41:30.390Z",
-  "entryCount": 49,
+  "updatedAt": "2026-12-08T00:11:14.923Z",
+  "entryCount": 50,
   "entries": {
     "809060": {
       "rank": 695,
@@ -347,6 +347,13 @@
       "estimate": "<7k",
       "name": "Magic Circle Generator",
       "releaseDate": "2026-09-27",
+      "source": "tracked"
+    },
+    "4979800": {
+      "rank": 1994,
+      "estimate": "15k+",
+      "name": "A Fortnight at Frenni Fazclaire's: The Duology",
+      "releaseDate": "2026-12-07",
       "source": "tracked"
     }
   }

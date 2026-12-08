@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-07T08:41:30.390Z",
-  "entryCount": 41,
+  "updatedAt": "2026-12-08T00:11:14.923Z",
+  "entryCount": 42,
   "entries": {
     "975370": {
       "rank": 8,
@@ -117,6 +117,13 @@
       "name": "MiSide",
       "releaseDate": "2024-12-10",
       "source": "historical"
+    },
+    "2547010": {
+      "rank": 590,
+      "estimate": "40k+",
+      "name": "Mik",
+      "releaseDate": "2026-12-07",
+      "source": "tracked"
     },
     "2649480": {
       "rank": 1005,

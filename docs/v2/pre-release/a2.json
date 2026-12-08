@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-07T08:41:30.390Z",
-  "entryCount": 48,
+  "updatedAt": "2026-12-08T00:11:14.923Z",
+  "entryCount": 49,
   "entries": {
     "406160": {
       "rank": 927,
@@ -340,6 +340,13 @@
       "estimate": "25k+",
       "name": "Tidy Up Together",
       "releaseDate": "2026-08-14",
+      "source": "tracked"
+    },
+    "5112150": {
+      "rank": 3191,
+      "estimate": "<7k",
+      "name": "Steel Wolverines: Modern Armored Combat",
+      "releaseDate": "2026-12-07",
       "source": "tracked"
     }
   }

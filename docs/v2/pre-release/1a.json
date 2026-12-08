@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-07T08:41:30.390Z",
-  "entryCount": 47,
+  "updatedAt": "2026-12-08T00:11:14.923Z",
+  "entryCount": 48,
   "entries": {
     "812910": {
       "rank": 1037,
@@ -333,6 +333,13 @@
       "estimate": "<7k",
       "name": "Who's Cheating?",
       "releaseDate": "2026-10-16",
+      "source": "tracked"
+    },
+    "5138990": {
+      "rank": 321,
+      "estimate": "80k+",
+      "name": "Unharvest",
+      "releaseDate": "2026-12-07",
       "source": "tracked"
     }
   }

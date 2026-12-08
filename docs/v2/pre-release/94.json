@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-07T08:41:30.390Z",
-  "entryCount": 39,
+  "updatedAt": "2026-12-08T00:11:14.923Z",
+  "entryCount": 40,
   "entries": {
     "1209470": {
       "rank": 50,
@@ -214,6 +214,13 @@
       "estimate": "<7k",
       "name": "137",
       "releaseDate": "2026-08-31",
+      "source": "tracked"
+    },
+    "3734220": {
+      "rank": 121,
+      "estimate": "200k+",
+      "name": "Guns of Eschaton",
+      "releaseDate": "2026-12-07",
       "source": "tracked"
     },
     "3764290": {

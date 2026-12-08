@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-07T08:41:30.390Z",
-  "entryCount": 41,
+  "updatedAt": "2026-12-08T00:11:14.923Z",
+  "entryCount": 42,
   "entries": {
     "252190": {
       "rank": 1772,
@@ -284,6 +284,13 @@
       "estimate": "<7k",
       "name": "Ultimate Blacksmith Tycoon ~The Appraiser-Shopkeeper Conquers the Blacksmith Trade~",
       "releaseDate": "2026-06-13",
+      "source": "tracked"
+    },
+    "5004930": {
+      "rank": 4841,
+      "estimate": "<7k",
+      "name": "Fish Them All!",
+      "releaseDate": "2026-12-07",
       "source": "tracked"
     },
     "5536190": {

@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-07T08:41:30.390Z",
-  "entryCount": 41,
+  "updatedAt": "2026-12-08T00:11:14.923Z",
+  "entryCount": 42,
   "entries": {
     "1167100": {
       "rank": 379,
@@ -284,6 +284,13 @@
       "estimate": "<7k",
       "name": "Mikael The Apprentice Merchant",
       "releaseDate": "2026-12-04",
+      "source": "tracked"
+    },
+    "4891730": {
+      "rank": 3543,
+      "estimate": "<7k",
+      "name": "Somnium Space",
+      "releaseDate": "2026-12-07",
       "source": "tracked"
     },
     "5221510": {

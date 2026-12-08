@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-07T08:41:30.390Z",
-  "entryCount": 38,
+  "updatedAt": "2026-12-08T00:11:14.923Z",
+  "entryCount": 40,
   "entries": {
     "858710": {
       "rank": 35,
@@ -253,6 +253,13 @@
       "releaseDate": "2026-06-16",
       "source": "tracked"
     },
+    "4794160": {
+      "rank": 9968,
+      "estimate": "<7k",
+      "name": "Catacomb",
+      "releaseDate": "2026-12-07",
+      "source": "tracked"
+    },
     "4843820": {
       "rank": 3320,
       "estimate": "<7k",
@@ -272,6 +279,13 @@
       "estimate": "<7k",
       "name": "Rent Due",
       "releaseDate": "2026-08-04",
+      "source": "tracked"
+    },
+    "5026150": {
+      "rank": 905,
+      "estimate": "40k+",
+      "name": "Warhammer 40,000: Darktide - Sisters Novitiate Class Deluxe Edition",
+      "releaseDate": "2026-12-07",
       "source": "tracked"
     }
   }

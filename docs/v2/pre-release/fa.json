@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-07T08:41:30.390Z",
-  "entryCount": 40,
+  "updatedAt": "2026-12-08T00:11:14.923Z",
+  "entryCount": 41,
   "entries": {
     "506480": {
       "rank": 980,
@@ -279,6 +279,13 @@
       "estimate": "<7k",
       "name": "Overhatched",
       "releaseDate": "2026-08-21",
+      "source": "tracked"
+    },
+    "5071950": {
+      "rank": 1794,
+      "estimate": "15k+",
+      "name": "Milk Homestead",
+      "releaseDate": "2026-12-07",
       "source": "tracked"
     },
     "5207980": {

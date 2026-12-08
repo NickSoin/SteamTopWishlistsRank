@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-07T08:41:30.390Z",
-  "entryCount": 29,
+  "updatedAt": "2026-12-08T00:11:14.923Z",
+  "entryCount": 30,
   "entries": {
     "1086940": {
       "rank": 3,
@@ -205,6 +205,13 @@
       "estimate": "<7k",
       "name": "All Rats on Deck",
       "releaseDate": "2026-12-03",
+      "source": "tracked"
+    },
+    "4943260": {
+      "rank": 3350,
+      "estimate": "<7k",
+      "name": "Tin Coffins",
+      "releaseDate": "2026-12-07",
       "source": "tracked"
     }
   }

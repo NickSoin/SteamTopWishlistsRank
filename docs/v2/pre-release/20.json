@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-07T08:41:30.390Z",
-  "entryCount": 44,
+  "updatedAt": "2026-12-08T00:11:14.923Z",
+  "entryCount": 45,
   "entries": {
     "628740": {
       "rank": 647,
@@ -310,6 +310,13 @@
       "estimate": "<7k",
       "name": "Carnival: Tidy Up!",
       "releaseDate": "2026-11-26",
+      "source": "tracked"
+    },
+    "5376840": {
+      "rank": 2942,
+      "estimate": "7k+",
+      "name": "Alt Video - Personal Retro Video Store",
+      "releaseDate": "2026-12-07",
       "source": "tracked"
     }
   }

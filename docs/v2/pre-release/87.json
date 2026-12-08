@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-07T08:41:30.390Z",
-  "entryCount": 49,
+  "updatedAt": "2026-12-08T00:11:14.923Z",
+  "entryCount": 50,
   "entries": {
     "1039100": {
       "rank": 184,
@@ -241,6 +241,13 @@
       "name": "Forsaker:DingDing&Blade",
       "releaseDate": "2025-09-23",
       "source": "historical"
+    },
+    "3462780": {
+      "rank": 6578,
+      "estimate": "<7k",
+      "name": "Bee Space",
+      "releaseDate": "2026-12-07",
+      "source": "tracked"
     },
     "3943690": {
       "rank": 4224,

@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-07T08:41:30.390Z",
-  "entryCount": 41,
+  "updatedAt": "2026-12-08T00:11:14.923Z",
+  "entryCount": 42,
   "entries": {
     "716350": {
       "rank": 688,
@@ -190,6 +190,13 @@
       "estimate": "7k+",
       "name": "Hillshade Farm",
       "releaseDate": "2026-05-21",
+      "source": "tracked"
+    },
+    "3749760": {
+      "rank": 1871,
+      "estimate": "15k+",
+      "name": "Sushi On Wheels",
+      "releaseDate": "2026-12-07",
       "source": "tracked"
     },
     "3810680": {

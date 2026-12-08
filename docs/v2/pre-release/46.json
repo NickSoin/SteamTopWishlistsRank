@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-07T08:41:30.390Z",
-  "entryCount": 42,
+  "updatedAt": "2026-12-08T00:11:14.923Z",
+  "entryCount": 43,
   "entries": {
     "412020": {
       "rank": 3,
@@ -228,6 +228,13 @@
       "estimate": "<7k",
       "name": "Phantom Tower",
       "releaseDate": "2026-07-13",
+      "source": "tracked"
+    },
+    "4163520": {
+      "rank": 2952,
+      "estimate": "7k+",
+      "name": "Mermaids are Seafood",
+      "releaseDate": "2026-12-07",
       "source": "tracked"
     },
     "4307340": {
