@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-08T00:11:14.923Z",
-  "entryCount": 53,
+  "updatedAt": "2026-12-08T11:24:11.979Z",
+  "entryCount": 54,
   "entries": {
     "830540": {
       "rank": 1466,
@@ -381,6 +381,13 @@
       "estimate": "<7k",
       "name": "LYSSA: Goddess of Rage",
       "releaseDate": "2026-12-04",
+      "source": "tracked"
+    },
+    "5478910": {
+      "rank": 3862,
+      "estimate": "<7k",
+      "name": "UNKNOWN PASSENGER 47",
+      "releaseDate": "2026-12-07",
       "source": "tracked"
     }
   }

@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-08T00:11:14.923Z",
-  "entryCount": 41,
+  "updatedAt": "2026-12-08T11:24:11.979Z",
+  "entryCount": 42,
   "entries": {
     "1060230": {
       "rank": 254,
@@ -289,6 +289,13 @@
       "estimate": "<7k",
       "name": "Desktop Mascot Nunu-nui",
       "releaseDate": "2026-06-18",
+      "source": "tracked"
+    },
+    "5354250": {
+      "rank": 2528,
+      "estimate": "7k+",
+      "name": "Jurassic World Evolution 3: Sanctuary Expansion",
+      "releaseDate": "2026-12-08",
       "source": "tracked"
     }
   }

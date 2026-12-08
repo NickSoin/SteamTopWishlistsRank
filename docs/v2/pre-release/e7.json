@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-08T00:11:14.923Z",
-  "entryCount": 38,
+  "updatedAt": "2026-12-08T11:24:11.979Z",
+  "entryCount": 39,
   "entries": {
     "429380": {
       "rank": 36,
@@ -167,6 +167,13 @@
       "estimate": "<7k",
       "name": "Flawed Tactics",
       "releaseDate": "2026-07-01",
+      "source": "tracked"
+    },
+    "2659460": {
+      "rank": 1457,
+      "estimate": "25k+",
+      "name": "Blood of Rome",
+      "releaseDate": "2026-12-08",
       "source": "tracked"
     },
     "2779120": {
