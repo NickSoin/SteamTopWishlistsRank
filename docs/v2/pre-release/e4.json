@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-09T01:22:45.352Z",
-  "entryCount": 50,
+  "updatedAt": "2026-12-09T19:17:09.612Z",
+  "entryCount": 51,
   "entries": {
     "774791": {
       "rank": 539,
@@ -352,6 +352,13 @@
       "estimate": "40k+",
       "name": "Potato Please",
       "releaseDate": "2026-11-03",
+      "source": "tracked"
+    },
+    "5478920": {
+      "rank": 869,
+      "estimate": "40k+",
+      "name": "The Planet Crafter - Magnetaris",
+      "releaseDate": "2026-12-08",
       "source": "tracked"
     }
   }

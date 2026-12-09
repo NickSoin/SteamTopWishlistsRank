@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-09T01:22:45.352Z",
-  "entryCount": 37,
+  "updatedAt": "2026-12-09T19:17:09.612Z",
+  "entryCount": 38,
   "entries": {
     "423640": {
       "rank": 509,
@@ -256,6 +256,13 @@
       "estimate": "<7k",
       "name": "Crown Caps Soccer",
       "releaseDate": "2026-06-10",
+      "source": "tracked"
+    },
+    "5164050": {
+      "rank": 1603,
+      "estimate": "15k+",
+      "name": "theHunter: Call of the Wild™ - Texas Hunting Reserve",
+      "releaseDate": "2026-12-08",
       "source": "tracked"
     },
     "5169440": {

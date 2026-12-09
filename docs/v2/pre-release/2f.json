@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-09T01:22:45.352Z",
-  "entryCount": 45,
+  "updatedAt": "2026-12-09T19:17:09.612Z",
+  "entryCount": 46,
   "entries": {
     "787510": {
       "rank": 1631,
@@ -321,6 +321,13 @@
       "estimate": "7k+",
       "name": "A Place for Every Potion",
       "releaseDate": "2026-10-28",
+      "source": "tracked"
+    },
+    "5484940": {
+      "rank": 4419,
+      "estimate": "<7k",
+      "name": "World League Football",
+      "releaseDate": "2026-12-09",
       "source": "tracked"
     }
   }

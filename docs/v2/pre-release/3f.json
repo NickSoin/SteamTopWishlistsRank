@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-09T01:22:45.352Z",
-  "entryCount": 37,
+  "updatedAt": "2026-12-09T19:17:09.612Z",
+  "entryCount": 38,
   "entries": {
     "546560": {
       "rank": 11,
@@ -254,6 +254,13 @@
       "estimate": "<7k",
       "name": "Chronicles Of The Sinner",
       "releaseDate": "2026-10-29",
+      "source": "tracked"
+    },
+    "4885090": {
+      "rank": 3915,
+      "estimate": "<7k",
+      "name": "LEVELS",
+      "releaseDate": "2026-12-08",
       "source": "tracked"
     },
     "5534070": {

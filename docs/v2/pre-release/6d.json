@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-09T01:22:45.352Z",
-  "entryCount": 48,
+  "updatedAt": "2026-12-09T19:17:09.612Z",
+  "entryCount": 49,
   "entries": {
     "680420": {
       "rank": 15,
@@ -346,6 +346,13 @@
       "estimate": "7k+",
       "name": "Fish It!: Sort the Aquarium Shop",
       "releaseDate": "2026-11-24",
+      "source": "tracked"
+    },
+    "5473430": {
+      "rank": 1744,
+      "estimate": "15k+",
+      "name": "Wartales - Expansion: Knights of Fardensa",
+      "releaseDate": "2026-12-09",
       "source": "tracked"
     }
   }

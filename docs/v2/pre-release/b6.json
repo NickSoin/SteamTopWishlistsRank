@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-09T01:22:45.352Z",
-  "entryCount": 44,
+  "updatedAt": "2026-12-09T19:17:09.612Z",
+  "entryCount": 45,
   "entries": {
     "780310": {
       "rank": 16,
@@ -230,6 +230,13 @@
       "estimate": "<7k",
       "name": "Blackstar Ranger",
       "releaseDate": "2026-10-28",
+      "source": "tracked"
+    },
+    "3418870": {
+      "rank": 1589,
+      "estimate": "15k+",
+      "name": "Ninja Baseball League-Man: Bases Loaded",
+      "releaseDate": "2026-12-09",
       "source": "tracked"
     },
     "3498720": {

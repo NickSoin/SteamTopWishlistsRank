@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-09T01:22:45.352Z",
-  "entryCount": 36,
+  "updatedAt": "2026-12-09T19:17:09.612Z",
+  "entryCount": 37,
   "entries": {
     "941460": {
       "rank": 36,
@@ -251,6 +251,13 @@
       "estimate": "<7k",
       "name": "Symptoms of Infection",
       "releaseDate": "2026-06-28",
+      "source": "tracked"
+    },
+    "4842990": {
+      "rank": 4032,
+      "estimate": "<7k",
+      "name": "Barnburners",
+      "releaseDate": "2026-12-08",
       "source": "tracked"
     },
     "4887360": {

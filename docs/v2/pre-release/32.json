@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-09T01:22:45.352Z",
-  "entryCount": 43,
+  "updatedAt": "2026-12-09T19:17:09.612Z",
+  "entryCount": 45,
   "entries": {
     "851850": {
       "rank": 23,
@@ -238,6 +238,13 @@
       "source": "historical",
       "wishlistUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1792751526182293"
     },
+    "2987920": {
+      "rank": 1648,
+      "estimate": "15k+",
+      "name": "FPV Military Kamikaze Drone Simulator",
+      "releaseDate": "2026-12-09",
+      "source": "tracked"
+    },
     "3422000": {
       "rank": 2701,
       "estimate": "7k+",
@@ -313,6 +320,13 @@
       "estimate": "7k+",
       "name": "Much Bigger Than my Boyfriend",
       "releaseDate": "2026-10-09",
+      "source": "tracked"
+    },
+    "4839490": {
+      "rank": 3427,
+      "estimate": "<7k",
+      "name": "Sugar Lies",
+      "releaseDate": "2026-12-09",
       "source": "tracked"
     }
   }

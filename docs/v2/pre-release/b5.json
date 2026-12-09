@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-09T01:22:45.352Z",
-  "entryCount": 46,
+  "updatedAt": "2026-12-09T19:17:09.612Z",
+  "entryCount": 47,
   "entries": {
     "789150": {
       "rank": 34,
@@ -288,6 +288,13 @@
       "estimate": "<7k",
       "name": "Choice of Life: Floors",
       "releaseDate": "2026-08-13",
+      "source": "tracked"
+    },
+    "4407490": {
+      "rank": 8888,
+      "estimate": "<7k",
+      "name": "Project Prison: Prologue",
+      "releaseDate": "2026-12-09",
       "source": "tracked"
     },
     "4410890": {

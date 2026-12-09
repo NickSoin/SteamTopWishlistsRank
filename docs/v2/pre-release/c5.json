@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-09T01:22:45.352Z",
-  "entryCount": 52,
+  "updatedAt": "2026-12-09T19:17:09.612Z",
+  "entryCount": 53,
   "entries": {
     "595500": {
       "rank": 511,
@@ -370,6 +370,13 @@
       "estimate": "<7k",
       "name": "Female Forge",
       "releaseDate": "2026-11-06",
+      "source": "tracked"
+    },
+    "5249200": {
+      "rank": 1614,
+      "estimate": "15k+",
+      "name": "Caves of Qud: Diaspora",
+      "releaseDate": "2026-12-09",
       "source": "tracked"
     }
   }

@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-09T01:22:45.352Z",
-  "entryCount": 51,
+  "updatedAt": "2026-12-09T19:17:09.612Z",
+  "entryCount": 52,
   "entries": {
     "534380": {
       "rank": 1,
@@ -305,6 +305,13 @@
       "estimate": "<7k",
       "name": "Orbrix",
       "releaseDate": "2026-12-03",
+      "source": "tracked"
+    },
+    "4375040": {
+      "rank": 4779,
+      "estimate": "<7k",
+      "name": "Dwarfspire",
+      "releaseDate": "2026-12-09",
       "source": "tracked"
     },
     "4582080": {

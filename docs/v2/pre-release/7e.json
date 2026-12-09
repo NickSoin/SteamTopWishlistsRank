@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-09T01:22:45.352Z",
-  "entryCount": 29,
+  "updatedAt": "2026-12-09T19:17:09.612Z",
+  "entryCount": 30,
   "entries": {
     "580640": {
       "rank": 369,
@@ -205,6 +205,13 @@
       "estimate": "<7k",
       "name": "Just Weeding",
       "releaseDate": "2026-11-26",
+      "source": "tracked"
+    },
+    "5568300": {
+      "rank": 5140,
+      "estimate": "<7k",
+      "name": "Rig'n'Roll: GOLD",
+      "releaseDate": "2026-12-09",
       "source": "tracked"
     }
   }

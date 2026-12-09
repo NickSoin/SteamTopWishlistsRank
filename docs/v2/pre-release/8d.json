@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-09T01:22:45.352Z",
-  "entryCount": 37,
+  "updatedAt": "2026-12-09T19:17:09.612Z",
+  "entryCount": 38,
   "entries": {
     "1079230": {
       "rank": 572,
@@ -254,6 +254,13 @@
       "estimate": "25k+",
       "name": "Pool of Radiance: Ruins of Myth Drannor",
       "releaseDate": "2026-11-06",
+      "source": "tracked"
+    },
+    "4911450": {
+      "rank": 2522,
+      "estimate": "7k+",
+      "name": "shatAAAAp!",
+      "releaseDate": "2026-12-09",
       "source": "tracked"
     },
     "4986890": {

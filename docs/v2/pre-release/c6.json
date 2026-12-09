@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-09T01:22:45.352Z",
-  "entryCount": 36,
+  "updatedAt": "2026-12-09T19:17:09.612Z",
+  "entryCount": 37,
   "entries": {
     "894620": {
       "rank": 1864,
@@ -128,6 +128,13 @@
       "name": "Word Factori",
       "releaseDate": "2023-08-03",
       "source": "historical"
+    },
+    "2097940": {
+      "rank": 1075,
+      "estimate": "25k+",
+      "name": "Theatre of War: Rearmed",
+      "releaseDate": "2026-12-09",
+      "source": "tracked"
     },
     "2336580": {
       "rank": 1636,

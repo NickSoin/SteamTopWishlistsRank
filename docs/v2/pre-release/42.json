@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-09T01:22:45.352Z",
-  "entryCount": 38,
+  "updatedAt": "2026-12-09T19:17:09.612Z",
+  "entryCount": 39,
   "entries": {
     "1238450": {
       "rank": 1566,
@@ -254,6 +254,13 @@
       "name": "Steam Controller",
       "releaseDate": "2026-05-04",
       "source": "historical"
+    },
+    "4231210": {
+      "rank": 2034,
+      "estimate": "7k+",
+      "name": "Inn Over Your Head",
+      "releaseDate": "2026-12-09",
+      "source": "tracked"
     },
     "4244210": {
       "rank": 9961,

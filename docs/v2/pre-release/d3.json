@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-09T01:22:45.352Z",
-  "entryCount": 48,
+  "updatedAt": "2026-12-09T19:17:09.612Z",
+  "entryCount": 49,
   "entries": {
     "307950": {
       "rank": 1484,
@@ -237,6 +237,13 @@
       "estimate": "<7k",
       "name": "Travellin Cats in USA",
       "releaseDate": "2026-08-23",
+      "source": "tracked"
+    },
+    "3384600": {
+      "rank": 423,
+      "estimate": "80k+",
+      "name": "Professor Layton and the New World of Steam",
+      "releaseDate": "2026-12-09",
       "source": "tracked"
     },
     "3392290": {

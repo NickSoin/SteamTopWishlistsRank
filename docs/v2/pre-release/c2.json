@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-09T01:22:45.352Z",
-  "entryCount": 32,
+  "updatedAt": "2026-12-09T19:17:09.612Z",
+  "entryCount": 33,
   "entries": {
     "834910": {
       "rank": 9,
@@ -138,6 +138,13 @@
       "name": "myPOPGOES",
       "releaseDate": "2024-08-01",
       "source": "historical"
+    },
+    "2481240": {
+      "rank": 1163,
+      "estimate": "25k+",
+      "name": "HavenCraft",
+      "releaseDate": "2026-12-09",
+      "source": "tracked"
     },
     "2486740": {
       "rank": 999,

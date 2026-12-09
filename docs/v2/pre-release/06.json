@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-09T01:22:45.352Z",
+  "updatedAt": "2026-12-09T19:17:09.612Z",
   "entryCount": 43,
   "entries": {
     "1040200": {
@@ -153,11 +153,11 @@
       "source": "historical"
     },
     "2262630": {
-      "rank": 831,
-      "estimate": "40k+",
+      "rank": 452,
+      "estimate": "80k+",
       "name": "Wish Upon A Llama",
-      "releaseDate": "2026-01-01",
-      "source": "historical"
+      "releaseDate": "2026-12-09",
+      "source": "tracked"
     },
     "2277870": {
       "rank": 2473,

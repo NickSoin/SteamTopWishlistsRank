@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-09T01:22:45.352Z",
-  "entryCount": 48,
+  "updatedAt": "2026-12-09T19:17:09.612Z",
+  "entryCount": 49,
   "entries": {
     "814380": {
       "rank": 1,
@@ -249,6 +249,13 @@
       "estimate": "7k+",
       "name": "Cinema Manager Simulator",
       "releaseDate": "2026-11-12",
+      "source": "tracked"
+    },
+    "3012170": {
+      "rank": 5060,
+      "estimate": "<7k",
+      "name": "The Commentator",
+      "releaseDate": "2026-12-09",
       "source": "tracked"
     },
     "3218570": {

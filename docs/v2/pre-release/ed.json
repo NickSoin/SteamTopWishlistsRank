@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-09T01:22:45.352Z",
-  "entryCount": 26,
+  "updatedAt": "2026-12-09T19:17:09.612Z",
+  "entryCount": 27,
   "entries": {
     "912000": {
       "rank": 895,
@@ -177,6 +177,13 @@
       "estimate": "25k+",
       "name": "Don't Sleep With The Fishes",
       "releaseDate": "2026-06-26",
+      "source": "tracked"
+    },
+    "5208540": {
+      "rank": 352,
+      "estimate": "80k+",
+      "name": "How to Hunt",
+      "releaseDate": "2026-12-09",
       "source": "tracked"
     },
     "5303520": {

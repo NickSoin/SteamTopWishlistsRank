@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-09T01:22:45.352Z",
-  "entryCount": 42,
+  "updatedAt": "2026-12-09T19:17:09.612Z",
+  "entryCount": 43,
   "entries": {
     "975370": {
       "rank": 8,
@@ -298,6 +298,13 @@
       "estimate": "<7k",
       "name": "Task Bar Cube",
       "releaseDate": "2026-10-25",
+      "source": "tracked"
+    },
+    "5167550": {
+      "rank": 949,
+      "estimate": "40k+",
+      "name": "MAR: Millions Are Rising",
+      "releaseDate": "2026-12-09",
       "source": "tracked"
     }
   }
