@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-08T11:24:11.979Z",
-  "entryCount": 51,
+  "updatedAt": "2026-12-09T01:22:45.352Z",
+  "entryCount": 52,
   "entries": {
     "730430": {
       "rank": 1072,
@@ -361,6 +361,13 @@
       "estimate": "40k+",
       "name": "Rip It! Card Collector",
       "releaseDate": "2026-10-30",
+      "source": "tracked"
+    },
+    "5377410": {
+      "rank": 4079,
+      "estimate": "<7k",
+      "name": "King Dies Rich",
+      "releaseDate": "2026-12-08",
       "source": "tracked"
     }
   }

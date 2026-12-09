@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-08T11:24:11.979Z",
-  "entryCount": 44,
+  "updatedAt": "2026-12-09T01:22:45.352Z",
+  "entryCount": 45,
   "entries": {
     "638990": {
       "rank": 135,
@@ -310,6 +310,13 @@
       "estimate": "15k+",
       "name": "Waifu Curator",
       "releaseDate": "2026-11-09",
+      "source": "tracked"
+    },
+    "5189130": {
+      "rank": 1228,
+      "estimate": "25k+",
+      "name": "Gooner Theft Auto Sex",
+      "releaseDate": "2026-12-08",
       "source": "tracked"
     }
   }

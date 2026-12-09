@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-08T11:24:11.979Z",
-  "entryCount": 38,
+  "updatedAt": "2026-12-09T01:22:45.352Z",
+  "entryCount": 39,
   "entries": {
     "397540": {
       "rank": 26,
@@ -193,6 +193,13 @@
       "estimate": "<7k",
       "name": "Cicada Communication",
       "releaseDate": "2026-09-29",
+      "source": "tracked"
+    },
+    "3655100": {
+      "rank": 5408,
+      "estimate": "<7k",
+      "name": "Worker: 7549",
+      "releaseDate": "2026-12-08",
       "source": "tracked"
     },
     "3780790": {

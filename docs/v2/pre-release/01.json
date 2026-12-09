@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-08T11:24:11.979Z",
-  "entryCount": 44,
+  "updatedAt": "2026-12-09T01:22:45.352Z",
+  "entryCount": 45,
   "entries": {
     "427410": {
       "rank": 31,
@@ -240,6 +240,13 @@
       "estimate": "7k+",
       "name": "Verde",
       "releaseDate": "2026-08-12",
+      "source": "tracked"
+    },
+    "3227750": {
+      "rank": 8311,
+      "estimate": "<7k",
+      "name": "Spartacus Blood Arena",
+      "releaseDate": "2026-12-08",
       "source": "tracked"
     },
     "3611760": {

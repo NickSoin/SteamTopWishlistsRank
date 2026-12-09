@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-08T11:24:11.979Z",
-  "entryCount": 44,
+  "updatedAt": "2026-12-09T01:22:45.352Z",
+  "entryCount": 45,
   "entries": {
     "511280": {
       "rank": 886,
@@ -230,6 +230,13 @@
       "estimate": "7k+",
       "name": "WARSHIFT 2",
       "releaseDate": "2026-07-30",
+      "source": "tracked"
+    },
+    "3820000": {
+      "rank": 8140,
+      "estimate": "<7k",
+      "name": "BOT.VINNIK Chess Masters Academy",
+      "releaseDate": "2026-12-08",
       "source": "tracked"
     },
     "3891880": {

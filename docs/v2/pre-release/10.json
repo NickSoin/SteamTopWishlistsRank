@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-08T11:24:11.979Z",
-  "entryCount": 36,
+  "updatedAt": "2026-12-09T01:22:45.352Z",
+  "entryCount": 38,
   "entries": {
     "378690": {
       "rank": 1270,
@@ -165,6 +165,13 @@
       "releaseDate": "2026-10-27",
       "source": "tracked"
     },
+    "2716830": {
+      "rank": 1019,
+      "estimate": "25k+",
+      "name": "Don't Fret",
+      "releaseDate": "2026-12-08",
+      "source": "tracked"
+    },
     "2766910": {
       "rank": 1902,
       "estimate": "15k+",
@@ -247,6 +254,13 @@
       "estimate": "<7k",
       "name": "Dry Meadow",
       "releaseDate": "2026-11-01",
+      "source": "tracked"
+    },
+    "4654240": {
+      "rank": 3187,
+      "estimate": "<7k",
+      "name": "Beyond The Blight",
+      "releaseDate": "2026-12-08",
       "source": "tracked"
     },
     "5057800": {

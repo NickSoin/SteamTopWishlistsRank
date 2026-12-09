@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-08T11:24:11.979Z",
-  "entryCount": 46,
+  "updatedAt": "2026-12-09T01:22:45.352Z",
+  "entryCount": 47,
   "entries": {
     "871540": {
       "rank": 824,
@@ -263,6 +263,13 @@
       "estimate": "<7k",
       "name": "Hell Clock: Cursed War",
       "releaseDate": "2026-07-09",
+      "source": "tracked"
+    },
+    "4150720": {
+      "rank": 20,
+      "estimate": "800k+",
+      "name": "Drunken Goddess Reflux",
+      "releaseDate": "2026-12-08",
       "source": "tracked"
     },
     "4290170": {

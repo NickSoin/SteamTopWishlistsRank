@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-08T11:24:11.979Z",
-  "entryCount": 36,
+  "updatedAt": "2026-12-09T01:22:45.352Z",
+  "entryCount": 37,
   "entries": {
     "423640": {
       "rank": 509,
@@ -186,6 +186,13 @@
       "estimate": "25k+",
       "name": "Stranded & Naked",
       "releaseDate": "2026-10-08",
+      "source": "tracked"
+    },
+    "3422660": {
+      "rank": 5200,
+      "estimate": "<7k",
+      "name": "FlowerBots",
+      "releaseDate": "2026-12-08",
       "source": "tracked"
     },
     "4063080": {

@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-08T11:24:11.979Z",
-  "entryCount": 46,
+  "updatedAt": "2026-12-09T01:22:45.352Z",
+  "entryCount": 47,
   "entries": {
     "729000": {
       "rank": 169,
@@ -263,6 +263,13 @@
       "estimate": "<7k",
       "name": "Tiny Birdtopia",
       "releaseDate": "2026-07-26",
+      "source": "tracked"
+    },
+    "4010050": {
+      "rank": 1766,
+      "estimate": "15k+",
+      "name": "Rule of Iron: Dark Age",
+      "releaseDate": "2026-12-08",
       "source": "tracked"
     },
     "4043810": {

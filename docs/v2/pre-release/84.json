@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-08T11:24:11.979Z",
-  "entryCount": 29,
+  "updatedAt": "2026-12-09T01:22:45.352Z",
+  "entryCount": 30,
   "entries": {
     "304770": {
       "rank": 2629,
@@ -159,6 +159,13 @@
       "name": "An alt girl for skoof",
       "releaseDate": "2024-04-21",
       "source": "historical"
+    },
+    "3123420": {
+      "rank": 2522,
+      "estimate": "7k+",
+      "name": "领航员计划 Navigator Project",
+      "releaseDate": "2026-12-08",
+      "source": "tracked"
     },
     "3156770": {
       "rank": 474,

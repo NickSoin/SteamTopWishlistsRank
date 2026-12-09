@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-08T11:24:11.979Z",
-  "entryCount": 34,
+  "updatedAt": "2026-12-09T01:22:45.352Z",
+  "entryCount": 35,
   "entries": {
     "912840": {
       "rank": 1084,
@@ -172,6 +172,13 @@
       "estimate": "15k+",
       "name": "Heidi's Legacy: Mountains Calling",
       "releaseDate": "2026-12-04",
+      "source": "tracked"
+    },
+    "3694460": {
+      "rank": 6683,
+      "estimate": "<7k",
+      "name": "The Rift Machine",
+      "releaseDate": "2026-12-08",
       "source": "tracked"
     },
     "3846630": {

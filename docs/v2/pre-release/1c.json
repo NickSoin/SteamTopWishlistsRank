@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-08T11:24:11.979Z",
-  "entryCount": 34,
+  "updatedAt": "2026-12-09T01:22:45.352Z",
+  "entryCount": 35,
   "entries": {
     "897450": {
       "rank": 15,
@@ -94,6 +94,13 @@
       "name": "Aokana - Four Rhythms Across the Blue - EXTRA2",
       "releaseDate": "2022-12-16",
       "source": "historical"
+    },
+    "2249060": {
+      "rank": 1075,
+      "estimate": "25k+",
+      "name": "Edenfall: Legacy of the First Wardens",
+      "releaseDate": "2026-12-08",
+      "source": "tracked"
     },
     "2282890": {
       "rank": 2467,

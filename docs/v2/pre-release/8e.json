@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-08T11:24:11.979Z",
-  "entryCount": 37,
+  "updatedAt": "2026-12-09T01:22:45.352Z",
+  "entryCount": 38,
   "entries": {
     "1063030": {
       "rank": 621,
@@ -173,6 +173,13 @@
       "name": "PRAGMATA",
       "releaseDate": "2026-04-16",
       "source": "historical"
+    },
+    "3437190": {
+      "rank": 2519,
+      "estimate": "7k+",
+      "name": "Always With You",
+      "releaseDate": "2026-12-08",
+      "source": "tracked"
     },
     "3438850": {
       "rank": 39,

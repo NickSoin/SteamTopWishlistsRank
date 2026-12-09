@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-08T11:24:11.979Z",
-  "entryCount": 53,
+  "updatedAt": "2026-12-09T01:22:45.352Z",
+  "entryCount": 54,
   "entries": {
     "467740": {
       "rank": 10,
@@ -59,6 +59,13 @@
       "name": "Bō: Path of the Teal Lotus",
       "releaseDate": "2024-07-17",
       "source": "historical"
+    },
+    "1635500": {
+      "rank": 1620,
+      "estimate": "15k+",
+      "name": "Elements Destiny",
+      "releaseDate": "2026-12-08",
+      "source": "tracked"
     },
     "1764660": {
       "rank": 1045,
