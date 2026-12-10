@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-09T19:17:09.612Z",
-  "entryCount": 38,
+  "updatedAt": "2026-12-10T09:18:44.539Z",
+  "entryCount": 39,
   "entries": {
     "589940": {
       "rank": 1003,
@@ -194,6 +194,13 @@
       "releaseDate": "2026-03-31",
       "source": "historical",
       "wishlistUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1815580768297372"
+    },
+    "3992000": {
+      "rank": 9491,
+      "estimate": "<7k",
+      "name": "FC Tycoon 2027",
+      "releaseDate": "2026-12-09",
+      "source": "tracked"
     },
     "4003770": {
       "rank": 4971,

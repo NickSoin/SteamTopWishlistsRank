@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "current",
-  "updatedAt": "2026-12-09T19:17:09.612Z",
-  "entryCount": 12,
+  "updatedAt": "2026-12-10T09:18:44.539Z",
+  "entryCount": 13,
   "entries": {
     "1389140": {
       "rank": 5149,
@@ -10,12 +10,12 @@
       "name": "Jury Trial"
     },
     "1924600": {
-      "rank": 396,
+      "rank": 393,
       "estimate": "80k+",
       "name": "March of Giants"
     },
     "2007430": {
-      "rank": 2703,
+      "rank": 2700,
       "estimate": "7k+",
       "name": "Blast Cats"
     },
@@ -25,17 +25,17 @@
       "name": "Mariachi Legends"
     },
     "2946140": {
-      "rank": 2166,
+      "rank": 2163,
       "estimate": "7k+",
       "name": "Windpunk"
     },
     "3169300": {
-      "rank": 3816,
+      "rank": 3815,
       "estimate": "<7k",
       "name": "Rainchaser"
     },
     "3188510": {
-      "rank": 1454,
+      "rank": 1449,
       "estimate": "25k+",
       "name": "Project SEVER"
     },
@@ -45,7 +45,7 @@
       "name": "THE LIFT: Supernatural Handyman Simulator"
     },
     "3732830": {
-      "rank": 4101,
+      "rank": 4095,
       "estimate": "<7k",
       "name": "Dark Cards of Candlewood"
     },
@@ -55,14 +55,19 @@
       "name": "Atomic Heart 2"
     },
     "4581370": {
-      "rank": 1942,
+      "rank": 1940,
       "estimate": "15k+",
       "name": "Where Dolls Hang"
     },
     "4915490": {
-      "rank": 2697,
+      "rank": 2688,
       "estimate": "7k+",
       "name": "MoonHack"
+    },
+    "5219010": {
+      "rank": 5724,
+      "estimate": "<7k",
+      "name": "NEOVERSE 2: Companion Star"
     }
   }
 }

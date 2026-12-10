@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-09T19:17:09.612Z",
-  "entryCount": 43,
+  "updatedAt": "2026-12-10T09:18:44.539Z",
+  "entryCount": 44,
   "entries": {
     "1083870": {
       "rank": 379,
@@ -219,6 +219,13 @@
       "estimate": "15k+",
       "name": "EA SPORTS™ Madden NFL 27",
       "releaseDate": "2026-08-13",
+      "source": "tracked"
+    },
+    "3975250": {
+      "rank": 3900,
+      "estimate": "<7k",
+      "name": "Merry Crisis",
+      "releaseDate": "2026-12-09",
       "source": "tracked"
     },
     "3975500": {

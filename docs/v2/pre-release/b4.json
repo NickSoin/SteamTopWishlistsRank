@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-09T19:17:09.612Z",
-  "entryCount": 55,
+  "updatedAt": "2026-12-10T09:18:44.539Z",
+  "entryCount": 56,
   "entries": {
     "607080": {
       "rank": 2,
@@ -297,6 +297,13 @@
       "name": ".HEADSPACE",
       "releaseDate": "2025-10-20",
       "source": "historical"
+    },
+    "3542850": {
+      "rank": 4904,
+      "estimate": "<7k",
+      "name": "ATTENTION DEFICIT - A story about ADHD",
+      "releaseDate": "2026-12-09",
+      "source": "tracked"
     },
     "3558400": {
       "rank": 5,

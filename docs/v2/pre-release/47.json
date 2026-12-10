@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-09T19:17:09.612Z",
-  "entryCount": 47,
+  "updatedAt": "2026-12-10T09:18:44.539Z",
+  "entryCount": 48,
   "entries": {
     "1104600": {
       "rank": 374,
@@ -240,6 +240,13 @@
       "estimate": "<7k",
       "name": "7 Days To Think About It",
       "releaseDate": "2026-07-16",
+      "source": "tracked"
+    },
+    "4093040": {
+      "rank": 2441,
+      "estimate": "7k+",
+      "name": "Saimin Gakuen: Intrusion Edition",
+      "releaseDate": "2026-12-09",
       "source": "tracked"
     },
     "4155100": {

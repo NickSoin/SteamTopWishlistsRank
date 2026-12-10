@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-09T19:17:09.612Z",
-  "entryCount": 48,
+  "updatedAt": "2026-12-10T09:18:44.539Z",
+  "entryCount": 49,
   "entries": {
     "1112390": {
       "rank": 3117,
@@ -268,6 +268,13 @@
       "estimate": "25k+",
       "name": "Stream Train",
       "releaseDate": "2026-10-16",
+      "source": "tracked"
+    },
+    "4113190": {
+      "rank": 5468,
+      "estimate": "<7k",
+      "name": "The Story of Mikagoyama",
+      "releaseDate": "2026-12-10",
       "source": "tracked"
     },
     "4172450": {

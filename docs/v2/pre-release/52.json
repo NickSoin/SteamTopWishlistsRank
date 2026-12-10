@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-09T19:17:09.612Z",
-  "entryCount": 44,
+  "updatedAt": "2026-12-10T09:18:44.539Z",
+  "entryCount": 45,
   "entries": {
     "914890": {
       "rank": 644,
@@ -249,6 +249,13 @@
       "estimate": "<7k",
       "name": "DDD: Demons Double Down",
       "releaseDate": "2026-08-18",
+      "source": "tracked"
+    },
+    "4107690": {
+      "rank": 716,
+      "estimate": "40k+",
+      "name": "PUBPET SS",
+      "releaseDate": "2026-12-09",
       "source": "tracked"
     },
     "4196120": {

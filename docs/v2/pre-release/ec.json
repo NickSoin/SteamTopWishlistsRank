@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-09T19:17:09.612Z",
-  "entryCount": 41,
+  "updatedAt": "2026-12-10T09:18:44.539Z",
+  "entryCount": 42,
   "entries": {
     "715400": {
       "rank": 49,
@@ -282,6 +282,13 @@
       "estimate": "<7k",
       "name": "Cultivation Idle",
       "releaseDate": "2026-07-13",
+      "source": "tracked"
+    },
+    "5001490": {
+      "rank": 4562,
+      "estimate": "<7k",
+      "name": "FALLENMAGE Received: Hypnosis's Curse",
+      "releaseDate": "2026-12-09",
       "source": "tracked"
     },
     "5283340": {

@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-09T19:17:09.612Z",
-  "entryCount": 34,
+  "updatedAt": "2026-12-10T09:18:44.539Z",
+  "entryCount": 35,
   "entries": {
     "499180": {
       "rank": 937,
@@ -164,6 +164,13 @@
       "name": "Legend of the Master Baiter",
       "releaseDate": "2024-06-21",
       "source": "historical"
+    },
+    "2916700": {
+      "rank": 150,
+      "estimate": "200k+",
+      "name": "Attack on Titan 3 / A.O.T. 3",
+      "releaseDate": "2026-12-09",
+      "source": "tracked"
     },
     "3078140": {
       "rank": 441,

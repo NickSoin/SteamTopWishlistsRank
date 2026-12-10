@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-09T19:17:09.612Z",
-  "entryCount": 38,
+  "updatedAt": "2026-12-10T09:18:44.539Z",
+  "entryCount": 39,
   "entries": {
     "844260": {
       "rank": 74,
@@ -147,6 +147,13 @@
       "name": "ASURAJANG",
       "releaseDate": "2025-03-27",
       "source": "historical"
+    },
+    "2564100": {
+      "rank": 936,
+      "estimate": "40k+",
+      "name": "Girl in Crimson Dress - Tales of the demons in the mountain",
+      "releaseDate": "2026-12-10",
+      "source": "tracked"
     },
     "2571410": {
       "rank": 1294,

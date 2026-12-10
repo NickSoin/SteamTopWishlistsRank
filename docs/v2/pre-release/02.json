@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-09T19:17:09.612Z",
-  "entryCount": 45,
+  "updatedAt": "2026-12-10T09:18:44.539Z",
+  "entryCount": 46,
   "entries": {
     "844980": {
       "rank": 112,
@@ -289,6 +289,13 @@
       "estimate": "15k+",
       "name": "Crackheads",
       "releaseDate": "2026-11-18",
+      "source": "tracked"
+    },
+    "4484810": {
+      "rank": 1585,
+      "estimate": "15k+",
+      "name": "Winter Whiskers",
+      "releaseDate": "2026-12-09",
       "source": "tracked"
     },
     "4509630": {

@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-09T19:17:09.612Z",
-  "entryCount": 35,
+  "updatedAt": "2026-12-10T09:18:44.539Z",
+  "entryCount": 36,
   "entries": {
     "983380": {
       "rank": 234,
@@ -219,6 +219,13 @@
       "estimate": "<7k",
       "name": "Dravo's Twisted Show",
       "releaseDate": "2026-09-18",
+      "source": "tracked"
+    },
+    "4426010": {
+      "rank": 3749,
+      "estimate": "<7k",
+      "name": "Seven Nights Ghost 2",
+      "releaseDate": "2026-12-09",
       "source": "tracked"
     },
     "4503540": {

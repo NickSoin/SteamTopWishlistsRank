@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-09T19:17:09.612Z",
-  "entryCount": 31,
+  "updatedAt": "2026-12-10T09:18:44.539Z",
+  "entryCount": 32,
   "entries": {
     "526870": {
       "rank": 16,
@@ -159,6 +159,13 @@
       "name": "Blood Typers",
       "releaseDate": "2025-02-20",
       "source": "historical"
+    },
+    "3099830": {
+      "rank": 5454,
+      "estimate": "<7k",
+      "name": "Darkest Darkness",
+      "releaseDate": "2026-12-09",
+      "source": "tracked"
     },
     "3100970": {
       "rank": 1484,

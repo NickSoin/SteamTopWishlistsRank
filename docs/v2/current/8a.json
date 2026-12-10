@@ -1,21 +1,21 @@
 {
   "schemaVersion": 2,
   "kind": "current",
-  "updatedAt": "2026-12-09T19:17:09.612Z",
-  "entryCount": 21,
+  "updatedAt": "2026-12-10T09:18:44.539Z",
+  "entryCount": 22,
   "entries": {
     "1416360": {
-      "rank": 1599,
+      "rank": 1594,
       "estimate": "15k+",
       "name": "Dissident: Frostland Escape"
     },
     "1589820": {
-      "rank": 3940,
+      "rank": 3937,
       "estimate": "<7k",
       "name": "Denari"
     },
     "1894560": {
-      "rank": 3046,
+      "rank": 3041,
       "estimate": "<7k",
       "name": "HomeGrown"
     },
@@ -25,22 +25,22 @@
       "name": "Streets of Rogue 2"
     },
     "2362040": {
-      "rank": 2364,
+      "rank": 2358,
       "estimate": "7k+",
       "name": "Into the Underworld"
     },
     "2666920": {
-      "rank": 1319,
+      "rank": 1316,
       "estimate": "25k+",
       "name": "Building Relationships"
     },
     "2795110": {
-      "rank": 932,
+      "rank": 929,
       "estimate": "40k+",
       "name": "Petal Runner"
     },
     "2851050": {
-      "rank": 3778,
+      "rank": 3777,
       "estimate": "<7k",
       "name": "Mops & Mobs: A Sweeping Dungeon Adventure"
     },
@@ -50,64 +50,69 @@
       "name": "Monsterest"
     },
     "2940460": {
-      "rank": 2316,
+      "rank": 2317,
       "estimate": "7k+",
       "name": "Kitty Kart 64"
     },
     "3015820": {
-      "rank": 522,
+      "rank": 520,
       "estimate": "40k+",
       "name": "To Kill a God"
     },
     "3079170": {
-      "rank": 1333,
+      "rank": 1330,
       "estimate": "25k+",
       "name": "ASKET"
     },
     "3458250": {
-      "rank": 2699,
+      "rank": 2696,
       "estimate": "7k+",
       "name": "IN HEAT: Honeymoon! 3D"
     },
     "3613860": {
-      "rank": 1670,
+      "rank": 1666,
       "estimate": "15k+",
       "name": "Heistline"
     },
     "3677480": {
-      "rank": 4381,
+      "rank": 4380,
       "estimate": "<7k",
       "name": "Once a Porn a Time 3"
     },
     "3729930": {
-      "rank": 5269,
+      "rank": 5258,
       "estimate": "<7k",
       "name": "The Mirage Project"
     },
     "3778820": {
-      "rank": 638,
+      "rank": 637,
       "estimate": "40k+",
       "name": "Architect of Ruin"
     },
     "3855640": {
-      "rank": 4004,
+      "rank": 4002,
       "estimate": "<7k",
       "name": "Harvest Dice: Abundia’s Blessing"
     },
     "3863810": {
-      "rank": 1986,
+      "rank": 1984,
       "estimate": "15k+",
       "name": "NAMMO"
     },
     "4544660": {
-      "rank": 4170,
+      "rank": 4153,
       "estimate": "<7k",
       "name": "Detective Turner: If Looks Could Kill"
     },
     "5016100": {
-      "rank": 1097,
+      "rank": 1093,
       "estimate": "25k+",
       "name": "Dark Messiah of Might & Magic: Community Edition"
+    },
+    "5515960": {
+      "rank": 5071,
+      "estimate": "<7k",
+      "name": "Last Call Market"
     }
   }
 }
