@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-10T09:18:44.539Z",
-  "entryCount": 37,
+  "updatedAt": "2026-12-11T03:39:43.436Z",
+  "entryCount": 38,
   "entries": {
     "581660": {
       "rank": 122,
@@ -214,6 +214,13 @@
       "estimate": "<7k",
       "name": "Gunsmith Simulator - Heavy Metal DLC",
       "releaseDate": "2026-05-28",
+      "source": "tracked"
+    },
+    "4230380": {
+      "rank": 3919,
+      "estimate": "<7k",
+      "name": "Tinker Islands",
+      "releaseDate": "2026-12-10",
       "source": "tracked"
     },
     "4369110": {

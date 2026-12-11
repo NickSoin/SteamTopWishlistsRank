@@ -1,26 +1,26 @@
 {
   "schemaVersion": 2,
   "kind": "current",
-  "updatedAt": "2026-12-10T09:18:44.539Z",
+  "updatedAt": "2026-12-11T03:39:43.436Z",
   "entryCount": 18,
   "entries": {
     "1410470": {
-      "rank": 3820,
+      "rank": 3822,
       "estimate": "<7k",
       "name": "Sauna2000"
     },
     "1472430": {
-      "rank": 3235,
+      "rank": 3242,
       "estimate": "<7k",
       "name": "Sketchy Fables"
     },
     "1725710": {
-      "rank": 1398,
+      "rank": 1349,
       "estimate": "25k+",
       "name": "Demi and the Fractured Dream"
     },
     "1779540": {
-      "rank": 503,
+      "rank": 502,
       "estimate": "40k+",
       "name": "Starpath"
     },
@@ -30,32 +30,32 @@
       "name": "Stickfigurez"
     },
     "2716980": {
-      "rank": 4094,
+      "rank": 4092,
       "estimate": "<7k",
       "name": "City of Ashes"
     },
     "2939170": {
-      "rank": 2672,
+      "rank": 2652,
       "estimate": "7k+",
       "name": "Galactic Disharmony"
     },
     "3295420": {
-      "rank": 4445,
+      "rank": 4442,
       "estimate": "<7k",
       "name": "Escape Memoirs: Bank Heist"
     },
     "3589910": {
-      "rank": 1818,
+      "rank": 1819,
       "estimate": "15k+",
       "name": "Voivod: The Nuclear Warrior"
     },
     "4012150": {
-      "rank": 907,
+      "rank": 909,
       "estimate": "40k+",
       "name": "BREKEKEKEX"
     },
     "4049330": {
-      "rank": 5486,
+      "rank": 5482,
       "estimate": "<7k",
       "name": "Gobble Fantasy 2003"
     },
@@ -64,23 +64,18 @@
       "estimate": "25k+",
       "name": "Moonlight Pale"
     },
-    "4660540": {
-      "rank": 3253,
-      "estimate": "<7k",
-      "name": "Bloody Cleanup TOGETHER"
-    },
     "4702110": {
-      "rank": 5242,
+      "rank": 5237,
       "estimate": "<7k",
       "name": "Fookin Living - Season 1"
     },
     "4783760": {
-      "rank": 1037,
+      "rank": 1035,
       "estimate": "25k+",
       "name": "puzzlez - a shapez game"
     },
     "4885190": {
-      "rank": 4371,
+      "rank": 4364,
       "estimate": "<7k",
       "name": "The Aquarium does not dance: The Idol Who Wants to Die"
     },
@@ -90,9 +85,14 @@
       "name": "DEADLINE: Afterlife Processing"
     },
     "5246570": {
-      "rank": 876,
+      "rank": 870,
       "estimate": "40k+",
       "name": "DAVE THE DIVER - Subnautica 2 Content Pack"
+    },
+    "5448440": {
+      "rank": 5600,
+      "estimate": "<7k",
+      "name": "Neverwake"
     }
   }
 }

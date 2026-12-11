@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-10T09:18:44.539Z",
-  "entryCount": 43,
+  "updatedAt": "2026-12-11T03:39:43.436Z",
+  "entryCount": 44,
   "entries": {
     "611360": {
       "rank": 243,
@@ -247,6 +247,13 @@
       "estimate": "<7k",
       "name": "Delegatory",
       "releaseDate": "2026-09-29",
+      "source": "tracked"
+    },
+    "4411580": {
+      "rank": 826,
+      "estimate": "40k+",
+      "name": "Geareo",
+      "releaseDate": "2026-12-10",
       "source": "tracked"
     },
     "4461730": {

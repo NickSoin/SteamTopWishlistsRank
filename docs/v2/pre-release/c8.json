@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-10T09:18:44.539Z",
-  "entryCount": 45,
+  "updatedAt": "2026-12-11T03:39:43.436Z",
+  "entryCount": 47,
   "entries": {
     "349470": {
       "rank": 1800,
@@ -276,6 +276,13 @@
       "releaseDate": "2026-06-24",
       "source": "tracked"
     },
+    "4298110": {
+      "rank": 8937,
+      "estimate": "<7k",
+      "name": "Harmony Of Tea",
+      "releaseDate": "2026-12-10",
+      "source": "tracked"
+    },
     "4398290": {
       "rank": 2026,
       "estimate": "7k+",
@@ -288,6 +295,13 @@
       "estimate": "<7k",
       "name": "The Reserve",
       "releaseDate": "2026-06-04",
+      "source": "tracked"
+    },
+    "4462830": {
+      "rank": 1925,
+      "estimate": "15k+",
+      "name": "One Billion Ducks",
+      "releaseDate": "2026-12-10",
       "source": "tracked"
     },
     "4492990": {

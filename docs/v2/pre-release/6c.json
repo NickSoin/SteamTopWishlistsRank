@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-10T09:18:44.539Z",
-  "entryCount": 42,
+  "updatedAt": "2026-12-11T03:39:43.436Z",
+  "entryCount": 43,
   "entries": {
     "894020": {
       "rank": 39,
@@ -300,6 +300,13 @@
       "estimate": "7k+",
       "name": "Highschool J",
       "releaseDate": "2026-11-18",
+      "source": "tracked"
+    },
+    "5571410": {
+      "rank": 1835,
+      "estimate": "15k+",
+      "name": "SEND MORE MEN",
+      "releaseDate": "2026-12-10",
       "source": "tracked"
     }
   }

@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-10T09:18:44.539Z",
-  "entryCount": 50,
+  "updatedAt": "2026-12-11T03:39:43.436Z",
+  "entryCount": 52,
   "entries": {
     "458430": {
       "rank": 911,
@@ -216,6 +216,13 @@
       "releaseDate": "2024-04-21",
       "source": "historical"
     },
+    "2828020": {
+      "rank": 130,
+      "estimate": "200k+",
+      "name": "Citystate Metropolis",
+      "releaseDate": "2026-12-10",
+      "source": "tracked"
+    },
     "2846460": {
       "rank": 4453,
       "estimate": "<7k",
@@ -333,6 +340,13 @@
       "estimate": "7k+",
       "name": "King in the Mountain",
       "releaseDate": "2026-11-13",
+      "source": "tracked"
+    },
+    "4824220": {
+      "rank": 233,
+      "estimate": "80k+",
+      "name": "Meltdown Crew",
+      "releaseDate": "2026-12-10",
       "source": "tracked"
     },
     "4935210": {

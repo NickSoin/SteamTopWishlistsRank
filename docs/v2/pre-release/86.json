@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-10T09:18:44.539Z",
-  "entryCount": 38,
+  "updatedAt": "2026-12-11T03:39:43.436Z",
+  "entryCount": 39,
   "entries": {
     "423640": {
       "rank": 509,
@@ -228,6 +228,13 @@
       "estimate": "<7k",
       "name": "Modified Girl Eurie!",
       "releaseDate": "2026-12-07",
+      "source": "tracked"
+    },
+    "4311660": {
+      "rank": 9922,
+      "estimate": "<7k",
+      "name": "Welcome, [Employee Name]",
+      "releaseDate": "2026-12-10",
       "source": "tracked"
     },
     "4383050": {

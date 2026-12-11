@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-10T09:18:44.539Z",
-  "entryCount": 43,
+  "updatedAt": "2026-12-11T03:39:43.436Z",
+  "entryCount": 44,
   "entries": {
     "437440": {
       "rank": 1017,
@@ -298,6 +298,13 @@
       "estimate": "7k+",
       "name": "Steel Umbrella",
       "releaseDate": "2026-12-01",
+      "source": "tracked"
+    },
+    "5353570": {
+      "rank": 3965,
+      "estimate": "<7k",
+      "name": "PAPERWORKS",
+      "releaseDate": "2026-12-10",
       "source": "tracked"
     },
     "5406740": {

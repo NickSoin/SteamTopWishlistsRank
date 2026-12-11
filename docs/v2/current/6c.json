@@ -1,51 +1,56 @@
 {
   "schemaVersion": 2,
   "kind": "current",
-  "updatedAt": "2026-12-10T09:18:44.539Z",
+  "updatedAt": "2026-12-11T03:39:43.436Z",
   "entryCount": 15,
   "entries": {
     "1103820": {
-      "rank": 1967,
+      "rank": 1970,
       "estimate": "15k+",
       "name": "Siege of Irdor"
     },
     "1440570": {
-      "rank": 2268,
+      "rank": 2269,
       "estimate": "7k+",
       "name": "Angelic: Dark Symphony"
     },
     "1443980": {
-      "rank": 718,
+      "rank": 719,
       "estimate": "40k+",
       "name": "Roman Empire Wars"
     },
     "1748650": {
-      "rank": 5675,
+      "rank": 5674,
       "estimate": "<7k",
       "name": "RASKOPNIK: The Trench Warrior"
     },
     "2402500": {
-      "rank": 1622,
+      "rank": 1575,
       "estimate": "15k+",
       "name": "Hayaku! Island of Darkness"
     },
     "2881750": {
-      "rank": 5523,
+      "rank": 5518,
       "estimate": "<7k",
       "name": "Burnin' Rubber 6"
     },
+    "3204570": {
+      "rank": 1638,
+      "estimate": "15k+",
+      "name": "C2135"
+    },
     "3320610": {
-      "rank": 2663,
+      "rank": 2671,
       "estimate": "7k+",
       "name": "Sexbot II: Recalibrated"
     },
     "3350860": {
-      "rank": 3855,
+      "rank": 3851,
       "estimate": "<7k",
       "name": "Trifolium: The Adventures of Gary Pretzelneck"
     },
     "3549280": {
-      "rank": 3098,
+      "rank": 3104,
       "estimate": "<7k",
       "name": "Bulbo's Belief System"
     },
@@ -55,29 +60,24 @@
       "name": "Cosmic Cocktails"
     },
     "4327630": {
-      "rank": 4680,
+      "rank": 4677,
       "estimate": "<7k",
       "name": "Glamour Photographer"
     },
     "4677830": {
-      "rank": 4968,
+      "rank": 4956,
       "estimate": "<7k",
       "name": "Hotel Tales - Thunderbound Vixens"
     },
     "4920620": {
-      "rank": 1892,
+      "rank": 1887,
       "estimate": "15k+",
       "name": "Summer Feed"
     },
     "5291000": {
-      "rank": 3949,
+      "rank": 3752,
       "estimate": "<7k",
       "name": "Crown Me Again"
-    },
-    "5571410": {
-      "rank": 1835,
-      "estimate": "15k+",
-      "name": "SEND MORE MEN"
     }
   }
 }

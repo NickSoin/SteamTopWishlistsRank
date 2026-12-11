@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-10T09:18:44.539Z",
-  "entryCount": 43,
+  "updatedAt": "2026-12-11T03:39:43.436Z",
+  "entryCount": 44,
   "entries": {
     "637050": {
       "rank": 136,
@@ -275,6 +275,13 @@
       "estimate": "25k+",
       "name": "Broke Wizards",
       "releaseDate": "2026-10-28",
+      "source": "tracked"
+    },
+    "4424120": {
+      "rank": 486,
+      "estimate": "80k+",
+      "name": "Sugar-Mommied by a Fox Babe",
+      "releaseDate": "2026-12-10",
       "source": "tracked"
     },
     "4450660": {

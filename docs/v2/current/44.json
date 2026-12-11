@@ -1,26 +1,26 @@
 {
   "schemaVersion": 2,
   "kind": "current",
-  "updatedAt": "2026-12-10T09:18:44.539Z",
-  "entryCount": 16,
+  "updatedAt": "2026-12-11T03:39:43.436Z",
+  "entryCount": 17,
   "entries": {
     "1447250": {
-      "rank": 500,
+      "rank": 499,
       "estimate": "80k+",
       "name": "Junxions"
     },
     "1468110": {
-      "rank": 1469,
+      "rank": 1466,
       "estimate": "25k+",
       "name": "Elements"
     },
     "2071630": {
-      "rank": 2420,
+      "rank": 2419,
       "estimate": "7k+",
       "name": "ExpressLane"
     },
     "2365920": {
-      "rank": 3029,
+      "rank": 3034,
       "estimate": "<7k",
       "name": "Scarlet Record"
     },
@@ -30,22 +30,22 @@
       "name": "Monsterpatch"
     },
     "2903980": {
-      "rank": 3244,
+      "rank": 3248,
       "estimate": "<7k",
       "name": "Steel Effigy"
     },
     "2974160": {
-      "rank": 575,
+      "rank": 573,
       "estimate": "40k+",
       "name": "Blighted"
     },
     "3144430": {
-      "rank": 2463,
+      "rank": 2456,
       "estimate": "7k+",
       "name": "Exovia"
     },
     "3299110": {
-      "rank": 1378,
+      "rank": 1380,
       "estimate": "25k+",
       "name": "Parasite Inside"
     },
@@ -55,7 +55,7 @@
       "name": "GCR2 Geoff Crammond"
     },
     "3642910": {
-      "rank": 56,
+      "rank": 57,
       "estimate": "300k+",
       "name": "Wyldheart"
     },
@@ -65,24 +65,29 @@
       "name": "Unhinged"
     },
     "3760140": {
-      "rank": 5068,
+      "rank": 5064,
       "estimate": "<7k",
       "name": "Nocturnals: Cacti Coast"
     },
     "3800200": {
-      "rank": 2141,
+      "rank": 2147,
       "estimate": "7k+",
       "name": "Ramshackle"
     },
     "4515800": {
-      "rank": 3003,
+      "rank": 3007,
       "estimate": "<7k",
       "name": "The Veil Chronicles: Nix University | Part 1"
     },
     "5440970": {
-      "rank": 2538,
+      "rank": 2540,
       "estimate": "7k+",
       "name": "Terraglass"
+    },
+    "5532370": {
+      "rank": 5675,
+      "estimate": "<7k",
+      "name": "Princess Reconquista"
     }
   }
 }

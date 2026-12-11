@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-10T09:18:44.539Z",
-  "entryCount": 41,
+  "updatedAt": "2026-12-11T03:39:43.436Z",
+  "entryCount": 42,
   "entries": {
     "506480": {
       "rank": 980,
@@ -244,6 +244,13 @@
       "estimate": "<7k",
       "name": "Health Audit Simulator",
       "releaseDate": "2026-07-11",
+      "source": "tracked"
+    },
+    "4352900": {
+      "rank": 2173,
+      "estimate": "7k+",
+      "name": "Tiny Fortress",
+      "releaseDate": "2026-12-10",
       "source": "tracked"
     },
     "4435490": {
