@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-11T22:36:09.320Z",
-  "entryCount": 37,
+  "updatedAt": "2026-12-12T15:14:38.351Z",
+  "entryCount": 38,
   "entries": {
     "629820": {
       "rank": 21,
@@ -200,6 +200,13 @@
       "estimate": "<7k",
       "name": "Vampire Hunter: Nightrise",
       "releaseDate": "2026-07-14",
+      "source": "tracked"
+    },
+    "4157840": {
+      "rank": 6359,
+      "estimate": "<7k",
+      "name": "Chuzzle 2",
+      "releaseDate": "2026-12-12",
       "source": "tracked"
     },
     "4190610": {

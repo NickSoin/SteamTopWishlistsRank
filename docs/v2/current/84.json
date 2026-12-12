@@ -1,16 +1,16 @@
 {
   "schemaVersion": 2,
   "kind": "current",
-  "updatedAt": "2026-12-11T22:36:09.320Z",
-  "entryCount": 22,
+  "updatedAt": "2026-12-12T15:14:38.351Z",
+  "entryCount": 20,
   "entries": {
     "1313210": {
-      "rank": 2039,
+      "rank": 2043,
       "estimate": "7k+",
       "name": "Nimoyd - Survival Sandbox"
     },
     "1327200": {
-      "rank": 2750,
+      "rank": 2751,
       "estimate": "7k+",
       "name": "Redneck Party"
     },
@@ -20,17 +20,17 @@
       "name": "AC-130 Gunship Operator"
     },
     "1814690": {
-      "rank": 5621,
+      "rank": 5618,
       "estimate": "<7k",
       "name": "Zid Journey"
     },
     "2111370": {
-      "rank": 4301,
+      "rank": 4308,
       "estimate": "<7k",
       "name": "Covert Critter"
     },
     "2413960": {
-      "rank": 3398,
+      "rank": 3399,
       "estimate": "<7k",
       "name": "Dark"
     },
@@ -40,79 +40,69 @@
       "name": "Canyons"
     },
     "2784150": {
-      "rank": 3497,
+      "rank": 3508,
       "estimate": "<7k",
       "name": "The Last Rose"
     },
     "2823570": {
-      "rank": 3105,
+      "rank": 3113,
       "estimate": "<7k",
       "name": "Netcode Warriors"
     },
     "3091260": {
-      "rank": 2793,
+      "rank": 2795,
       "estimate": "7k+",
       "name": "Darkbound"
     },
     "3205960": {
-      "rank": 3949,
+      "rank": 3952,
       "estimate": "<7k",
       "name": "Succubus Memories"
     },
     "3630010": {
-      "rank": 1728,
+      "rank": 1733,
       "estimate": "15k+",
       "name": "CoopRooms"
     },
     "3885720": {
-      "rank": 1292,
+      "rank": 1293,
       "estimate": "25k+",
       "name": "Murals"
     },
     "4055780": {
-      "rank": 1641,
+      "rank": 1640,
       "estimate": "15k+",
       "name": "Gunship Origins"
     },
     "4065790": {
-      "rank": 3233,
+      "rank": 3240,
       "estimate": "<7k",
       "name": "Choo Choo Defenders"
     },
     "4234750": {
-      "rank": 602,
+      "rank": 589,
       "estimate": "40k+",
       "name": "Kaiju Princess: Super Survivor Showdown"
     },
     "4271520": {
-      "rank": 810,
+      "rank": 815,
       "estimate": "40k+",
       "name": "The Pines"
     },
     "4502750": {
-      "rank": 414,
+      "rank": 418,
       "estimate": "80k+",
       "name": "Infamous Keepers"
     },
     "4590270": {
-      "rank": 3509,
+      "rank": 3497,
       "estimate": "<7k",
       "name": "Fallgrade"
     },
     "5057350": {
-      "rank": 798,
+      "rank": 803,
       "estimate": "40k+",
       "name": "WonderPaws"
-    },
-    "5089270": {
-      "rank": 4648,
-      "estimate": "<7k",
-      "name": "Genius Witch's Roper Ranch"
-    },
-    "5643410": {
-      "rank": 4773,
-      "estimate": "<7k",
-      "name": "Drink the Ocean"
     }
   }
 }

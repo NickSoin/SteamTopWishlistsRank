@@ -1,78 +1,78 @@
 {
   "schemaVersion": 2,
   "kind": "current",
-  "updatedAt": "2026-12-11T22:36:09.320Z",
-  "entryCount": 32,
+  "updatedAt": "2026-12-12T15:14:38.351Z",
+  "entryCount": 33,
   "entries": {
     "687440": {
-      "rank": 596,
+      "rank": 600,
       "estimate": "40k+",
       "name": "In The Valley of Gods"
     },
     "905410": {
-      "rank": 5279,
+      "rank": 5282,
       "estimate": "<7k",
       "name": "SCREECH OF STEEL: GLADIATORS"
     },
     "1122230": {
-      "rank": 2575,
+      "rank": 2580,
       "estimate": "7k+",
       "name": "Knights & Outlaws"
     },
     "1851420": {
-      "rank": 1557,
+      "rank": 1559,
       "estimate": "15k+",
       "name": "INITIAL D"
     },
     "1906430": {
-      "rank": 5466,
+      "rank": 5468,
       "estimate": "<7k",
       "name": "Halve"
     },
     "1920290": {
-      "rank": 1001,
+      "rank": 1002,
       "estimate": "25k+",
       "name": "Barkour"
     },
     "2118900": {
-      "rank": 5414,
+      "rank": 5419,
       "estimate": "<7k",
       "name": "Sonorous | Deep Down Below"
     },
     "2179480": {
-      "rank": 36,
+      "rank": 37,
       "estimate": "600k+",
       "name": "Ardem",
       "actualWishlists": 100000,
       "wishlistUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1817483467046859"
     },
     "2651380": {
-      "rank": 3809,
+      "rank": 3799,
       "estimate": "<7k",
       "name": "Three Days at the Seaside House with a Serving Doll"
     },
     "2841710": {
-      "rank": 812,
+      "rank": 816,
       "estimate": "40k+",
       "name": "Vermin"
     },
     "2873070": {
-      "rank": 4623,
+      "rank": 4618,
       "estimate": "<7k",
       "name": "Endless Tactics"
     },
     "3196150": {
-      "rank": 5431,
+      "rank": 5439,
       "estimate": "<7k",
       "name": "Lami: A Cup of Code and Coffee"
     },
     "3209850": {
-      "rank": 5293,
+      "rank": 5297,
       "estimate": "<7k",
       "name": "MAMA"
     },
     "3216520": {
-      "rank": 178,
+      "rank": 171,
       "estimate": "200k+",
       "name": "Sandcastle"
     },
@@ -82,12 +82,12 @@
       "name": "Grave Seasons"
     },
     "3264150": {
-      "rank": 746,
+      "rank": 751,
       "estimate": "40k+",
       "name": "Paloma Island"
     },
     "3269430": {
-      "rank": 3547,
+      "rank": 3551,
       "estimate": "<7k",
       "name": "Melted Time"
     },
@@ -97,27 +97,27 @@
       "name": "Inhuman"
     },
     "3405140": {
-      "rank": 4601,
+      "rank": 4602,
       "estimate": "<7k",
       "name": "MEDIX"
     },
     "3534150": {
-      "rank": 923,
+      "rank": 926,
       "estimate": "40k+",
       "name": "POSTAL 2 VR"
     },
     "3621690": {
-      "rank": 1237,
+      "rank": 1230,
       "estimate": "25k+",
       "name": "My Eerie Lair"
     },
     "3649050": {
-      "rank": 4914,
+      "rank": 4920,
       "estimate": "<7k",
       "name": "Coagulation Station: Fleshfall"
     },
     "3940470": {
-      "rank": 1418,
+      "rank": 1417,
       "estimate": "25k+",
       "name": "KILLSEC"
     },
@@ -127,7 +127,7 @@
       "name": "Hero's Adventure: Another Tale"
     },
     "4285930": {
-      "rank": 3160,
+      "rank": 3164,
       "estimate": "<7k",
       "name": "Rakshasa"
     },
@@ -137,22 +137,22 @@
       "name": "They Cry"
     },
     "4556610": {
-      "rank": 2098,
+      "rank": 2097,
       "estimate": "7k+",
       "name": "Nudus"
     },
     "4672770": {
-      "rank": 966,
+      "rank": 960,
       "estimate": "40k+",
       "name": "Little Writer Desktop Companion"
     },
     "4687860": {
-      "rank": 313,
+      "rank": 314,
       "estimate": "80k+",
       "name": "Guns and Dragons"
     },
     "4860010": {
-      "rank": 3493,
+      "rank": 3499,
       "estimate": "<7k",
       "name": "Medieval Ascendant"
     },
@@ -162,9 +162,14 @@
       "name": "Paper Shredder"
     },
     "5170130": {
-      "rank": 4726,
+      "rank": 4704,
       "estimate": "<7k",
       "name": "Sea of Sluts ⚓️"
+    },
+    "5217190": {
+      "rank": 5630,
+      "estimate": "<7k",
+      "name": "Nova Drift - Weapon Mutations"
     }
   }
 }

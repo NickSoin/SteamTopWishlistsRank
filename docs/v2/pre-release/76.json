@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-11T22:36:09.320Z",
-  "entryCount": 36,
+  "updatedAt": "2026-12-12T15:14:38.351Z",
+  "entryCount": 37,
   "entries": {
     "411090": {
       "rank": 5947,
@@ -244,6 +244,13 @@
       "estimate": "<7k",
       "name": "I.T.C.B - Interstellar Trade Compliance Bureau",
       "releaseDate": "2026-09-11",
+      "source": "tracked"
+    },
+    "4898730": {
+      "rank": 4803,
+      "estimate": "<7k",
+      "name": "General Jeon",
+      "releaseDate": "2026-12-11",
       "source": "tracked"
     },
     "4956920": {

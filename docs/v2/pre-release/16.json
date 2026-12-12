@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-11T22:36:09.320Z",
-  "entryCount": 30,
+  "updatedAt": "2026-12-12T15:14:38.351Z",
+  "entryCount": 31,
   "entries": {
     "597820": {
       "rank": 2,
@@ -177,6 +177,13 @@
       "estimate": "<7k",
       "name": "Do Disciplinary Committee Members Dream of Succubi?",
       "releaseDate": "2026-10-08",
+      "source": "tracked"
+    },
+    "4234680": {
+      "rank": 4137,
+      "estimate": "<7k",
+      "name": "Nanjing Massacre: John Rabe's Diary",
+      "releaseDate": "2026-12-11",
       "source": "tracked"
     },
     "4329670": {
