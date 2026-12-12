@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-11T03:39:43.436Z",
-  "entryCount": 30,
+  "updatedAt": "2026-12-11T22:36:09.320Z",
+  "entryCount": 31,
   "entries": {
     "1129540": {
       "rank": 129,
@@ -212,6 +212,13 @@
       "estimate": "25k+",
       "name": "Flak Simulator",
       "releaseDate": "2026-11-26",
+      "source": "tracked"
+    },
+    "5325160": {
+      "rank": 4517,
+      "estimate": "<7k",
+      "name": "Escape Simulator: Museum DLC",
+      "releaseDate": "2026-12-11",
       "source": "tracked"
     }
   }

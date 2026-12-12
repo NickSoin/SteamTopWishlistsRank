@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-11T03:39:43.436Z",
-  "entryCount": 47,
+  "updatedAt": "2026-12-11T22:36:09.320Z",
+  "entryCount": 48,
   "entries": {
     "349470": {
       "rank": 1800,
@@ -197,6 +197,13 @@
       "estimate": "40k+",
       "name": "Fading Echo",
       "releaseDate": "2026-07-21",
+      "source": "tracked"
+    },
+    "2648940": {
+      "rank": 2918,
+      "estimate": "7k+",
+      "name": "Beyond the Curtains",
+      "releaseDate": "2026-12-11",
       "source": "tracked"
     },
     "2658040": {

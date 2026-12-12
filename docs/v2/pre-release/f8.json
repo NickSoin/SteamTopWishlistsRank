@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-11T03:39:43.436Z",
+  "updatedAt": "2026-12-11T22:36:09.320Z",
   "entryCount": 58,
   "entries": {
     "651490": {
@@ -201,11 +201,11 @@
       "source": "historical"
     },
     "2630420": {
-      "rank": 600,
-      "estimate": "40k+",
+      "rank": 391,
+      "estimate": "80k+",
       "name": "Elven Watcher",
-      "releaseDate": "2026-01-01",
-      "source": "historical"
+      "releaseDate": "2026-12-11",
+      "source": "tracked"
     },
     "2668050": {
       "rank": 2216,

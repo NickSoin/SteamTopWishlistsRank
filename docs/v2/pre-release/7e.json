@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-11T03:39:43.436Z",
-  "entryCount": 31,
+  "updatedAt": "2026-12-11T22:36:09.320Z",
+  "entryCount": 33,
   "entries": {
     "580640": {
       "rank": 369,
@@ -179,6 +179,13 @@
       "releaseDate": "2026-11-11",
       "source": "tracked"
     },
+    "4232310": {
+      "rank": 4812,
+      "estimate": "<7k",
+      "name": "StalSide",
+      "releaseDate": "2026-12-10",
+      "source": "tracked"
+    },
     "4394810": {
       "rank": 252,
       "estimate": "80k+",
@@ -198,6 +205,13 @@
       "estimate": "<7k",
       "name": "Cities: Skylines - Content Creator Pack: Holiday Getaways",
       "releaseDate": "2026-11-24",
+      "source": "tracked"
+    },
+    "5149680": {
+      "rank": 3696,
+      "estimate": "<7k",
+      "name": "Kiosco Simulator",
+      "releaseDate": "2026-12-11",
       "source": "tracked"
     },
     "5178240": {

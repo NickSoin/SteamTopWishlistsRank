@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-11T03:39:43.436Z",
-  "entryCount": 43,
+  "updatedAt": "2026-12-11T22:36:09.320Z",
+  "entryCount": 44,
   "entries": {
     "743380": {
       "rank": 664,
@@ -303,6 +303,13 @@
       "estimate": "<7k",
       "name": "Scavenge Protocol",
       "releaseDate": "2026-08-01",
+      "source": "tracked"
+    },
+    "5076320": {
+      "rank": 1900,
+      "estimate": "15k+",
+      "name": "Carpet Daddy",
+      "releaseDate": "2026-12-11",
       "source": "tracked"
     }
   }

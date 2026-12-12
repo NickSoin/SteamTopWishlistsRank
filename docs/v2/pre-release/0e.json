@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-11T03:39:43.436Z",
-  "entryCount": 50,
+  "updatedAt": "2026-12-11T22:36:09.320Z",
+  "entryCount": 51,
   "entries": {
     "529340": {
       "rank": 19,
@@ -328,6 +328,13 @@
       "estimate": "600k+",
       "name": "Aniimo",
       "releaseDate": "2026-09-15",
+      "source": "tracked"
+    },
+    "4184000": {
+      "rank": 7500,
+      "estimate": "<7k",
+      "name": "Tidal Life",
+      "releaseDate": "2026-12-09",
       "source": "tracked"
     },
     "4348910": {

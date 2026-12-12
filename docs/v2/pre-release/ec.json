@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-11T03:39:43.436Z",
-  "entryCount": 42,
+  "updatedAt": "2026-12-11T22:36:09.320Z",
+  "entryCount": 43,
   "entries": {
     "715400": {
       "rank": 49,
@@ -282,6 +282,13 @@
       "estimate": "<7k",
       "name": "Cultivation Idle",
       "releaseDate": "2026-07-13",
+      "source": "tracked"
+    },
+    "4745300": {
+      "rank": 2839,
+      "estimate": "7k+",
+      "name": "Flightline: Airline Sim",
+      "releaseDate": "2026-12-11",
       "source": "tracked"
     },
     "5001490": {

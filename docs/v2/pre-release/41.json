@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-11T03:39:43.436Z",
-  "entryCount": 43,
+  "updatedAt": "2026-12-11T22:36:09.320Z",
+  "entryCount": 44,
   "entries": {
     "338820": {
       "rank": 1245,
@@ -187,6 +187,13 @@
       "name": "Tiny Garden",
       "releaseDate": "2025-04-08",
       "source": "historical"
+    },
+    "2855020": {
+      "rank": 2894,
+      "estimate": "7k+",
+      "name": "Haymaker",
+      "releaseDate": "2026-12-11",
+      "source": "tracked"
     },
     "2985880": {
       "rank": 1026,

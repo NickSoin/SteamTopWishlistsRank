@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "current",
-  "updatedAt": "2026-12-11T03:39:43.436Z",
-  "entryCount": 19,
+  "updatedAt": "2026-12-11T22:36:09.320Z",
+  "entryCount": 20,
   "entries": {
     "1620420": {
       "rank": 4017,
@@ -10,59 +10,64 @@
       "name": "Redemption of the Damned"
     },
     "1687540": {
-      "rank": 33,
+      "rank": 34,
       "estimate": "600k+",
       "name": "Showa American Story"
     },
     "2444760": {
-      "rank": 804,
+      "rank": 816,
       "estimate": "40k+",
       "name": "Nexomon 3"
     },
     "2542310": {
-      "rank": 1321,
+      "rank": 1333,
       "estimate": "25k+",
       "name": "Fatal Run 2089"
     },
     "2820270": {
-      "rank": 2560,
+      "rank": 2561,
       "estimate": "7k+",
       "name": "Weeny Wise"
     },
     "2882850": {
-      "rank": 2407,
+      "rank": 2417,
       "estimate": "7k+",
       "name": "Portal: Singularity Collapse"
     },
     "3004130": {
-      "rank": 4312,
+      "rank": 4306,
       "estimate": "<7k",
       "name": "Solace Creek"
     },
     "3377450": {
-      "rank": 922,
+      "rank": 937,
       "estimate": "40k+",
       "name": "UNFROST"
     },
     "3837820": {
-      "rank": 3481,
+      "rank": 3485,
       "estimate": "<7k",
       "name": "SnowJob"
     },
     "3925150": {
-      "rank": 706,
+      "rank": 722,
       "estimate": "40k+",
       "name": "AUDIOMECH: your music transformed"
     },
     "3991140": {
-      "rank": 3772,
+      "rank": 3762,
       "estimate": "<7k",
       "name": "The Hambagu Shop"
     },
     "4119150": {
-      "rank": 3826,
+      "rank": 3824,
       "estimate": "<7k",
       "name": "Seina: a Tale Of Spirits"
+    },
+    "4266320": {
+      "rank": 1018,
+      "estimate": "25k+",
+      "name": "Injustice™ 3"
     },
     "4583360": {
       "rank": 3238,
@@ -70,22 +75,22 @@
       "name": "SAMURAI BRINGER - RAMPAGE -"
     },
     "4660090": {
-      "rank": 3422,
+      "rank": 3425,
       "estimate": "<7k",
       "name": "Bloodwoven"
     },
     "4780280": {
-      "rank": 3943,
+      "rank": 3946,
       "estimate": "<7k",
       "name": "Ornament Tower"
     },
     "4829820": {
-      "rank": 1492,
-      "estimate": "25k+",
+      "rank": 1502,
+      "estimate": "15k+",
       "name": "Alkimya: House of Wisdom"
     },
     "4882500": {
-      "rank": 1883,
+      "rank": 1894,
       "estimate": "15k+",
       "name": "Clay Clinic"
     },
@@ -95,7 +100,7 @@
       "name": "Give or Take: Pawn Shop"
     },
     "5129170": {
-      "rank": 5730,
+      "rank": 5722,
       "estimate": "<7k",
       "name": "LumberBoy"
     }

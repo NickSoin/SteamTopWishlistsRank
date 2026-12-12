@@ -1,16 +1,16 @@
 {
   "schemaVersion": 2,
   "kind": "current",
-  "updatedAt": "2026-12-11T03:39:43.436Z",
-  "entryCount": 16,
+  "updatedAt": "2026-12-11T22:36:09.320Z",
+  "entryCount": 17,
   "entries": {
     "1368540": {
-      "rank": 4953,
+      "rank": 4956,
       "estimate": "<7k",
       "name": "Dead Horizon"
     },
     "1842040": {
-      "rank": 855,
+      "rank": 869,
       "estimate": "40k+",
       "name": "Soul Split"
     },
@@ -25,42 +25,42 @@
       "name": "Love Tavern 2: Beastmen Kingdoms"
     },
     "2514890": {
-      "rank": 3098,
+      "rank": 3104,
       "estimate": "<7k",
       "name": "Reverb"
     },
     "2636060": {
-      "rank": 2327,
+      "rank": 2331,
       "estimate": "7k+",
       "name": "Dark Continent"
     },
     "2708040": {
-      "rank": 416,
+      "rank": 427,
       "estimate": "80k+",
       "name": "Keelblade"
     },
     "3169910": {
-      "rank": 5028,
+      "rank": 5031,
       "estimate": "<7k",
       "name": "Weapons Arena"
     },
     "3261300": {
-      "rank": 4972,
+      "rank": 4974,
       "estimate": "<7k",
       "name": "Card Draw"
     },
     "3788210": {
-      "rank": 4234,
+      "rank": 4233,
       "estimate": "<7k",
       "name": "Fortress-Life"
     },
     "3895950": {
-      "rank": 2418,
+      "rank": 2428,
       "estimate": "7k+",
       "name": "Garten of Banban: Last Ticket to the Abyss"
     },
     "4219700": {
-      "rank": 4110,
+      "rank": 4112,
       "estimate": "<7k",
       "name": "BLOODFALL: The First Temple"
     },
@@ -70,19 +70,24 @@
       "name": "Food & Fuck Truck!"
     },
     "4561210": {
-      "rank": 3568,
+      "rank": 3569,
       "estimate": "<7k",
       "name": "Harmony Haven"
     },
     "4642050": {
-      "rank": 3152,
+      "rank": 3157,
       "estimate": "<7k",
       "name": "Infogrind"
     },
     "4960150": {
-      "rank": 1474,
+      "rank": 1472,
       "estimate": "25k+",
       "name": "Radio Rain"
+    },
+    "5526900": {
+      "rank": 5409,
+      "estimate": "<7k",
+      "name": "Blood Axe"
     }
   }
 }

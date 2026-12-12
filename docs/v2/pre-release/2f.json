@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-11T03:39:43.436Z",
-  "entryCount": 46,
+  "updatedAt": "2026-12-11T22:36:09.320Z",
+  "entryCount": 47,
   "entries": {
     "787510": {
       "rank": 1631,
@@ -321,6 +321,13 @@
       "estimate": "7k+",
       "name": "A Place for Every Potion",
       "releaseDate": "2026-10-28",
+      "source": "tracked"
+    },
+    "5478190": {
+      "rank": 4778,
+      "estimate": "<7k",
+      "name": "DeCube",
+      "releaseDate": "2026-12-11",
       "source": "tracked"
     },
     "5484940": {

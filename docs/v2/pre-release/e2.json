@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-11T03:39:43.436Z",
-  "entryCount": 44,
+  "updatedAt": "2026-12-11T22:36:09.320Z",
+  "entryCount": 45,
   "entries": {
     "975370": {
       "rank": 8,
@@ -214,6 +214,13 @@
       "estimate": "<7k",
       "name": "Oathguard",
       "releaseDate": "2026-10-30",
+      "source": "tracked"
+    },
+    "4021110": {
+      "rank": 4269,
+      "estimate": "<7k",
+      "name": "Factory Time",
+      "releaseDate": "2026-12-11",
       "source": "tracked"
     },
     "4022090": {

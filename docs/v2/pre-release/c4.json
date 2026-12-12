@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-11T03:39:43.436Z",
-  "entryCount": 43,
+  "updatedAt": "2026-12-11T22:36:09.320Z",
+  "entryCount": 44,
   "entries": {
     "1001520": {
       "rank": 5,
@@ -240,6 +240,13 @@
       "estimate": "<7k",
       "name": "Once Upon A Card",
       "releaseDate": "2026-06-19",
+      "source": "tracked"
+    },
+    "4413290": {
+      "rank": 6867,
+      "estimate": "<7k",
+      "name": "The Poker Saint",
+      "releaseDate": "2026-12-11",
       "source": "tracked"
     },
     "4507410": {

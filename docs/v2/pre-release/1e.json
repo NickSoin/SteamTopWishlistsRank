@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-11T03:39:43.436Z",
-  "entryCount": 39,
+  "updatedAt": "2026-12-11T22:36:09.320Z",
+  "entryCount": 40,
   "entries": {
     "868270": {
       "rank": 16,
@@ -200,6 +200,13 @@
       "estimate": "<7k",
       "name": "Cardaire: Eternal Aces",
       "releaseDate": "2026-11-09",
+      "source": "tracked"
+    },
+    "4234910": {
+      "rank": 1871,
+      "estimate": "15k+",
+      "name": "Taboo University Book Two",
+      "releaseDate": "2026-12-11",
       "source": "tracked"
     },
     "4255780": {

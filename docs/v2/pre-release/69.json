@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-11T03:39:43.436Z",
-  "entryCount": 28,
+  "updatedAt": "2026-12-11T22:36:09.320Z",
+  "entryCount": 29,
   "entries": {
     "771580": {
       "rank": 187,
@@ -195,6 +195,13 @@
       "estimate": "7k+",
       "name": "Lucky Punk: a push your luck Deckbuilder",
       "releaseDate": "2026-11-03",
+      "source": "tracked"
+    },
+    "4689230": {
+      "rank": 8938,
+      "estimate": "<7k",
+      "name": "Market Manager Simulator",
+      "releaseDate": "2026-12-11",
       "source": "tracked"
     },
     "4689960": {

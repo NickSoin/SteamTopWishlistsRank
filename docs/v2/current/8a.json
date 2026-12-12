@@ -1,41 +1,41 @@
 {
   "schemaVersion": 2,
   "kind": "current",
-  "updatedAt": "2026-12-11T03:39:43.436Z",
-  "entryCount": 23,
+  "updatedAt": "2026-12-11T22:36:09.320Z",
+  "entryCount": 24,
   "entries": {
     "1416360": {
-      "rank": 1601,
+      "rank": 1609,
       "estimate": "15k+",
       "name": "Dissident: Frostland Escape"
     },
     "1589820": {
-      "rank": 3938,
+      "rank": 3939,
       "estimate": "<7k",
       "name": "Denari"
     },
     "1894560": {
-      "rank": 3052,
+      "rank": 3053,
       "estimate": "<7k",
       "name": "HomeGrown"
     },
     "2165810": {
-      "rank": 84,
+      "rank": 87,
       "estimate": "300k+",
       "name": "Streets of Rogue 2"
     },
     "2362040": {
-      "rank": 2357,
+      "rank": 2363,
       "estimate": "7k+",
       "name": "Into the Underworld"
     },
     "2666920": {
-      "rank": 1318,
+      "rank": 1330,
       "estimate": "25k+",
       "name": "Building Relationships"
     },
     "2795110": {
-      "rank": 928,
+      "rank": 940,
       "estimate": "40k+",
       "name": "Petal Runner"
     },
@@ -45,47 +45,47 @@
       "name": "Mops & Mobs: A Sweeping Dungeon Adventure"
     },
     "2895410": {
-      "rank": 744,
+      "rank": 758,
       "estimate": "40k+",
       "name": "Monsterest"
     },
     "2940460": {
-      "rank": 2316,
+      "rank": 2321,
       "estimate": "7k+",
       "name": "Kitty Kart 64"
     },
     "3015820": {
-      "rank": 518,
+      "rank": 528,
       "estimate": "40k+",
       "name": "To Kill a God"
     },
     "3079170": {
-      "rank": 1332,
+      "rank": 1345,
       "estimate": "25k+",
       "name": "ASKET"
     },
     "3458250": {
-      "rank": 2700,
+      "rank": 2709,
       "estimate": "7k+",
       "name": "IN HEAT: Honeymoon! 3D"
     },
     "3613860": {
-      "rank": 1668,
+      "rank": 1677,
       "estimate": "15k+",
       "name": "Heistline"
     },
     "3677480": {
-      "rank": 4375,
+      "rank": 4377,
       "estimate": "<7k",
       "name": "Once a Porn a Time 3"
     },
     "3729930": {
-      "rank": 5256,
+      "rank": 5241,
       "estimate": "<7k",
       "name": "The Mirage Project"
     },
     "3778820": {
-      "rank": 637,
+      "rank": 652,
       "estimate": "40k+",
       "name": "Architect of Ruin"
     },
@@ -95,29 +95,34 @@
       "name": "Harvest Dice: Abundia’s Blessing"
     },
     "3863810": {
-      "rank": 1986,
+      "rank": 1995,
       "estimate": "15k+",
       "name": "NAMMO"
     },
     "4347560": {
-      "rank": 5772,
+      "rank": 5775,
       "estimate": "<7k",
       "name": "Checkpoint '38"
     },
     "4544660": {
-      "rank": 4145,
+      "rank": 4139,
       "estimate": "<7k",
       "name": "Detective Turner: If Looks Could Kill"
     },
     "5016100": {
-      "rank": 1093,
+      "rank": 1107,
       "estimate": "25k+",
       "name": "Dark Messiah of Might & Magic: Community Edition"
     },
     "5515960": {
-      "rank": 4543,
+      "rank": 4296,
       "estimate": "<7k",
       "name": "Last Call Market"
+    },
+    "5628110": {
+      "rank": 4250,
+      "estimate": "<7k",
+      "name": "OneShot: The Pancake Episode"
     }
   }
 }

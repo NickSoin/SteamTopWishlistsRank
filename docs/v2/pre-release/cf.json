@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-11T03:39:43.436Z",
-  "entryCount": 42,
+  "updatedAt": "2026-12-11T22:36:09.320Z",
+  "entryCount": 44,
   "entries": {
     "502050": {
       "rank": 1,
@@ -270,6 +270,13 @@
       "releaseDate": "2026-09-04",
       "source": "tracked"
     },
+    "4522410": {
+      "rank": 2633,
+      "estimate": "7k+",
+      "name": "Ember Express",
+      "releaseDate": "2026-12-10",
+      "source": "tracked"
+    },
     "4550590": {
       "rank": 7094,
       "estimate": "<7k",
@@ -282,6 +289,13 @@
       "estimate": "<7k",
       "name": "CD Market - Music Label Sim",
       "releaseDate": "2026-07-17",
+      "source": "tracked"
+    },
+    "4632780": {
+      "rank": 5253,
+      "estimate": "<7k",
+      "name": "Red Life",
+      "releaseDate": "2026-12-11",
       "source": "tracked"
     },
     "4645760": {

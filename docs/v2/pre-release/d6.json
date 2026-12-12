@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-11T03:39:43.436Z",
-  "entryCount": 57,
+  "updatedAt": "2026-12-11T22:36:09.320Z",
+  "entryCount": 58,
   "entries": {
     "1067360": {
       "rank": 130,
@@ -391,6 +391,13 @@
       "estimate": "7k+",
       "name": "Goat Simulator 3 – Ticket to Dizzyworld",
       "releaseDate": "2026-11-19",
+      "source": "tracked"
+    },
+    "5004770": {
+      "rank": 2017,
+      "estimate": "7k+",
+      "name": "Satani Kasumi can't live without you!",
+      "releaseDate": "2026-12-11",
       "source": "tracked"
     },
     "5053820": {

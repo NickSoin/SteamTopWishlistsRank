@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-11T03:39:43.436Z",
-  "entryCount": 46,
+  "updatedAt": "2026-12-11T22:36:09.320Z",
+  "entryCount": 47,
   "entries": {
     "536280": {
       "rank": 48,
@@ -303,6 +303,13 @@
       "estimate": "<7k",
       "name": "ゲイトトゥダイ",
       "releaseDate": "2026-08-06",
+      "source": "tracked"
+    },
+    "4873130": {
+      "rank": 2905,
+      "estimate": "7k+",
+      "name": "MMOS: MMO Simulator",
+      "releaseDate": "2026-12-11",
       "source": "tracked"
     },
     "4878900": {

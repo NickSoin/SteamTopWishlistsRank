@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-11T03:39:43.436Z",
-  "entryCount": 44,
+  "updatedAt": "2026-12-11T22:36:09.320Z",
+  "entryCount": 45,
   "entries": {
     "1432910": {
       "rank": 1208,
@@ -169,6 +169,13 @@
       "estimate": "7k+",
       "name": "Emery Hearts",
       "releaseDate": "2026-12-01",
+      "source": "tracked"
+    },
+    "2799050": {
+      "rank": 887,
+      "estimate": "40k+",
+      "name": "Mourning Tide",
+      "releaseDate": "2026-12-11",
       "source": "tracked"
     },
     "2827810": {
