@@ -1,56 +1,56 @@
 {
   "schemaVersion": 2,
   "kind": "current",
-  "updatedAt": "2026-12-12T15:14:38.351Z",
-  "entryCount": 21,
+  "updatedAt": "2026-12-13T06:18:35.253Z",
+  "entryCount": 23,
   "entries": {
     "643370": {
-      "rank": 4439,
+      "rank": 4446,
       "estimate": "<7k",
       "name": "eSports Manager"
     },
     "1446790": {
-      "rank": 4441,
+      "rank": 4448,
       "estimate": "<7k",
       "name": "CRUDE"
     },
     "1846570": {
-      "rank": 3779,
+      "rank": 3786,
       "estimate": "<7k",
       "name": "Sanctus"
     },
     "2186440": {
-      "rank": 5088,
+      "rank": 5091,
       "estimate": "<7k",
       "name": "間違った社員教育 まったく君の会社ではいったいどんな社員教育を(略)"
     },
     "2418040": {
-      "rank": 2124,
+      "rank": 2126,
       "estimate": "7k+",
       "name": "Beyond The Plastic Wall"
     },
     "2467240": {
-      "rank": 519,
-      "estimate": "40k+",
+      "rank": 483,
+      "estimate": "80k+",
       "name": "Lost Order"
     },
     "2527940": {
-      "rank": 3039,
+      "rank": 3042,
       "estimate": "<7k",
       "name": "Little Cheese Works"
     },
     "2533000": {
-      "rank": 4211,
+      "rank": 4220,
       "estimate": "<7k",
       "name": "Small Kingdoms"
     },
     "2578180": {
-      "rank": 1943,
+      "rank": 1947,
       "estimate": "15k+",
       "name": "Save the Villainess: An Otome Isekai Roleplaying Game"
     },
     "2785740": {
-      "rank": 421,
+      "rank": 424,
       "estimate": "80k+",
       "name": "Diesel Knights"
     },
@@ -65,49 +65,59 @@
       "name": "A Simple Life with My Unobtrusive Sister"
     },
     "3594550": {
-      "rank": 2782,
+      "rank": 2786,
       "estimate": "7k+",
       "name": "Billy the Hero"
     },
     "3639510": {
-      "rank": 3195,
+      "rank": 3201,
       "estimate": "<7k",
       "name": "Cutting Edge: Roots Of Mutation"
     },
     "3997960": {
-      "rank": 499,
+      "rank": 500,
       "estimate": "80k+",
       "name": "Undead Chronicles"
     },
     "4078800": {
-      "rank": 2456,
+      "rank": 2460,
       "estimate": "7k+",
       "name": "At Eternity's Hatch"
     },
     "4228810": {
-      "rank": 67,
+      "rank": 69,
       "estimate": "300k+",
       "name": "Fourteen Years of Flames"
     },
     "4660450": {
-      "rank": 4957,
+      "rank": 4968,
       "estimate": "<7k",
       "name": "Caravana 2000"
     },
     "4794780": {
-      "rank": 2855,
+      "rank": 2862,
       "estimate": "7k+",
       "name": "GnomeBoozled"
     },
     "4870080": {
-      "rank": 4438,
+      "rank": 4442,
       "estimate": "<7k",
       "name": "Lazare's Sacrifice"
     },
+    "4897410": {
+      "rank": 5616,
+      "estimate": "<7k",
+      "name": "The Birdwatcher's Journal"
+    },
     "5088820": {
-      "rank": 2476,
+      "rank": 2477,
       "estimate": "7k+",
       "name": "Get Us Out"
+    },
+    "5389440": {
+      "rank": 5701,
+      "estimate": "<7k",
+      "name": "Heatwave: Sam's Gay Summer"
     }
   }
 }

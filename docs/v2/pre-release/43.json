@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-12T15:14:38.351Z",
-  "entryCount": 42,
+  "updatedAt": "2026-12-13T06:18:35.253Z",
+  "entryCount": 43,
   "entries": {
     "716350": {
       "rank": 688,
@@ -302,6 +302,13 @@
       "estimate": "<7k",
       "name": "Accursed",
       "releaseDate": "2026-11-16",
+      "source": "tracked"
+    },
+    "5545430": {
+      "rank": 3577,
+      "estimate": "<7k",
+      "name": "Borderfall",
+      "releaseDate": "2026-12-12",
       "source": "tracked"
     }
   }

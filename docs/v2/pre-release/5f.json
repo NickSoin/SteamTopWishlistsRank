@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-12T15:14:38.351Z",
-  "entryCount": 30,
+  "updatedAt": "2026-12-13T06:18:35.253Z",
+  "entryCount": 31,
   "entries": {
     "1194810": {
       "rank": 21,
@@ -10,6 +10,13 @@
       "name": "Meet Your Maker",
       "releaseDate": "2023-04-04",
       "source": "historical"
+    },
+    "1426870": {
+      "rank": 2445,
+      "estimate": "7k+",
+      "name": "Dune Mechanic : Survive The Steampunk Era",
+      "releaseDate": "2026-12-12",
+      "source": "tracked"
     },
     "1561340": {
       "rank": 747,
