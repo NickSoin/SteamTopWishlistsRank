@@ -1,26 +1,26 @@
 {
   "schemaVersion": 2,
   "kind": "current",
-  "updatedAt": "2026-12-13T06:18:35.253Z",
-  "entryCount": 18,
+  "updatedAt": "2026-12-14T02:25:28.566Z",
+  "entryCount": 19,
   "entries": {
     "924380": {
-      "rank": 3297,
+      "rank": 3307,
       "estimate": "<7k",
       "name": "WoodZone"
     },
     "986520": {
-      "rank": 3763,
+      "rank": 3777,
       "estimate": "<7k",
       "name": "Ultra Strangeness"
     },
     "1342150": {
-      "rank": 4452,
+      "rank": 4462,
       "estimate": "<7k",
       "name": "The Cabbage Effect"
     },
     "2141460": {
-      "rank": 5204,
+      "rank": 5221,
       "estimate": "<7k",
       "name": "Rising Star - The Horse Game"
     },
@@ -30,7 +30,7 @@
       "name": "Animaloid Girl"
     },
     "2635440": {
-      "rank": 1950,
+      "rank": 1956,
       "estimate": "15k+",
       "name": "Team Fortress 2 Legacy"
     },
@@ -42,59 +42,64 @@
       "wishlistUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/6350729003489133847"
     },
     "3412800": {
-      "rank": 4909,
+      "rank": 4924,
       "estimate": "<7k",
       "name": "Jawbone Hollow"
     },
     "3616280": {
-      "rank": 1390,
+      "rank": 1399,
       "estimate": "25k+",
       "name": "Mr Magpie's Harmless Card Game"
     },
     "3876240": {
-      "rank": 4593,
+      "rank": 4605,
       "estimate": "<7k",
       "name": "Minor Deity"
     },
     "3918250": {
-      "rank": 2777,
+      "rank": 2782,
       "estimate": "7k+",
       "name": "Frutigeropolis: The Promised City"
     },
     "4048970": {
-      "rank": 1642,
+      "rank": 1645,
       "estimate": "15k+",
       "name": "Heart of the Bunker"
     },
     "4223830": {
-      "rank": 5250,
+      "rank": 5259,
       "estimate": "<7k",
       "name": "Aeterna: Curse of The First King"
     },
     "4363950": {
-      "rank": 3807,
+      "rank": 3821,
       "estimate": "<7k",
       "name": "Bellagarth's Quest"
     },
     "4575010": {
-      "rank": 1667,
+      "rank": 1597,
       "estimate": "15k+",
       "name": "Too Hot to Be True"
     },
     "4761750": {
-      "rank": 3402,
+      "rank": 3416,
       "estimate": "<7k",
       "name": "Noyan: Club Chairman"
     },
     "5169850": {
-      "rank": 5252,
+      "rank": 5273,
       "estimate": "<7k",
       "name": "CD-R Racing"
     },
     "5217270": {
-      "rank": 5353,
+      "rank": 5366,
       "estimate": "<7k",
       "name": "Othercrown"
+    },
+    "5288270": {
+      "rank": 5530,
+      "estimate": "<7k",
+      "name": "Mightmancer"
     }
   }
 }

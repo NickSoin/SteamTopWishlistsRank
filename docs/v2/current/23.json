@@ -1,21 +1,21 @@
 {
   "schemaVersion": 2,
   "kind": "current",
-  "updatedAt": "2026-12-13T06:18:35.253Z",
-  "entryCount": 15,
+  "updatedAt": "2026-12-14T02:25:28.566Z",
+  "entryCount": 16,
   "entries": {
     "1303940": {
-      "rank": 1527,
+      "rank": 1530,
       "estimate": "15k+",
       "name": "Faraway Lands: Rise of Yokai"
     },
     "1754250": {
-      "rank": 2388,
+      "rank": 2408,
       "estimate": "7k+",
       "name": "We Took That Trip"
     },
     "1884610": {
-      "rank": 4218,
+      "rank": 4226,
       "estimate": "<7k",
       "name": "DarkTide"
     },
@@ -25,59 +25,64 @@
       "name": "Masada"
     },
     "2991380": {
-      "rank": 4902,
+      "rank": 4915,
       "estimate": "<7k",
       "name": "Ancient Star Chart"
     },
     "3764400": {
-      "rank": 843,
+      "rank": 845,
       "estimate": "40k+",
       "name": "LIMIT ZERO BREAKERS"
     },
     "3811070": {
-      "rank": 5634,
+      "rank": 5651,
       "estimate": "<7k",
       "name": "The Troll & The Witch's House"
     },
     "3883590": {
-      "rank": 1315,
+      "rank": 1319,
       "estimate": "25k+",
       "name": "HeroQuest: Digital Edition"
     },
     "3961940": {
-      "rank": 5545,
+      "rank": 5563,
       "estimate": "<7k",
       "name": "Liora's Price of Dignity"
     },
     "4171520": {
-      "rank": 3278,
+      "rank": 3289,
       "estimate": "<7k",
       "name": "Remnants of a Scare"
     },
     "4203630": {
-      "rank": 5286,
+      "rank": 5302,
       "estimate": "<7k",
       "name": "Kriegsspiel ~ 7 Years' War"
     },
     "4378240": {
-      "rank": 5040,
+      "rank": 5050,
       "estimate": "<7k",
       "name": "Tidy Up"
     },
     "4486770": {
-      "rank": 3233,
+      "rank": 3246,
       "estimate": "<7k",
       "name": "Crimson Frontier: Youth"
     },
     "4489560": {
-      "rank": 5199,
+      "rank": 5212,
       "estimate": "<7k",
       "name": "The Isle of Lost Bees"
     },
     "4602260": {
-      "rank": 2292,
+      "rank": 2285,
       "estimate": "7k+",
       "name": "Serial Tickler"
+    },
+    "5108770": {
+      "rank": 5665,
+      "estimate": "<7k",
+      "name": "THE CROSSING"
     }
   }
 }

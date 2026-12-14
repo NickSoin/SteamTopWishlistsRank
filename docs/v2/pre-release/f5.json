@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-13T06:18:35.253Z",
-  "entryCount": 52,
+  "updatedAt": "2026-12-14T02:25:28.566Z",
+  "entryCount": 53,
   "entries": {
     "458430": {
       "rank": 911,
@@ -263,6 +263,13 @@
       "estimate": "<7k",
       "name": "Bait Soul",
       "releaseDate": "2026-09-22",
+      "source": "tracked"
+    },
+    "3633500": {
+      "rank": 4811,
+      "estimate": "<7k",
+      "name": "Mystic Cleaver",
+      "releaseDate": "2026-12-13",
       "source": "tracked"
     },
     "3649710": {

@@ -1,113 +1,118 @@
 {
   "schemaVersion": 2,
   "kind": "current",
-  "updatedAt": "2026-12-13T06:18:35.253Z",
-  "entryCount": 21,
+  "updatedAt": "2026-12-14T02:25:28.566Z",
+  "entryCount": 22,
   "entries": {
     "1350370": {
-      "rank": 4000,
+      "rank": 4017,
       "estimate": "<7k",
       "name": "Daybreak Slam"
     },
     "1512190": {
-      "rank": 1625,
+      "rank": 1632,
       "estimate": "15k+",
       "name": "Hunternet Starfighter"
     },
     "1531180": {
-      "rank": 1034,
+      "rank": 1029,
       "estimate": "25k+",
       "name": "Lost Isle"
     },
     "1871640": {
-      "rank": 803,
+      "rank": 807,
       "estimate": "40k+",
       "name": "The Backworld"
     },
     "1914710": {
-      "rank": 3898,
+      "rank": 3913,
       "estimate": "<7k",
       "name": "MikoVerse"
     },
     "2077890": {
-      "rank": 1368,
+      "rank": 1374,
       "estimate": "25k+",
       "name": "Green Hawk Platoon"
     },
     "2483660": {
-      "rank": 2783,
+      "rank": 2788,
       "estimate": "7k+",
       "name": "Bamboo Spring: A Story Cast in Bronze"
     },
     "2640920": {
-      "rank": 2053,
+      "rank": 2059,
       "estimate": "7k+",
       "name": "Network Engineer Simulator"
     },
     "3128610": {
-      "rank": 2956,
+      "rank": 2967,
       "estimate": "7k+",
       "name": "Plane Graveyard Simulator"
     },
     "3343970": {
-      "rank": 3819,
+      "rank": 3833,
       "estimate": "<7k",
       "name": "Simulario"
     },
     "3352150": {
-      "rank": 2070,
+      "rank": 2073,
       "estimate": "7k+",
       "name": "Bushcraft Simulator"
     },
     "3574750": {
-      "rank": 453,
+      "rank": 454,
       "estimate": "80k+",
       "name": "The Dark West"
     },
     "3602260": {
-      "rank": 668,
+      "rank": 670,
       "estimate": "40k+",
       "name": "The Escapists 3"
     },
     "3664840": {
-      "rank": 3689,
+      "rank": 3705,
       "estimate": "<7k",
       "name": "Compress(space)"
     },
     "3802950": {
-      "rank": 3163,
+      "rank": 3171,
       "estimate": "<7k",
       "name": "Trinity 64"
     },
     "3871570": {
-      "rank": 4762,
+      "rank": 4775,
       "estimate": "<7k",
       "name": "Eilean Mor: The Lost Keepers"
     },
     "4202300": {
-      "rank": 4468,
+      "rank": 4478,
       "estimate": "<7k",
       "name": "VIFA"
     },
     "4308420": {
-      "rank": 739,
+      "rank": 741,
       "estimate": "40k+",
       "name": "Arizona Sunshine®"
     },
     "4353330": {
-      "rank": 1513,
+      "rank": 1516,
       "estimate": "15k+",
       "name": "Rinthine"
     },
     "4390630": {
-      "rank": 5232,
+      "rank": 5249,
       "estimate": "<7k",
       "name": "Eyes On You"
     },
     "4879300": {
-      "rank": 5670,
+      "rank": 5698,
       "estimate": "<7k",
       "name": "Xenomire"
+    },
+    "5672650": {
+      "rank": 4660,
+      "estimate": "<7k",
+      "name": "Summit's Wrong"
     }
   }
 }
