@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-14T02:25:28.566Z",
-  "entryCount": 33,
+  "updatedAt": "2026-12-14T23:11:02.626Z",
+  "entryCount": 34,
   "entries": {
     "1083790": {
       "rank": 1387,
@@ -172,6 +172,13 @@
       "estimate": "<7k",
       "name": "Spellcaster University - Gears and Gobelins",
       "releaseDate": "2026-09-26",
+      "source": "tracked"
+    },
+    "3585490": {
+      "rank": 528,
+      "estimate": "40k+",
+      "name": "Standard Procedures",
+      "releaseDate": "2026-12-14",
       "source": "tracked"
     },
     "3685370": {

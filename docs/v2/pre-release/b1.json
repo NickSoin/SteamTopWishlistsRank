@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-14T02:25:28.566Z",
-  "entryCount": 39,
+  "updatedAt": "2026-12-14T23:11:02.626Z",
+  "entryCount": 40,
   "entries": {
     "844260": {
       "rank": 74,
@@ -181,6 +181,13 @@
       "estimate": "40k+",
       "name": "Below, Rusted Gods",
       "releaseDate": "2026-07-29",
+      "source": "tracked"
+    },
+    "3165740": {
+      "rank": 3283,
+      "estimate": "<7k",
+      "name": "Minato",
+      "releaseDate": "2026-12-14",
       "source": "tracked"
     },
     "3301010": {

@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-14T02:25:28.566Z",
-  "entryCount": 47,
+  "updatedAt": "2026-12-14T23:11:02.626Z",
+  "entryCount": 48,
   "entries": {
     "751780": {
       "rank": 21,
@@ -251,6 +251,13 @@
       "estimate": "300k+",
       "name": "Dinoblade",
       "releaseDate": "2026-07-23",
+      "source": "tracked"
+    },
+    "3447800": {
+      "rank": 3590,
+      "estimate": "<7k",
+      "name": "Recycle Rivals",
+      "releaseDate": "2026-12-14",
       "source": "tracked"
     },
     "3503300": {

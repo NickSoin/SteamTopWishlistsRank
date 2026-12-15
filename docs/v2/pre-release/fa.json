@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-14T02:25:28.566Z",
-  "entryCount": 42,
+  "updatedAt": "2026-12-14T23:11:02.626Z",
+  "entryCount": 43,
   "entries": {
     "506480": {
       "rank": 980,
@@ -300,6 +300,13 @@
       "estimate": "7k+",
       "name": "OUTLIER",
       "releaseDate": "2026-12-01",
+      "source": "tracked"
+    },
+    "5598710": {
+      "rank": 5220,
+      "estimate": "<7k",
+      "name": "Million Layer Gift Simulator",
+      "releaseDate": "2026-12-14",
       "source": "tracked"
     }
   }

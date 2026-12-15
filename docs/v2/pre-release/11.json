@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-14T02:25:28.566Z",
-  "entryCount": 37,
+  "updatedAt": "2026-12-14T23:11:02.626Z",
+  "entryCount": 38,
   "entries": {
     "905530": {
       "rank": 585,
@@ -265,6 +265,13 @@
       "estimate": "<7k",
       "name": "WinBolo",
       "releaseDate": "2026-06-29",
+      "source": "tracked"
+    },
+    "5563270": {
+      "rank": 4117,
+      "estimate": "<7k",
+      "name": "Fire Up the Stadium",
+      "releaseDate": "2026-12-14",
       "source": "tracked"
     }
   }

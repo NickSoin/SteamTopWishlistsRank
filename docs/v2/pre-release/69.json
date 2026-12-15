@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-14T02:25:28.566Z",
-  "entryCount": 29,
+  "updatedAt": "2026-12-14T23:11:02.626Z",
+  "entryCount": 30,
   "entries": {
     "771580": {
       "rank": 187,
@@ -195,6 +195,13 @@
       "estimate": "7k+",
       "name": "Lucky Punk: a push your luck Deckbuilder",
       "releaseDate": "2026-11-03",
+      "source": "tracked"
+    },
+    "4573410": {
+      "rank": 3628,
+      "estimate": "<7k",
+      "name": "Apple Picker",
+      "releaseDate": "2026-12-14",
       "source": "tracked"
     },
     "4689230": {

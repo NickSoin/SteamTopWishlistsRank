@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-14T02:25:28.566Z",
-  "entryCount": 30,
+  "updatedAt": "2026-12-14T23:11:02.626Z",
+  "entryCount": 31,
   "entries": {
     "1071140": {
       "rank": 202,
@@ -184,6 +184,13 @@
       "estimate": "<7k",
       "name": "In Search of Freedom",
       "releaseDate": "2026-08-29",
+      "source": "tracked"
+    },
+    "4247230": {
+      "rank": 4294,
+      "estimate": "<7k",
+      "name": "GONE DIGGING",
+      "releaseDate": "2026-12-14",
       "source": "tracked"
     },
     "4459420": {

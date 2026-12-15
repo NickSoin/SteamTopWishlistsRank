@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-14T02:25:28.566Z",
-  "entryCount": 47,
+  "updatedAt": "2026-12-14T23:11:02.626Z",
+  "entryCount": 48,
   "entries": {
     "301280": {
       "rank": 574,
@@ -333,6 +333,13 @@
       "estimate": "<7k",
       "name": "Le Mans Ultimate - US Track Pass",
       "releaseDate": "2026-07-28",
+      "source": "tracked"
+    },
+    "5307120": {
+      "rank": 4616,
+      "estimate": "<7k",
+      "name": "A Place for Hue",
+      "releaseDate": "2026-12-14",
       "source": "tracked"
     }
   }

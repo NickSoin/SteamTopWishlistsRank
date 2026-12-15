@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-14T02:25:28.566Z",
-  "entryCount": 49,
+  "updatedAt": "2026-12-14T23:11:02.626Z",
+  "entryCount": 50,
   "entries": {
     "814380": {
       "rank": 1,
@@ -277,6 +277,13 @@
       "estimate": "15k+",
       "name": "Ranchbound",
       "releaseDate": "2026-08-05",
+      "source": "tracked"
+    },
+    "4124760": {
+      "rank": 2743,
+      "estimate": "7k+",
+      "name": "Frostpunk 2: The Surge",
+      "releaseDate": "2026-12-14",
       "source": "tracked"
     },
     "4298380": {

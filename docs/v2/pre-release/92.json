@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-14T02:25:28.566Z",
-  "entryCount": 39,
+  "updatedAt": "2026-12-14T23:11:02.626Z",
+  "entryCount": 40,
   "entries": {
     "979110": {
       "rank": 38,
@@ -80,6 +80,13 @@
       "name": "Creatures of Ava",
       "releaseDate": "2024-08-07",
       "source": "historical"
+    },
+    "2468300": {
+      "rank": 3603,
+      "estimate": "<7k",
+      "name": "DommeBreaker",
+      "releaseDate": "2026-12-14",
+      "source": "tracked"
     },
     "2510810": {
       "rank": 2019,

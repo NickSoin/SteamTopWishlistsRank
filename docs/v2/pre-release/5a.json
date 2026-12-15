@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-14T02:25:28.566Z",
-  "entryCount": 38,
+  "updatedAt": "2026-12-14T23:11:02.626Z",
+  "entryCount": 39,
   "entries": {
     "990630": {
       "rank": 139,
@@ -272,6 +272,13 @@
       "estimate": "7k+",
       "name": "Arma Reforger - Rally",
       "releaseDate": "2026-11-05",
+      "source": "tracked"
+    },
+    "5497770": {
+      "rank": 2574,
+      "estimate": "7k+",
+      "name": "Slimetopia",
+      "releaseDate": "2026-12-14",
       "source": "tracked"
     }
   }

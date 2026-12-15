@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-14T02:25:28.566Z",
-  "entryCount": 43,
+  "updatedAt": "2026-12-14T23:11:02.626Z",
+  "entryCount": 44,
   "entries": {
     "261550": {
       "rank": 7,
@@ -256,6 +256,13 @@
       "estimate": "<7k",
       "name": "Swarmfall",
       "releaseDate": "2026-11-02",
+      "source": "tracked"
+    },
+    "4551060": {
+      "rank": 1264,
+      "estimate": "25k+",
+      "name": "Salt and Soil: A Frontier Family Sim",
+      "releaseDate": "2026-12-14",
       "source": "tracked"
     },
     "4605460": {

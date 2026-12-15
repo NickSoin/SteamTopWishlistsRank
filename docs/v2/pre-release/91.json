@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-14T02:25:28.566Z",
-  "entryCount": 30,
+  "updatedAt": "2026-12-14T23:11:02.626Z",
+  "entryCount": 31,
   "entries": {
     "1086940": {
       "rank": 3,
@@ -212,6 +212,13 @@
       "estimate": "<7k",
       "name": "Tin Coffins",
       "releaseDate": "2026-12-07",
+      "source": "tracked"
+    },
+    "5303380": {
+      "rank": 5492,
+      "estimate": "<7k",
+      "name": "Fih🥀🥀",
+      "releaseDate": "2026-12-14",
       "source": "tracked"
     }
   }

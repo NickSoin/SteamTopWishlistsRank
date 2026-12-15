@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-14T02:25:28.566Z",
-  "entryCount": 32,
+  "updatedAt": "2026-12-14T23:11:02.626Z",
+  "entryCount": 34,
   "entries": {
     "721180": {
       "rank": 29,
@@ -123,6 +123,13 @@
       "releaseDate": "2023-04-18",
       "source": "historical"
     },
+    "2245130": {
+      "rank": 3876,
+      "estimate": "<7k",
+      "name": "Handshakes: Hands On",
+      "releaseDate": "2026-12-14",
+      "source": "tracked"
+    },
     "2274530": {
       "rank": 1928,
       "estimate": "15k+",
@@ -226,6 +233,13 @@
       "estimate": "15k+",
       "name": "ArmorSim",
       "releaseDate": "2026-09-16",
+      "source": "tracked"
+    },
+    "5375740": {
+      "rank": 2805,
+      "estimate": "7k+",
+      "name": "MOTHERSHIP: The Last Stand",
+      "releaseDate": "2026-12-14",
       "source": "tracked"
     }
   }
