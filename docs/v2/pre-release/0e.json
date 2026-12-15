@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-14T23:11:02.626Z",
-  "entryCount": 51,
+  "updatedAt": "2026-12-15T20:09:16.160Z",
+  "entryCount": 52,
   "entries": {
     "529340": {
       "rank": 19,
@@ -356,6 +356,13 @@
       "estimate": "15k+",
       "name": "Bar After Bar",
       "releaseDate": "2026-08-24",
+      "source": "tracked"
+    },
+    "4893850": {
+      "rank": 1277,
+      "estimate": "25k+",
+      "name": "The Serena Villa Files",
+      "releaseDate": "2026-12-14",
       "source": "tracked"
     },
     "5168120": {

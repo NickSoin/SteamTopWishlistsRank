@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-14T23:11:02.626Z",
-  "entryCount": 38,
+  "updatedAt": "2026-12-15T20:09:16.160Z",
+  "entryCount": 39,
   "entries": {
     "753640": {
       "rank": 18,
@@ -169,6 +169,13 @@
       "estimate": "<7k",
       "name": "Cinnabar Nights",
       "releaseDate": "2026-09-05",
+      "source": "tracked"
+    },
+    "3216520": {
+      "rank": 157,
+      "estimate": "200k+",
+      "name": "Sandcastle",
+      "releaseDate": "2026-12-15",
       "source": "tracked"
     },
     "3255110": {

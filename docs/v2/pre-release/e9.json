@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-14T23:11:02.626Z",
-  "entryCount": 31,
+  "updatedAt": "2026-12-15T20:09:16.160Z",
+  "entryCount": 32,
   "entries": {
     "1129540": {
       "rank": 129,
@@ -149,6 +149,13 @@
       "estimate": "40k+",
       "name": "Battleplan",
       "releaseDate": "2026-10-12",
+      "source": "tracked"
+    },
+    "3885770": {
+      "rank": 3950,
+      "estimate": "<7k",
+      "name": "Darkphobia",
+      "releaseDate": "2026-12-14",
       "source": "tracked"
     },
     "4019220": {

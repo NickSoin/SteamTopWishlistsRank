@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-14T23:11:02.626Z",
-  "entryCount": 40,
+  "updatedAt": "2026-12-15T20:09:16.160Z",
+  "entryCount": 41,
   "entries": {
     "979110": {
       "rank": 38,
@@ -268,6 +268,13 @@
       "estimate": "<7k",
       "name": "Desktop Reptiles",
       "releaseDate": "2026-07-17",
+      "source": "tracked"
+    },
+    "4980620": {
+      "rank": 1587,
+      "estimate": "15k+",
+      "name": "Sanitarium Enhanced",
+      "releaseDate": "2026-12-15",
       "source": "tracked"
     },
     "4984400": {

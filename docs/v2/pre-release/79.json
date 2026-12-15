@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-14T23:11:02.626Z",
-  "entryCount": 45,
+  "updatedAt": "2026-12-15T20:09:16.160Z",
+  "entryCount": 46,
   "entries": {
     "553850": {
       "rank": 26,
@@ -247,6 +247,13 @@
       "estimate": "<7k",
       "name": "Jaleco Sports: Bases Loaded 2",
       "releaseDate": "2026-07-01",
+      "source": "tracked"
+    },
+    "3561090": {
+      "rank": 638,
+      "estimate": "40k+",
+      "name": "Roomies with a Naughty Comic Artist",
+      "releaseDate": "2026-12-14",
       "source": "tracked"
     },
     "3649530": {

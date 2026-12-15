@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-14T23:11:02.626Z",
-  "entryCount": 40,
+  "updatedAt": "2026-12-15T20:09:16.160Z",
+  "entryCount": 41,
   "entries": {
     "615530": {
       "rank": 223,
@@ -284,6 +284,13 @@
       "estimate": "<7k",
       "name": "Idle of the Dead",
       "releaseDate": "2026-11-12",
+      "source": "tracked"
+    },
+    "5246700": {
+      "rank": 44,
+      "estimate": "600k+",
+      "name": "Defilade",
+      "releaseDate": "2026-12-15",
       "source": "tracked"
     }
   }

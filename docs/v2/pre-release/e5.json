@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-14T23:11:02.626Z",
-  "entryCount": 32,
+  "updatedAt": "2026-12-15T20:09:16.160Z",
+  "entryCount": 33,
   "entries": {
     "230210": {
       "rank": 15,
@@ -228,6 +228,13 @@
       "estimate": "<7k",
       "name": "For The Cat! Sorcerer's Revenge",
       "releaseDate": "2026-10-12",
+      "source": "tracked"
+    },
+    "5219010": {
+      "rank": 5604,
+      "estimate": "<7k",
+      "name": "NEOVERSE 2: Companion Star",
+      "releaseDate": "2026-12-15",
       "source": "tracked"
     }
   }

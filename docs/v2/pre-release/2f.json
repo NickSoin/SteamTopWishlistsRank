@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-14T23:11:02.626Z",
-  "entryCount": 47,
+  "updatedAt": "2026-12-15T20:09:16.160Z",
+  "entryCount": 48,
   "entries": {
     "787510": {
       "rank": 1631,
@@ -307,6 +307,13 @@
       "estimate": "<7k",
       "name": "Reel Room",
       "releaseDate": "2026-08-12",
+      "source": "tracked"
+    },
+    "4929280": {
+      "rank": 666,
+      "estimate": "40k+",
+      "name": "Act Normal",
+      "releaseDate": "2026-12-15",
       "source": "tracked"
     },
     "5182260": {

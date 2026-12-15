@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-14T23:11:02.626Z",
-  "entryCount": 42,
+  "updatedAt": "2026-12-15T20:09:16.160Z",
+  "entryCount": 43,
   "entries": {
     "1167100": {
       "rank": 379,
@@ -228,6 +228,13 @@
       "estimate": "40k+",
       "name": "Pawsome Resort",
       "releaseDate": "2026-06-22",
+      "source": "tracked"
+    },
+    "3854950": {
+      "rank": 8301,
+      "estimate": "<7k",
+      "name": "You're Nuts!",
+      "releaseDate": "2026-12-15",
       "source": "tracked"
     },
     "3924280": {

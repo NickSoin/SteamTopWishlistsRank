@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-14T23:11:02.626Z",
-  "entryCount": 49,
+  "updatedAt": "2026-12-15T20:09:16.160Z",
+  "entryCount": 50,
   "entries": {
     "307950": {
       "rank": 1484,
@@ -300,6 +300,13 @@
       "estimate": "<7k",
       "name": "100 Dragon Cats",
       "releaseDate": "2026-07-25",
+      "source": "tracked"
+    },
+    "4463630": {
+      "rank": 9257,
+      "estimate": "<7k",
+      "name": "Chicken Must Fry",
+      "releaseDate": "2026-12-15",
       "source": "tracked"
     },
     "4478560": {

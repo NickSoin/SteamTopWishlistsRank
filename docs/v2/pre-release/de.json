@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-14T23:11:02.626Z",
-  "entryCount": 50,
+  "updatedAt": "2026-12-15T20:09:16.160Z",
+  "entryCount": 51,
   "entries": {
     "622630": {
       "rank": 1703,
@@ -251,6 +251,13 @@
       "estimate": "7k+",
       "name": "Catto Pew Pew!",
       "releaseDate": "2026-07-20",
+      "source": "tracked"
+    },
+    "3704540": {
+      "rank": 5620,
+      "estimate": "<7k",
+      "name": "Unending Aqua",
+      "releaseDate": "2026-12-14",
       "source": "tracked"
     },
     "3872430": {

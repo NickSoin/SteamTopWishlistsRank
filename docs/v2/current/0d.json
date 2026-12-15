@@ -1,11 +1,11 @@
 {
   "schemaVersion": 2,
   "kind": "current",
-  "updatedAt": "2026-12-14T23:11:02.626Z",
-  "entryCount": 23,
+  "updatedAt": "2026-12-15T20:09:16.160Z",
+  "entryCount": 24,
   "entries": {
     "1234990": {
-      "rank": 3032,
+      "rank": 3006,
       "estimate": "<7k",
       "name": "Pry Into The Void"
     },
@@ -15,52 +15,52 @@
       "name": "主播模拟器（Streamer Simulator）"
     },
     "1661480": {
-      "rank": 3972,
+      "rank": 3971,
       "estimate": "<7k",
       "name": "Fear Underground"
     },
     "1717730": {
-      "rank": 1289,
+      "rank": 1286,
       "estimate": "25k+",
       "name": "LUCID"
     },
     "2211000": {
-      "rank": 1734,
+      "rank": 1701,
       "estimate": "15k+",
       "name": "INANIMA"
     },
     "2239770": {
-      "rank": 72,
+      "rank": 71,
       "estimate": "300k+",
       "name": "Don't Starve Elsewhere"
     },
     "2269490": {
-      "rank": 4996,
+      "rank": 4923,
       "estimate": "<7k",
       "name": "Small Town Emo"
     },
     "2390130": {
-      "rank": 1073,
+      "rank": 1072,
       "estimate": "25k+",
       "name": "Design and Conjure"
     },
     "2707440": {
-      "rank": 2817,
+      "rank": 2812,
       "estimate": "7k+",
       "name": "Floralis"
     },
     "2838890": {
-      "rank": 3692,
+      "rank": 3687,
       "estimate": "<7k",
       "name": "Mithrall"
     },
     "3145650": {
-      "rank": 3039,
+      "rank": 3038,
       "estimate": "<7k",
       "name": "ノナプルナイン：アシンプトート"
     },
     "3194740": {
-      "rank": 1832,
+      "rank": 1826,
       "estimate": "15k+",
       "name": "FUMEHEAD"
     },
@@ -70,47 +70,47 @@
       "name": "SeverLink"
     },
     "3462580": {
-      "rank": 4021,
+      "rank": 4012,
       "estimate": "<7k",
       "name": "Factory Life"
     },
     "3698370": {
-      "rank": 4711,
+      "rank": 4717,
       "estimate": "<7k",
       "name": "Knockout Master 2"
     },
     "3736070": {
-      "rank": 3406,
+      "rank": 3403,
       "estimate": "<7k",
       "name": "Survivors Guild"
     },
     "3797220": {
-      "rank": 1798,
+      "rank": 1792,
       "estimate": "15k+",
       "name": "Frankie's Fun House"
     },
     "3925810": {
-      "rank": 4007,
+      "rank": 4006,
       "estimate": "<7k",
       "name": "The Lurking Fear"
     },
     "4051800": {
-      "rank": 3259,
+      "rank": 3254,
       "estimate": "<7k",
       "name": "Crime Scene Clean: Paranormal"
     },
     "4076560": {
-      "rank": 5677,
+      "rank": 5676,
       "estimate": "<7k",
       "name": "fox girl next door"
     },
     "4177120": {
-      "rank": 5614,
+      "rank": 5615,
       "estimate": "<7k",
       "name": "BLOOD MALL: PART II"
     },
     "4553500": {
-      "rank": 5165,
+      "rank": 5166,
       "estimate": "<7k",
       "name": "Abyss Drifter"
     },
@@ -118,6 +118,11 @@
       "rank": 1492,
       "estimate": "25k+",
       "name": "Broke Street"
+    },
+    "5644030": {
+      "rank": 4500,
+      "estimate": "<7k",
+      "name": "Tontics: Gallery Heist"
     }
   }
 }

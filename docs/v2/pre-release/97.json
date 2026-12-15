@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-14T23:11:02.626Z",
-  "entryCount": 32,
+  "updatedAt": "2026-12-15T20:09:16.160Z",
+  "entryCount": 33,
   "entries": {
     "488860": {
       "rank": 116,
@@ -193,6 +193,13 @@
       "estimate": "<7k",
       "name": "Rail Estate",
       "releaseDate": "2026-07-16",
+      "source": "tracked"
+    },
+    "3793190": {
+      "rank": 318,
+      "estimate": "80k+",
+      "name": "American Truck Simulator - Road Trip: RAM & Dodge",
+      "releaseDate": "2026-12-15",
       "source": "tracked"
     },
     "4204590": {

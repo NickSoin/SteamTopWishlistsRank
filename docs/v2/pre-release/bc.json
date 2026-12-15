@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-14T23:11:02.626Z",
-  "entryCount": 26,
+  "updatedAt": "2026-12-15T20:09:16.160Z",
+  "entryCount": 27,
   "entries": {
     "368260": {
       "rank": 33,
@@ -137,6 +137,13 @@
       "estimate": "<7k",
       "name": "King's Haven",
       "releaseDate": "2026-12-04",
+      "source": "tracked"
+    },
+    "4255030": {
+      "rank": 4061,
+      "estimate": "<7k",
+      "name": "纤维",
+      "releaseDate": "2026-12-14",
       "source": "tracked"
     },
     "4516180": {

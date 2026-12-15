@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-14T23:11:02.626Z",
-  "entryCount": 38,
+  "updatedAt": "2026-12-15T20:09:16.160Z",
+  "entryCount": 39,
   "entries": {
     "761830": {
       "rank": 31,
@@ -164,6 +164,13 @@
       "name": "Total War: WARHAMMER III - Tamurkhan – Thrones of Decay",
       "releaseDate": "2024-04-30",
       "source": "historical"
+    },
+    "2951440": {
+      "rank": 9186,
+      "estimate": "<7k",
+      "name": "Retro Rail GO!",
+      "releaseDate": "2026-12-14",
+      "source": "tracked"
     },
     "3078120": {
       "rank": 4034,

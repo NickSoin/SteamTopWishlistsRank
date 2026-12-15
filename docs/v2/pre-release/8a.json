@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-14T23:11:02.626Z",
-  "entryCount": 46,
+  "updatedAt": "2026-12-15T20:09:16.160Z",
+  "entryCount": 47,
   "entries": {
     "538030": {
       "rank": 87,
@@ -330,6 +330,13 @@
       "estimate": "15k+",
       "name": "The Death Game Report",
       "releaseDate": "2026-09-01",
+      "source": "tracked"
+    },
+    "5515960": {
+      "rank": 3960,
+      "estimate": "<7k",
+      "name": "Last Call Market",
+      "releaseDate": "2026-12-15",
       "source": "tracked"
     }
   }
