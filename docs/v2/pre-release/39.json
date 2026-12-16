@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-15T20:09:16.160Z",
-  "entryCount": 37,
+  "updatedAt": "2026-12-16T09:14:50.932Z",
+  "entryCount": 38,
   "entries": {
     "1003590": {
       "rank": 343,
@@ -254,6 +254,13 @@
       "estimate": "<7k",
       "name": "SuperReap",
       "releaseDate": "2026-12-01",
+      "source": "tracked"
+    },
+    "5029600": {
+      "rank": 4089,
+      "estimate": "<7k",
+      "name": "XXL WOOFIA",
+      "releaseDate": "2026-12-16",
       "source": "tracked"
     },
     "5210790": {

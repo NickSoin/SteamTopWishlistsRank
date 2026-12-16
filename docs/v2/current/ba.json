@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "current",
-  "updatedAt": "2026-12-15T20:09:16.160Z",
-  "entryCount": 23,
+  "updatedAt": "2026-12-16T09:14:50.932Z",
+  "entryCount": 22,
   "entries": {
     "646030": {
       "rank": 5645,
@@ -15,32 +15,32 @@
       "name": "Lore Finder"
     },
     "1068220": {
-      "rank": 3879,
+      "rank": 3885,
       "estimate": "<7k",
       "name": "My Little Army"
     },
     "1174510": {
-      "rank": 2859,
+      "rank": 2863,
       "estimate": "7k+",
       "name": "Call of Saregnar"
     },
     "1355900": {
-      "rank": 925,
+      "rank": 926,
       "estimate": "40k+",
       "name": "Tattered Banners"
     },
     "1547880": {
-      "rank": 3818,
+      "rank": 3820,
       "estimate": "<7k",
       "name": "Aurascope"
     },
     "1685630": {
-      "rank": 5199,
+      "rank": 5201,
       "estimate": "<7k",
       "name": "浊之铃"
     },
     "1874980": {
-      "rank": 3096,
+      "rank": 3095,
       "estimate": "<7k",
       "name": "Ready for Riot"
     },
@@ -55,32 +55,32 @@
       "name": "Haunted Paws"
     },
     "3002550": {
-      "rank": 1205,
+      "rank": 1203,
       "estimate": "25k+",
       "name": "Shadow Sacrament: The Roots of Evil"
     },
     "3058760": {
-      "rank": 3735,
+      "rank": 3737,
       "estimate": "<7k",
       "name": "Lost in Limbo"
     },
     "3083210": {
-      "rank": 5672,
+      "rank": 5676,
       "estimate": "<7k",
       "name": "Block 17"
     },
     "3475880": {
-      "rank": 1063,
+      "rank": 1062,
       "estimate": "25k+",
       "name": "Train Goes Right"
     },
     "3961370": {
-      "rank": 2846,
+      "rank": 2848,
       "estimate": "7k+",
       "name": "Tornado Hunter"
     },
     "4009790": {
-      "rank": 5133,
+      "rank": 5131,
       "estimate": "<7k",
       "name": "Rustbound"
     },
@@ -90,17 +90,17 @@
       "name": "HAELE 3D - Pose Studio Max - Anatomy Drawing References"
     },
     "4110720": {
-      "rank": 2247,
+      "rank": 2246,
       "estimate": "7k+",
       "name": "Shardpunk 2"
     },
     "4287480": {
-      "rank": 761,
+      "rank": 760,
       "estimate": "40k+",
       "name": "Backrooms Protocol"
     },
     "4483420": {
-      "rank": 2914,
+      "rank": 2917,
       "estimate": "7k+",
       "name": "Luna Has Gone"
     },
@@ -110,14 +110,9 @@
       "name": "Full Belly Breakout"
     },
     "4824250": {
-      "rank": 3626,
+      "rank": 3616,
       "estimate": "<7k",
       "name": "Merc Commander"
-    },
-    "5306870": {
-      "rank": 3085,
-      "estimate": "<7k",
-      "name": "Psst!"
     }
   }
 }

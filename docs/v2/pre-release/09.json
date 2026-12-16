@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-15T20:09:16.160Z",
-  "entryCount": 38,
+  "updatedAt": "2026-12-16T09:14:50.932Z",
+  "entryCount": 39,
   "entries": {
     "581660": {
       "rank": 122,
@@ -221,6 +221,13 @@
       "estimate": "<7k",
       "name": "Tinker Islands",
       "releaseDate": "2026-12-10",
+      "source": "tracked"
+    },
+    "4237680": {
+      "rank": 6122,
+      "estimate": "<7k",
+      "name": "Gulovacka",
+      "releaseDate": "2026-12-16",
       "source": "tracked"
     },
     "4369110": {

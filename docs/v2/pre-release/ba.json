@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-15T20:09:16.160Z",
-  "entryCount": 38,
+  "updatedAt": "2026-12-16T09:14:50.932Z",
+  "entryCount": 39,
   "entries": {
     "820520": {
       "rank": 553,
@@ -268,6 +268,13 @@
       "estimate": "<7k",
       "name": "Re:Store the Record Store",
       "releaseDate": "2026-08-20",
+      "source": "tracked"
+    },
+    "5306870": {
+      "rank": 3085,
+      "estimate": "<7k",
+      "name": "Psst!",
+      "releaseDate": "2026-12-15",
       "source": "tracked"
     }
   }

@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-15T20:09:16.160Z",
-  "entryCount": 50,
+  "updatedAt": "2026-12-16T09:14:50.932Z",
+  "entryCount": 51,
   "entries": {
     "694990": {
       "rank": 49,
@@ -356,6 +356,13 @@
       "estimate": "<7k",
       "name": "AION 2 FOUNDER'S PACK",
       "releaseDate": "2026-07-22",
+      "source": "tracked"
+    },
+    "5589330": {
+      "rank": 1680,
+      "estimate": "15k+",
+      "name": "Dokimon Frontier",
+      "releaseDate": "2026-12-15",
       "source": "tracked"
     }
   }

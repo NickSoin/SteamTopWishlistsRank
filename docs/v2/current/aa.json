@@ -1,11 +1,11 @@
 {
   "schemaVersion": 2,
   "kind": "current",
-  "updatedAt": "2026-12-15T20:09:16.160Z",
-  "entryCount": 25,
+  "updatedAt": "2026-12-16T09:14:50.932Z",
+  "entryCount": 26,
   "entries": {
     "836880": {
-      "rank": 5162,
+      "rank": 5163,
       "estimate": "<7k",
       "name": "The Berlin Wall"
     },
@@ -15,7 +15,7 @@
       "name": "Red Sails"
     },
     "1425780": {
-      "rank": 2507,
+      "rank": 2510,
       "estimate": "7k+",
       "name": "Fishkeeper"
     },
@@ -25,7 +25,7 @@
       "name": "EXP: War Trauma"
     },
     "1669940": {
-      "rank": 2893,
+      "rank": 2896,
       "estimate": "7k+",
       "name": "Short Night The Half Pint Lady"
     },
@@ -40,27 +40,27 @@
       "name": "Tears of Magic"
     },
     "2132410": {
-      "rank": 5070,
+      "rank": 5076,
       "estimate": "<7k",
       "name": "Absorption Battle Racing"
     },
     "2740750": {
-      "rank": 972,
+      "rank": 973,
       "estimate": "40k+",
       "name": "Rollin' Rascal"
     },
     "2906440": {
-      "rank": 5808,
+      "rank": 5814,
       "estimate": "<7k",
       "name": "Townbox"
     },
     "2907090": {
-      "rank": 4337,
+      "rank": 4336,
       "estimate": "<7k",
       "name": "Crime or Punishment"
     },
     "2960390": {
-      "rank": 3580,
+      "rank": 3584,
       "estimate": "<7k",
       "name": "Nutty Dungeons"
     },
@@ -70,37 +70,37 @@
       "name": "Tides of Annihilation"
     },
     "3377230": {
-      "rank": 5509,
+      "rank": 5513,
       "estimate": "<7k",
       "name": "Seal of Solitomb"
     },
     "3554370": {
-      "rank": 4488,
+      "rank": 4490,
       "estimate": "<7k",
       "name": "Vampires vs Mechas"
     },
     "3637620": {
-      "rank": 5224,
+      "rank": 5228,
       "estimate": "<7k",
       "name": "Azoth"
     },
     "3736260": {
-      "rank": 5084,
+      "rank": 5087,
       "estimate": "<7k",
       "name": "Lunaraxia: Magpie Sings of the World's End"
     },
     "3769800": {
-      "rank": 1480,
+      "rank": 1479,
       "estimate": "25k+",
       "name": "Elevator"
     },
     "3819370": {
-      "rank": 4010,
+      "rank": 4019,
       "estimate": "<7k",
       "name": "Pull the Beer"
     },
     "3925730": {
-      "rank": 3896,
+      "rank": 3900,
       "estimate": "<7k",
       "name": "Furry Roommates"
     },
@@ -115,19 +115,24 @@
       "name": "Volatiles"
     },
     "4247260": {
-      "rank": 1758,
+      "rank": 1756,
       "estimate": "15k+",
       "name": "NightRunner"
     },
     "4280760": {
-      "rank": 4046,
+      "rank": 4049,
       "estimate": "<7k",
       "name": "SILENT REALM"
     },
     "4295810": {
-      "rank": 980,
+      "rank": 982,
       "estimate": "40k+",
       "name": "A Whisper of Fall: Jinyiwei"
+    },
+    "5507440": {
+      "rank": 5647,
+      "estimate": "<7k",
+      "name": "Sort In Silence"
     }
   }
 }
