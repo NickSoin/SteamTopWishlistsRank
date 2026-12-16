@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-16T09:14:50.932Z",
-  "entryCount": 47,
+  "updatedAt": "2026-12-16T20:01:23.395Z",
+  "entryCount": 48,
   "entries": {
     "536280": {
       "rank": 48,
@@ -331,6 +331,13 @@
       "estimate": "25k+",
       "name": "Warhammer 40,000: Rogue Trader - Processional of the Damned",
       "releaseDate": "2026-12-08",
+      "source": "tracked"
+    },
+    "5628850": {
+      "rank": 5095,
+      "estimate": "<7k",
+      "name": "The Misprint: One in a Million Words",
+      "releaseDate": "2026-12-16",
       "source": "tracked"
     }
   }

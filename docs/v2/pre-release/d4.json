@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-16T09:14:50.932Z",
-  "entryCount": 38,
+  "updatedAt": "2026-12-16T20:01:23.395Z",
+  "entryCount": 39,
   "entries": {
     "493520": {
       "rank": 14,
@@ -159,6 +159,13 @@
       "name": "Over The Top: WWI",
       "releaseDate": "2026-03-06",
       "source": "historical"
+    },
+    "2845310": {
+      "rank": 1609,
+      "estimate": "15k+",
+      "name": "Hoodies Squad: Alcoholypse",
+      "releaseDate": "2026-12-16",
+      "source": "tracked"
     },
     "3123060": {
       "rank": 985,

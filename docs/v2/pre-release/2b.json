@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-16T09:14:50.932Z",
-  "entryCount": 37,
+  "updatedAt": "2026-12-16T20:01:23.395Z",
+  "entryCount": 38,
   "entries": {
     "941460": {
       "rank": 36,
@@ -124,6 +124,13 @@
       "releaseDate": "2024-11-20",
       "source": "historical",
       "wishlistUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/6148070194801754574"
+    },
+    "2453200": {
+      "rank": 1717,
+      "estimate": "15k+",
+      "name": "Metalstorm",
+      "releaseDate": "2026-12-16",
+      "source": "tracked"
     },
     "2533960": {
       "rank": 415,

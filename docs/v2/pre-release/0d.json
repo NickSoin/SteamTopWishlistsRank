@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-16T09:14:50.932Z",
-  "entryCount": 37,
+  "updatedAt": "2026-12-16T20:01:23.395Z",
+  "entryCount": 38,
   "entries": {
     "691790": {
       "rank": 310,
@@ -261,6 +261,13 @@
       "estimate": "7k+",
       "name": "Etranger In the City of Doom",
       "releaseDate": "2026-11-20",
+      "source": "tracked"
+    },
+    "5644030": {
+      "rank": 3489,
+      "estimate": "<7k",
+      "name": "Tontics: Gallery Heist",
+      "releaseDate": "2026-12-16",
       "source": "tracked"
     }
   }

@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-16T09:14:50.932Z",
-  "entryCount": 37,
+  "updatedAt": "2026-12-16T20:01:23.395Z",
+  "entryCount": 38,
   "entries": {
     "257420": {
       "rank": 19,
@@ -263,6 +263,13 @@
       "estimate": "<7k",
       "name": "TCG Shop Life",
       "releaseDate": "2026-11-25",
+      "source": "tracked"
+    },
+    "5589520": {
+      "rank": 963,
+      "estimate": "40k+",
+      "name": "50 Trillion Grains Of Sand",
+      "releaseDate": "2026-12-16",
       "source": "tracked"
     }
   }

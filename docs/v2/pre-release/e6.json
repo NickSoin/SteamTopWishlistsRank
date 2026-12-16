@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-16T09:14:50.932Z",
-  "entryCount": 43,
+  "updatedAt": "2026-12-16T20:01:23.395Z",
+  "entryCount": 44,
   "entries": {
     "292000": {
       "rank": 29,
@@ -63,6 +63,13 @@
       "name": "Tiny Combat Arena",
       "releaseDate": "2022-02-22",
       "source": "historical"
+    },
+    "1459800": {
+      "rank": 2428,
+      "estimate": "7k+",
+      "name": "Fakutori",
+      "releaseDate": "2026-12-16",
+      "source": "tracked"
     },
     "1717090": {
       "rank": 895,

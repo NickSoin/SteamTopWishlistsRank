@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-16T09:14:50.932Z",
-  "entryCount": 37,
+  "updatedAt": "2026-12-16T20:01:23.395Z",
+  "entryCount": 38,
   "entries": {
     "374190": {
       "rank": 414,
@@ -258,6 +258,13 @@
       "estimate": "<7k",
       "name": "Gorgo: Mother of sparta",
       "releaseDate": "2026-11-26",
+      "source": "tracked"
+    },
+    "4910350": {
+      "rank": 3648,
+      "estimate": "<7k",
+      "name": "Antopolis: The Ant Colony Simulator",
+      "releaseDate": "2026-12-16",
       "source": "tracked"
     },
     "5106770": {

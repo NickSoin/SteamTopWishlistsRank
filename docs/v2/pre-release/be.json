@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-16T09:14:50.932Z",
-  "entryCount": 43,
+  "updatedAt": "2026-12-16T20:01:23.395Z",
+  "entryCount": 44,
   "entries": {
     "733110": {
       "rank": 724,
@@ -152,6 +152,13 @@
       "name": "Blade Prince Academy",
       "releaseDate": "2024-03-07",
       "source": "historical"
+    },
+    "2560840": {
+      "rank": 4266,
+      "estimate": "<7k",
+      "name": "Steel Aces",
+      "releaseDate": "2026-12-16",
+      "source": "tracked"
     },
     "2582660": {
       "rank": 2346,

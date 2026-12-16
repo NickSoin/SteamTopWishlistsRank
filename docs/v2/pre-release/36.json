@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-16T09:14:50.932Z",
-  "entryCount": 51,
+  "updatedAt": "2026-12-16T20:01:23.395Z",
+  "entryCount": 52,
   "entries": {
     "694990": {
       "rank": 49,
@@ -265,6 +265,13 @@
       "estimate": "<7k",
       "name": "NeeNee Deskpals",
       "releaseDate": "2026-10-12",
+      "source": "tracked"
+    },
+    "3924650": {
+      "rank": 3952,
+      "estimate": "<7k",
+      "name": "Dismal Night",
+      "releaseDate": "2026-12-16",
       "source": "tracked"
     },
     "4177110": {

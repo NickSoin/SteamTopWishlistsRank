@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-16T09:14:50.932Z",
-  "entryCount": 46,
+  "updatedAt": "2026-12-16T20:01:23.395Z",
+  "entryCount": 47,
   "entries": {
     "721700": {
       "rank": 679,
@@ -212,6 +212,13 @@
       "name": "Bright Lord",
       "releaseDate": "2024-11-08",
       "source": "historical"
+    },
+    "3137010": {
+      "rank": 1835,
+      "estimate": "15k+",
+      "name": "Meat Engine",
+      "releaseDate": "2026-12-16",
+      "source": "tracked"
     },
     "3172310": {
       "rank": 34,
