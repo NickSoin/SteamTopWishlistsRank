@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-17T11:50:21.667Z",
-  "entryCount": 35,
+  "updatedAt": "2026-12-17T20:08:40.637Z",
+  "entryCount": 36,
   "entries": {
     "659300": {
       "rank": 3018,
@@ -251,6 +251,13 @@
       "estimate": "25k+",
       "name": "Dead by Daylight: Terrifier",
       "releaseDate": "2026-11-24",
+      "source": "tracked"
+    },
+    "5568140": {
+      "rank": 1648,
+      "estimate": "15k+",
+      "name": "KOTAMON: 18+ Blue Edition",
+      "releaseDate": "2026-12-17",
       "source": "tracked"
     }
   }

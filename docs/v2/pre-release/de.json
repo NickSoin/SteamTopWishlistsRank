@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-17T11:50:21.667Z",
-  "entryCount": 51,
+  "updatedAt": "2026-12-17T20:08:40.637Z",
+  "entryCount": 52,
   "entries": {
     "622630": {
       "rank": 1703,
@@ -363,6 +363,13 @@
       "estimate": "<7k",
       "name": "HEROES' BATTLE HYMN：Demonfire Era",
       "releaseDate": "2026-10-30",
+      "source": "tracked"
+    },
+    "5563200": {
+      "rank": 5465,
+      "estimate": "<7k",
+      "name": "Napoleon at War",
+      "releaseDate": "2026-12-17",
       "source": "tracked"
     }
   }

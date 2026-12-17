@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-17T11:50:21.667Z",
-  "entryCount": 37,
+  "updatedAt": "2026-12-17T20:08:40.637Z",
+  "entryCount": 38,
   "entries": {
     "894620": {
       "rank": 1864,
@@ -253,6 +253,13 @@
       "estimate": "<7k",
       "name": "Uninitialized",
       "releaseDate": "2026-09-11",
+      "source": "tracked"
+    },
+    "4925870": {
+      "rank": 4343,
+      "estimate": "<7k",
+      "name": "Ship Graveyard Simulator 2 - Carriers DLC",
+      "releaseDate": "2026-12-17",
       "source": "tracked"
     },
     "4948000": {

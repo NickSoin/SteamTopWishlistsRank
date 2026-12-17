@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-17T11:50:21.667Z",
-  "entryCount": 49,
+  "updatedAt": "2026-12-17T20:08:40.637Z",
+  "entryCount": 50,
   "entries": {
     "1112390": {
       "rank": 3117,
@@ -331,6 +331,13 @@
       "estimate": "<7k",
       "name": "Dolly's Breeding Party",
       "releaseDate": "2026-10-30",
+      "source": "tracked"
+    },
+    "4655290": {
+      "rank": 4646,
+      "estimate": "<7k",
+      "name": "School Owner Simulator",
+      "releaseDate": "2026-12-17",
       "source": "tracked"
     },
     "5040220": {

@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-17T11:50:21.667Z",
-  "entryCount": 45,
+  "updatedAt": "2026-12-17T20:08:40.637Z",
+  "entryCount": 46,
   "entries": {
     "914890": {
       "rank": 644,
@@ -284,6 +284,13 @@
       "estimate": "<7k",
       "name": "Train Valley 2: Workshop Gems - Amber",
       "releaseDate": "2026-07-21",
+      "source": "tracked"
+    },
+    "4454280": {
+      "rank": 2655,
+      "estimate": "7k+",
+      "name": "ARCHIVIST: Tidy Up & Sort",
+      "releaseDate": "2026-12-17",
       "source": "tracked"
     },
     "4536900": {

@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-17T11:50:21.667Z",
-  "entryCount": 39,
+  "updatedAt": "2026-12-17T20:08:40.637Z",
+  "entryCount": 40,
   "entries": {
     "423640": {
       "rank": 509,
@@ -277,6 +277,13 @@
       "estimate": "<7k",
       "name": "Tidy Up the Royal Armory",
       "releaseDate": "2026-10-08",
+      "source": "tracked"
+    },
+    "5605960": {
+      "rank": 3943,
+      "estimate": "<7k",
+      "name": "The Artisan of Glimmith - Lunar Lights",
+      "releaseDate": "2026-12-17",
       "source": "tracked"
     }
   }

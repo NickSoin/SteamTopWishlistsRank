@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-17T11:50:21.667Z",
-  "entryCount": 37,
+  "updatedAt": "2026-12-17T20:08:40.637Z",
+  "entryCount": 38,
   "entries": {
     "1172470": {
       "rank": 18,
@@ -263,6 +263,13 @@
       "estimate": "<7k",
       "name": "狂華乙女～Crazy Bloom～",
       "releaseDate": "2026-11-20",
+      "source": "tracked"
+    },
+    "5346440": {
+      "rank": 4443,
+      "estimate": "<7k",
+      "name": "Territory Battle",
+      "releaseDate": "2026-12-17",
       "source": "tracked"
     }
   }

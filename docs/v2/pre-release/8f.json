@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-17T11:50:21.667Z",
-  "entryCount": 40,
+  "updatedAt": "2026-12-17T20:08:40.637Z",
+  "entryCount": 41,
   "entries": {
     "1118300": {
       "rank": 3661,
@@ -205,6 +205,13 @@
       "estimate": "<7k",
       "name": "The Merchant's Eden",
       "releaseDate": "2026-08-12",
+      "source": "tracked"
+    },
+    "4014180": {
+      "rank": 2389,
+      "estimate": "7k+",
+      "name": "Car Rental Simulator: Prologue - Early Days",
+      "releaseDate": "2026-12-17",
       "source": "tracked"
     },
     "4046370": {

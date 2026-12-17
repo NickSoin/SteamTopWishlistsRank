@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-17T11:50:21.667Z",
-  "entryCount": 44,
+  "updatedAt": "2026-12-17T20:08:40.637Z",
+  "entryCount": 45,
   "entries": {
     "611360": {
       "rank": 243,
@@ -289,6 +289,13 @@
       "estimate": "<7k",
       "name": "Tenebrarium",
       "releaseDate": "2026-11-06",
+      "source": "tracked"
+    },
+    "4989850": {
+      "rank": 2973,
+      "estimate": "7k+",
+      "name": "不一样的合成：生生不息 Genesis: From Water to Stars",
+      "releaseDate": "2026-12-17",
       "source": "tracked"
     },
     "5031150": {
