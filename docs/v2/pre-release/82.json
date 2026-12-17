@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-17T01:43:08.006Z",
-  "entryCount": 38,
+  "updatedAt": "2026-12-17T11:50:21.667Z",
+  "entryCount": 39,
   "entries": {
     "629820": {
       "rank": 21,
@@ -172,6 +172,13 @@
       "estimate": "7k+",
       "name": "Night Blood W : Cutthroat Wolf",
       "releaseDate": "2026-10-16",
+      "source": "tracked"
+    },
+    "3113670": {
+      "rank": 5646,
+      "estimate": "<7k",
+      "name": "The Barkeeper",
+      "releaseDate": "2026-12-17",
       "source": "tracked"
     },
     "3605140": {

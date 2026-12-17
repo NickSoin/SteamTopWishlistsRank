@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "kind": "current",
-  "updatedAt": "2026-12-17T01:43:08.006Z",
+  "updatedAt": "2026-12-17T11:50:21.667Z",
   "entryCount": 17,
   "entries": {
     "971700": {
@@ -10,17 +10,17 @@
       "name": "ALARA Prime"
     },
     "1103610": {
-      "rank": 3181,
+      "rank": 3186,
       "estimate": "<7k",
       "name": "Sailor Simulator"
     },
     "1705720": {
-      "rank": 1803,
+      "rank": 1804,
       "estimate": "15k+",
       "name": "Aftermath"
     },
     "2078410": {
-      "rank": 5564,
+      "rank": 5566,
       "estimate": "<7k",
       "name": "Space Trucker"
     },
@@ -30,17 +30,17 @@
       "name": "Threads of Time"
     },
     "2133500": {
-      "rank": 5152,
+      "rank": 5153,
       "estimate": "<7k",
       "name": "Keep Those Bugs Away From the Bomb"
     },
     "2658740": {
-      "rank": 5390,
+      "rank": 5391,
       "estimate": "<7k",
       "name": "Island of Mine"
     },
     "2809120": {
-      "rank": 4563,
+      "rank": 4564,
       "estimate": "<7k",
       "name": "Red Snow"
     },
@@ -50,32 +50,32 @@
       "name": "Gang of Frogs"
     },
     "3100420": {
-      "rank": 5014,
+      "rank": 5012,
       "estimate": "<7k",
       "name": "The Fractured Shimmer"
     },
     "3144060": {
-      "rank": 2850,
+      "rank": 2852,
       "estimate": "7k+",
       "name": "World of the dead"
     },
     "3603020": {
-      "rank": 5213,
+      "rank": 5218,
       "estimate": "<7k",
       "name": "Auto Legends"
     },
     "3694420": {
-      "rank": 2077,
+      "rank": 2076,
       "estimate": "7k+",
       "name": "Voidwood"
     },
     "4050810": {
-      "rank": 2211,
+      "rank": 2213,
       "estimate": "7k+",
       "name": "Ichorous"
     },
     "4210140": {
-      "rank": 5461,
+      "rank": 5454,
       "estimate": "<7k",
       "name": "Brofish"
     },
@@ -85,7 +85,7 @@
       "name": "MOOSA: Dirty Fate"
     },
     "4623300": {
-      "rank": 991,
+      "rank": 989,
       "estimate": "40k+",
       "name": "Open Waters"
     }

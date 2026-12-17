@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-17T01:43:08.006Z",
-  "entryCount": 58,
+  "updatedAt": "2026-12-17T11:50:21.667Z",
+  "entryCount": 59,
   "entries": {
     "651490": {
       "rank": 270,
@@ -380,6 +380,13 @@
       "estimate": "<7k",
       "name": "Near Mint",
       "releaseDate": "2026-11-11",
+      "source": "tracked"
+    },
+    "4830110": {
+      "rank": 588,
+      "estimate": "40k+",
+      "name": "Did You See That?",
+      "releaseDate": "2026-12-16",
       "source": "tracked"
     },
     "5005700": {

@@ -1,21 +1,21 @@
 {
   "schemaVersion": 2,
   "kind": "current",
-  "updatedAt": "2026-12-17T01:43:08.006Z",
-  "entryCount": 20,
+  "updatedAt": "2026-12-17T11:50:21.667Z",
+  "entryCount": 21,
   "entries": {
     "719160": {
-      "rank": 3780,
+      "rank": 3778,
       "estimate": "<7k",
       "name": "Akhenaten: Rule as Pharaoh"
     },
     "862750": {
-      "rank": 398,
+      "rank": 399,
       "estimate": "80k+",
       "name": "Lost Railway"
     },
     "1802100": {
-      "rank": 5810,
+      "rank": 5813,
       "estimate": "<7k",
       "name": "Sanity City"
     },
@@ -30,12 +30,12 @@
       "name": "Nuclear Sub"
     },
     "2304360": {
-      "rank": 1576,
+      "rank": 1571,
       "estimate": "15k+",
       "name": "Mainland"
     },
     "2605900": {
-      "rank": 1618,
+      "rank": 1617,
       "estimate": "15k+",
       "name": "DIGESTED"
     },
@@ -45,64 +45,69 @@
       "name": "Deeper"
     },
     "3102220": {
-      "rank": 2832,
+      "rank": 2835,
       "estimate": "7k+",
       "name": "KARANEKO"
     },
     "3255610": {
-      "rank": 4728,
+      "rank": 4731,
       "estimate": "<7k",
       "name": "Tower of Silence"
     },
     "3310870": {
-      "rank": 4955,
+      "rank": 4960,
       "estimate": "<7k",
       "name": "DICTOCRACY"
     },
     "3557060": {
-      "rank": 4020,
+      "rank": 4019,
       "estimate": "<7k",
       "name": "Lull: Rest After Crying"
     },
     "3563470": {
-      "rank": 1424,
+      "rank": 1422,
       "estimate": "25k+",
       "name": "RAEV: Kingdom on the Distant Shores"
     },
     "3742990": {
-      "rank": 888,
+      "rank": 886,
       "estimate": "40k+",
       "name": "Mimic in the Dungeon"
     },
     "3947120": {
-      "rank": 4120,
+      "rank": 4118,
       "estimate": "<7k",
       "name": "Dead of Darkness 2"
     },
     "4040060": {
-      "rank": 714,
+      "rank": 711,
       "estimate": "40k+",
       "name": "Model Kit Studio"
     },
     "4056250": {
-      "rank": 2945,
+      "rank": 2944,
       "estimate": "7k+",
       "name": "空想森林FANTASY FOREST"
     },
     "4475020": {
-      "rank": 2902,
+      "rank": 2903,
       "estimate": "7k+",
       "name": "Dream Hackers VR"
     },
     "4620600": {
-      "rank": 1626,
+      "rank": 1625,
       "estimate": "15k+",
       "name": "Dynamite Day"
     },
     "4811880": {
-      "rank": 4610,
+      "rank": 4604,
       "estimate": "<7k",
       "name": "Alter-Egoism of Apocalypse"
+    },
+    "5277960": {
+      "rank": 5658,
+      "estimate": "<7k",
+      "name": "The Arcane Open"
     }
   }
 }
