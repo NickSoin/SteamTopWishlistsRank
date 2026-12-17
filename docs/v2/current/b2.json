@@ -1,11 +1,11 @@
 {
   "schemaVersion": 2,
   "kind": "current",
-  "updatedAt": "2026-12-16T20:01:23.395Z",
-  "entryCount": 17,
+  "updatedAt": "2026-12-17T01:43:08.006Z",
+  "entryCount": 18,
   "entries": {
     "2197330": {
-      "rank": 5208,
+      "rank": 5212,
       "estimate": "<7k",
       "name": "CARD NOVA HYPER"
     },
@@ -15,12 +15,12 @@
       "name": "Ark：Release"
     },
     "2816730": {
-      "rank": 3929,
+      "rank": 3931,
       "estimate": "<7k",
       "name": "CONFINED: Leaving OKB-134"
     },
     "2822720": {
-      "rank": 634,
+      "rank": 635,
       "estimate": "40k+",
       "name": "Echoes of Extinction"
     },
@@ -30,64 +30,69 @@
       "name": "Ravenwood Academy: A Wizard101 Story"
     },
     "2938540": {
-      "rank": 4204,
+      "rank": 4202,
       "estimate": "<7k",
       "name": "Crownbreakers"
     },
     "3040930": {
-      "rank": 2966,
+      "rank": 2964,
       "estimate": "7k+",
       "name": "Just A Shadow Game"
     },
     "3151360": {
-      "rank": 1031,
+      "rank": 1030,
       "estimate": "25k+",
       "name": "Agni: Village of Calamity"
     },
     "3424730": {
-      "rank": 181,
+      "rank": 178,
       "estimate": "200k+",
       "name": "ORMOD: Directive"
     },
     "3510640": {
-      "rank": 3858,
+      "rank": 3857,
       "estimate": "<7k",
       "name": "Terra Trials"
     },
     "3579630": {
-      "rank": 4751,
+      "rank": 4749,
       "estimate": "<7k",
       "name": "Terrible Life Expectancy"
     },
     "3603740": {
-      "rank": 2519,
+      "rank": 2517,
       "estimate": "7k+",
       "name": "GCR4 Geoff Crammond"
     },
     "3700100": {
-      "rank": 3773,
+      "rank": 3775,
       "estimate": "<7k",
       "name": "Bruma"
     },
     "4214710": {
-      "rank": 3271,
+      "rank": 3272,
       "estimate": "<7k",
       "name": "Before the Sun Sets"
     },
     "4465510": {
-      "rank": 4024,
+      "rank": 4023,
       "estimate": "<7k",
       "name": "Nimaat"
     },
     "4690620": {
-      "rank": 5043,
+      "rank": 5046,
       "estimate": "<7k",
       "name": "Most Scuffed Golf"
     },
     "4934230": {
-      "rank": 1597,
+      "rank": 1590,
       "estimate": "15k+",
       "name": "Cleaner Densetsu DX"
+    },
+    "5664550": {
+      "rank": 5812,
+      "estimate": "<7k",
+      "name": "Flowbound"
     }
   }
 }

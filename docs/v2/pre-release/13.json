@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-16T20:01:23.395Z",
-  "entryCount": 38,
+  "updatedAt": "2026-12-17T01:43:08.006Z",
+  "entryCount": 39,
   "entries": {
     "750200": {
       "rank": 159,
@@ -239,6 +239,13 @@
       "estimate": "<7k",
       "name": "Anomalous Cleaning Detail",
       "releaseDate": "2026-10-08",
+      "source": "tracked"
+    },
+    "4575010": {
+      "rank": 1393,
+      "estimate": "25k+",
+      "name": "Too Hot to Be True",
+      "releaseDate": "2026-12-16",
       "source": "tracked"
     },
     "4659620": {
