@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-18T05:41:25.412Z",
-  "entryCount": 39,
+  "updatedAt": "2026-12-18T16:29:51.340Z",
+  "entryCount": 40,
   "entries": {
     "750200": {
       "rank": 159,
@@ -281,6 +281,13 @@
       "estimate": "<7k",
       "name": "Touhou Bansho Cards",
       "releaseDate": "2026-10-26",
+      "source": "tracked"
+    },
+    "5288270": {
+      "rank": 3077,
+      "estimate": "<7k",
+      "name": "Mightmancer",
+      "releaseDate": "2026-12-18",
       "source": "tracked"
     }
   }

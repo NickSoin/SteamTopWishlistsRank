@@ -1,21 +1,21 @@
 {
   "schemaVersion": 2,
   "kind": "current",
-  "updatedAt": "2026-12-18T05:41:25.412Z",
+  "updatedAt": "2026-12-18T16:29:51.340Z",
   "entryCount": 21,
   "entries": {
     "753540": {
-      "rank": 5743,
+      "rank": 5747,
       "estimate": "<7k",
       "name": "The Dream Machine - The Definitive Edition"
     },
     "772260": {
-      "rank": 3603,
+      "rank": 3600,
       "estimate": "<7k",
       "name": "NitorInc.: Touhou Microgames!"
     },
     "1129360": {
-      "rank": 3772,
+      "rank": 3768,
       "estimate": "<7k",
       "name": "Pocket Wheels"
     },
@@ -25,17 +25,17 @@
       "name": "Vivaland"
     },
     "2126810": {
-      "rank": 3186,
+      "rank": 3183,
       "estimate": "<7k",
       "name": "Memory's Reach"
     },
     "2191720": {
-      "rank": 4842,
+      "rank": 4841,
       "estimate": "<7k",
       "name": "Carbonflesh"
     },
     "2294230": {
-      "rank": 3573,
+      "rank": 3572,
       "estimate": "<7k",
       "name": "Backrooms: The Project"
     },
@@ -50,27 +50,22 @@
       "name": "Samurai Pizza Cats: Blast from the Past!"
     },
     "2605720": {
-      "rank": 2962,
+      "rank": 2959,
       "estimate": "7k+",
       "name": "Ys Foliage Ocean in Celceta : Kai"
     },
     "3018390": {
-      "rank": 809,
+      "rank": 811,
       "estimate": "40k+",
       "name": "PSYCHO DEAD"
     },
-    "3644810": {
-      "rank": 2826,
-      "estimate": "7k+",
-      "name": "Sugar Service"
-    },
     "3859850": {
-      "rank": 5483,
+      "rank": 5487,
       "estimate": "<7k",
       "name": "The First Temptation VR"
     },
     "3868160": {
-      "rank": 1651,
+      "rank": 1652,
       "estimate": "15k+",
       "name": "The Mortal"
     },
@@ -80,27 +75,27 @@
       "name": "Too Many F*cking Nazis"
     },
     "3956540": {
-      "rank": 3463,
+      "rank": 3461,
       "estimate": "<7k",
       "name": "Radio Decay"
     },
     "4414410": {
-      "rank": 5268,
+      "rank": 5263,
       "estimate": "<7k",
       "name": "Enter the kOS"
     },
     "4520490": {
-      "rank": 3789,
+      "rank": 3781,
       "estimate": "<7k",
       "name": "Sayagatari - Promise of the Cursed Blade -"
     },
     "4615280": {
-      "rank": 4798,
+      "rank": 4793,
       "estimate": "<7k",
       "name": "Strange Country"
     },
     "4957250": {
-      "rank": 2732,
+      "rank": 2733,
       "estimate": "7k+",
       "name": "Rad New World"
     },
@@ -108,6 +103,11 @@
       "rank": 265,
       "estimate": "80k+",
       "name": "Ovates of the Wheel"
+    },
+    "5392070": {
+      "rank": 5640,
+      "estimate": "<7k",
+      "name": "Drawing Impostor"
     }
   }
 }

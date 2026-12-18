@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-18T05:41:25.412Z",
-  "entryCount": 50,
+  "updatedAt": "2026-12-18T16:29:51.340Z",
+  "entryCount": 51,
   "entries": {
     "995680": {
       "rank": 39,
@@ -264,6 +264,13 @@
       "name": "FragPunk",
       "releaseDate": "2025-03-06",
       "source": "historical"
+    },
+    "3155670": {
+      "rank": 2762,
+      "estimate": "7k+",
+      "name": "ユメザメの仮説",
+      "releaseDate": "2026-12-18",
+      "source": "tracked"
     },
     "3234850": {
       "rank": 4188,

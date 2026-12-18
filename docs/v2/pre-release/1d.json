@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-18T05:41:25.412Z",
-  "entryCount": 38,
+  "updatedAt": "2026-12-18T16:29:51.340Z",
+  "entryCount": 39,
   "entries": {
     "666150": {
       "rank": 48,
@@ -149,6 +149,13 @@
       "estimate": "15k+",
       "name": "Chronocracy",
       "releaseDate": "2026-11-26",
+      "source": "tracked"
+    },
+    "3644810": {
+      "rank": 2826,
+      "estimate": "7k+",
+      "name": "Sugar Service",
+      "releaseDate": "2026-12-18",
       "source": "tracked"
     },
     "3738090": {

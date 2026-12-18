@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-18T05:41:25.412Z",
-  "entryCount": 41,
+  "updatedAt": "2026-12-18T16:29:51.340Z",
+  "entryCount": 42,
   "entries": {
     "615530": {
       "rank": 223,
@@ -291,6 +291,13 @@
       "estimate": "600k+",
       "name": "Defilade",
       "releaseDate": "2026-12-15",
+      "source": "tracked"
+    },
+    "5558940": {
+      "rank": 1710,
+      "estimate": "15k+",
+      "name": "Blood Rails",
+      "releaseDate": "2026-12-17",
       "source": "tracked"
     }
   }

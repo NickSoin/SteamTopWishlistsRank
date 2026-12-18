@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-18T05:41:25.412Z",
-  "entryCount": 47,
+  "updatedAt": "2026-12-18T16:29:51.340Z",
+  "entryCount": 48,
   "entries": {
     "638990": {
       "rank": 135,
@@ -303,6 +303,13 @@
       "estimate": "<7k",
       "name": "HELLBENT",
       "releaseDate": "2026-10-18",
+      "source": "tracked"
+    },
+    "4772980": {
+      "rank": 3170,
+      "estimate": "<7k",
+      "name": "Dragon Up! Together",
+      "releaseDate": "2026-12-18",
       "source": "tracked"
     },
     "4775660": {

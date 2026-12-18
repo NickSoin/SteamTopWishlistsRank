@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-18T05:41:25.412Z",
-  "entryCount": 54,
+  "updatedAt": "2026-12-18T16:29:51.340Z",
+  "entryCount": 55,
   "entries": {
     "830540": {
       "rank": 1466,
@@ -353,6 +353,13 @@
       "estimate": "<7k",
       "name": "How To Destroy A City",
       "releaseDate": "2026-10-30",
+      "source": "tracked"
+    },
+    "4399120": {
+      "rank": 2023,
+      "estimate": "7k+",
+      "name": "Smart Train Simulator",
+      "releaseDate": "2026-12-18",
       "source": "tracked"
     },
     "4486370": {
