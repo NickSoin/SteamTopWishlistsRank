@@ -1,16 +1,16 @@
 {
   "schemaVersion": 2,
   "kind": "current",
-  "updatedAt": "2026-12-17T20:08:40.637Z",
-  "entryCount": 16,
+  "updatedAt": "2026-12-18T00:05:52.274Z",
+  "entryCount": 15,
   "entries": {
     "1299070": {
-      "rank": 5590,
+      "rank": 5592,
       "estimate": "<7k",
       "name": "Blacksmith Bay"
     },
     "1918120": {
-      "rank": 4857,
+      "rank": 4859,
       "estimate": "<7k",
       "name": "zakon"
     },
@@ -20,17 +20,17 @@
       "name": "Turok: Origins"
     },
     "2050090": {
-      "rank": 5194,
+      "rank": 5193,
       "estimate": "<7k",
       "name": "GROWTH"
     },
     "2098920": {
-      "rank": 3553,
+      "rank": 3554,
       "estimate": "<7k",
       "name": "Inter Solar 83"
     },
     "3429190": {
-      "rank": 3716,
+      "rank": 3717,
       "estimate": "<7k",
       "name": "Pawsta - A Cozy Claymation Cooking Game"
     },
@@ -40,7 +40,7 @@
       "name": "Gravity Circuit 2"
     },
     "3703630": {
-      "rank": 595,
+      "rank": 594,
       "estimate": "40k+",
       "name": "The Talos Principle 3"
     },
@@ -60,7 +60,7 @@
       "name": "BERGWERK - A Mining Sim"
     },
     "4617510": {
-      "rank": 5029,
+      "rank": 5028,
       "estimate": "<7k",
       "name": "Souls Divided"
     },
@@ -70,19 +70,14 @@
       "name": "Farlane"
     },
     "4753290": {
-      "rank": 616,
+      "rank": 617,
       "estimate": "40k+",
       "name": "JUJUTSU KAISEN RUMBLE: SURVIVATON"
     },
     "4769350": {
-      "rank": 4109,
+      "rank": 4104,
       "estimate": "<7k",
       "name": "Pro Football Dynasty"
-    },
-    "4787480": {
-      "rank": 1210,
-      "estimate": "25k+",
-      "name": "STATE Z"
     }
   }
 }

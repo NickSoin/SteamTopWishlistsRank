@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-17T20:08:40.637Z",
-  "entryCount": 52,
+  "updatedAt": "2026-12-18T00:05:52.274Z",
+  "entryCount": 53,
   "entries": {
     "534380": {
       "rank": 1,
@@ -368,6 +368,13 @@
       "estimate": "40k+",
       "name": "One More Lawn",
       "releaseDate": "2026-11-12",
+      "source": "tracked"
+    },
+    "5642660": {
+      "rank": 4631,
+      "estimate": "<7k",
+      "name": "Cupid's Arrow",
+      "releaseDate": "2026-12-17",
       "source": "tracked"
     }
   }

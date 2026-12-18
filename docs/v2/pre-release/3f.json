@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-17T20:08:40.637Z",
-  "entryCount": 40,
+  "updatedAt": "2026-12-18T00:05:52.274Z",
+  "entryCount": 41,
   "entries": {
     "546560": {
       "rank": 11,
@@ -261,6 +261,13 @@
       "estimate": "<7k",
       "name": "Chronicles Of The Sinner",
       "releaseDate": "2026-10-29",
+      "source": "tracked"
+    },
+    "4787480": {
+      "rank": 1210,
+      "estimate": "25k+",
+      "name": "STATE Z",
+      "releaseDate": "2026-12-17",
       "source": "tracked"
     },
     "4885090": {
