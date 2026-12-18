@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-18T00:05:52.274Z",
-  "entryCount": 38,
+  "updatedAt": "2026-12-18T05:41:25.412Z",
+  "entryCount": 39,
   "entries": {
     "1172470": {
       "rank": 18,
@@ -242,6 +242,13 @@
       "estimate": "<7k",
       "name": "Caracol - Wars of Religion in the 17th Century",
       "releaseDate": "2026-12-04",
+      "source": "tracked"
+    },
+    "4707190": {
+      "rank": 3390,
+      "estimate": "<7k",
+      "name": "Pocket Cultivation",
+      "releaseDate": "2026-12-17",
       "source": "tracked"
     },
     "4720360": {

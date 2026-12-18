@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-18T00:05:52.274Z",
-  "entryCount": 54,
+  "updatedAt": "2026-12-18T05:41:25.412Z",
+  "entryCount": 55,
   "entries": {
     "658920": {
       "rank": 716,
@@ -240,6 +240,13 @@
       "estimate": "7k+",
       "name": "Astra Bestiary",
       "releaseDate": "2026-11-03",
+      "source": "tracked"
+    },
+    "3651540": {
+      "rank": 245,
+      "estimate": "80k+",
+      "name": "Peeping Office Worker",
+      "releaseDate": "2026-12-17",
       "source": "tracked"
     },
     "3725650": {

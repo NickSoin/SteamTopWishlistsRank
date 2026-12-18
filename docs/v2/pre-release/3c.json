@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-18T00:05:52.274Z",
-  "entryCount": 44,
+  "updatedAt": "2026-12-18T05:41:25.412Z",
+  "entryCount": 45,
   "entries": {
     "743380": {
       "rank": 664,
@@ -226,6 +226,13 @@
       "estimate": "<7k",
       "name": "Rasen",
       "releaseDate": "2026-11-13",
+      "source": "tracked"
+    },
+    "4134940": {
+      "rank": 1812,
+      "estimate": "15k+",
+      "name": "The New Year's School",
+      "releaseDate": "2026-12-17",
       "source": "tracked"
     },
     "4180990": {
