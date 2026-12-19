@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-18T16:29:51.340Z",
-  "entryCount": 60,
+  "updatedAt": "2026-12-18T23:53:54.852Z",
+  "entryCount": 61,
   "entries": {
     "748020": {
       "rank": 911,
@@ -414,6 +414,13 @@
       "estimate": "7k+",
       "name": "Just a Little Longer",
       "releaseDate": "2026-06-19",
+      "source": "tracked"
+    },
+    "4935330": {
+      "rank": 1112,
+      "estimate": "25k+",
+      "name": "The Backrooms : Threshold",
+      "releaseDate": "2026-12-18",
       "source": "tracked"
     },
     "5275590": {

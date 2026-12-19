@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-18T16:29:51.340Z",
-  "entryCount": 40,
+  "updatedAt": "2026-12-18T23:53:54.852Z",
+  "entryCount": 41,
   "entries": {
     "924750": {
       "rank": 198,
@@ -288,6 +288,13 @@
       "estimate": "7k+",
       "name": "LIMINAL: Within",
       "releaseDate": "2026-12-15",
+      "source": "tracked"
+    },
+    "5507440": {
+      "rank": 5207,
+      "estimate": "<7k",
+      "name": "Sort In Silence",
+      "releaseDate": "2026-12-18",
       "source": "tracked"
     }
   }

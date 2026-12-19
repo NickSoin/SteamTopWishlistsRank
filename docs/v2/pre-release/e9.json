@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-18T16:29:51.340Z",
-  "entryCount": 32,
+  "updatedAt": "2026-12-18T23:53:54.852Z",
+  "entryCount": 33,
   "entries": {
     "1129540": {
       "rank": 129,
@@ -226,6 +226,13 @@
       "estimate": "<7k",
       "name": "Escape Simulator: Museum DLC",
       "releaseDate": "2026-12-11",
+      "source": "tracked"
+    },
+    "5489350": {
+      "rank": 502,
+      "estimate": "40k+",
+      "name": "Galaxy Unwritten",
+      "releaseDate": "2026-12-18",
       "source": "tracked"
     }
   }

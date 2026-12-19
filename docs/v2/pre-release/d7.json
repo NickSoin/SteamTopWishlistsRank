@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-18T16:29:51.340Z",
-  "entryCount": 34,
+  "updatedAt": "2026-12-18T23:53:54.852Z",
+  "entryCount": 35,
   "entries": {
     "1083790": {
       "rank": 1387,
@@ -172,6 +172,13 @@
       "estimate": "<7k",
       "name": "Spellcaster University - Gears and Gobelins",
       "releaseDate": "2026-09-26",
+      "source": "tracked"
+    },
+    "3399660": {
+      "rank": 597,
+      "estimate": "40k+",
+      "name": "Ant Mill Inc",
+      "releaseDate": "2026-12-18",
       "source": "tracked"
     },
     "3585490": {

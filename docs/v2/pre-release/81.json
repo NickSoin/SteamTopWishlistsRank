@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-18T16:29:51.340Z",
-  "entryCount": 36,
+  "updatedAt": "2026-12-18T23:53:54.852Z",
+  "entryCount": 37,
   "entries": {
     "819190": {
       "rank": 3,
@@ -260,6 +260,13 @@
       "estimate": "<7k",
       "name": "Kitchen Tidy",
       "releaseDate": "2026-12-04",
+      "source": "tracked"
+    },
+    "5317860": {
+      "rank": 3916,
+      "estimate": "<7k",
+      "name": "Slavlands: Tribes at War",
+      "releaseDate": "2026-12-18",
       "source": "tracked"
     }
   }

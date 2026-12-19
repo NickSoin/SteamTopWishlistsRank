@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-18T16:29:51.340Z",
-  "entryCount": 47,
+  "updatedAt": "2026-12-18T23:53:54.852Z",
+  "entryCount": 48,
   "entries": {
     "871540": {
       "rank": 824,
@@ -270,6 +270,13 @@
       "estimate": "800k+",
       "name": "Drunken Goddess Reflux",
       "releaseDate": "2026-12-08",
+      "source": "tracked"
+    },
+    "4171130": {
+      "rank": 3157,
+      "estimate": "<7k",
+      "name": "Isekai Guardians",
+      "releaseDate": "2026-12-18",
       "source": "tracked"
     },
     "4290170": {
