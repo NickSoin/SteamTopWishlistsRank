@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "kind": "current",
-  "updatedAt": "2026-12-18T23:53:54.852Z",
+  "updatedAt": "2026-12-19T05:35:18.178Z",
   "entryCount": 18,
   "entries": {
     "904510": {
@@ -10,17 +10,17 @@
       "name": "ARTIFICIAL"
     },
     "1418380": {
-      "rank": 3852,
+      "rank": 3855,
       "estimate": "<7k",
       "name": "Forester Simulator"
     },
     "1707680": {
-      "rank": 1010,
+      "rank": 1011,
       "estimate": "25k+",
       "name": "Referee Simulator"
     },
     "1890780": {
-      "rank": 1796,
+      "rank": 1795,
       "estimate": "15k+",
       "name": "Szrot"
     },
@@ -30,17 +30,17 @@
       "name": "Backrooms VHS"
     },
     "2134720": {
-      "rank": 1697,
+      "rank": 1696,
       "estimate": "15k+",
       "name": "Stormbinders"
     },
     "2229910": {
-      "rank": 2446,
+      "rank": 2447,
       "estimate": "7k+",
       "name": "Demiurgos"
     },
     "3154150": {
-      "rank": 3530,
+      "rank": 3532,
       "estimate": "<7k",
       "name": "Spook-A-Boo"
     },
@@ -50,17 +50,17 @@
       "name": "Home Wars: Battlefield"
     },
     "3398880": {
-      "rank": 3303,
+      "rank": 3305,
       "estimate": "<7k",
       "name": "Castle V Castle"
     },
     "3570350": {
-      "rank": 2474,
+      "rank": 2475,
       "estimate": "7k+",
       "name": "Silkgrove"
     },
     "3730680": {
-      "rank": 2663,
+      "rank": 2662,
       "estimate": "7k+",
       "name": "Table Tactics: physics-driven tabletop battles"
     },
@@ -70,12 +70,12 @@
       "name": "Ethernia"
     },
     "3798840": {
-      "rank": 2306,
+      "rank": 2309,
       "estimate": "7k+",
       "name": "Reytrieve Odyssey"
     },
     "4060650": {
-      "rank": 4673,
+      "rank": 4674,
       "estimate": "<7k",
       "name": "Serena: Yellow Creek"
     },
@@ -90,7 +90,7 @@
       "name": "Project Rabbit"
     },
     "4940800": {
-      "rank": 5581,
+      "rank": 5579,
       "estimate": "<7k",
       "name": "Global Plates"
     }

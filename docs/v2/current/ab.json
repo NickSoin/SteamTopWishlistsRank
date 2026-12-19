@@ -1,16 +1,16 @@
 {
   "schemaVersion": 2,
   "kind": "current",
-  "updatedAt": "2026-12-18T23:53:54.852Z",
-  "entryCount": 23,
+  "updatedAt": "2026-12-19T05:35:18.178Z",
+  "entryCount": 24,
   "entries": {
     "685560": {
-      "rank": 1634,
+      "rank": 1635,
       "estimate": "15k+",
       "name": "Arenus"
     },
     "990970": {
-      "rank": 4539,
+      "rank": 4541,
       "estimate": "<7k",
       "name": "Be the Ruler: Britannia"
     },
@@ -25,7 +25,7 @@
       "name": "Summer Camp"
     },
     "2822110": {
-      "rank": 4512,
+      "rank": 4513,
       "estimate": "<7k",
       "name": "Planet Prospector"
     },
@@ -35,17 +35,17 @@
       "name": "Morriton Manor Stories: Nordic Whispers"
     },
     "3046610": {
-      "rank": 5425,
+      "rank": 5422,
       "estimate": "<7k",
       "name": "L8R SK8R"
     },
     "3222720": {
-      "rank": 4110,
+      "rank": 4111,
       "estimate": "<7k",
       "name": "Dawn of the Abyss"
     },
     "3299010": {
-      "rank": 2519,
+      "rank": 2516,
       "estimate": "7k+",
       "name": "External"
     },
@@ -60,7 +60,7 @@
       "name": "MECHBORN"
     },
     "3694000": {
-      "rank": 3056,
+      "rank": 3058,
       "estimate": "<7k",
       "name": "Elena's Story: The Vaalbara Chronicle"
     },
@@ -70,37 +70,37 @@
       "name": "EVILBANE"
     },
     "4254050": {
-      "rank": 3796,
+      "rank": 3798,
       "estimate": "<7k",
       "name": "Retroneer"
     },
     "4265090": {
-      "rank": 4483,
+      "rank": 4479,
       "estimate": "<7k",
       "name": "Lost Boys of Mottistone"
     },
     "4280150": {
-      "rank": 4897,
+      "rank": 4896,
       "estimate": "<7k",
       "name": "A Study in Blue"
     },
     "4514990": {
-      "rank": 5232,
+      "rank": 5236,
       "estimate": "<7k",
       "name": "Ataegina Act II"
     },
     "4623720": {
-      "rank": 4903,
+      "rank": 4899,
       "estimate": "<7k",
       "name": "HAUL"
     },
     "5146570": {
-      "rank": 3452,
+      "rank": 3453,
       "estimate": "<7k",
       "name": "Dreadlines"
     },
     "5179860": {
-      "rank": 5014,
+      "rank": 5015,
       "estimate": "<7k",
       "name": "Noroi Ayashi: The ∞th Oddity"
     },
@@ -110,14 +110,19 @@
       "name": "Dream Divers"
     },
     "5437270": {
-      "rank": 1216,
+      "rank": 1211,
       "estimate": "25k+",
       "name": "AEROSET"
     },
     "5554810": {
-      "rank": 4702,
+      "rank": 4680,
       "estimate": "<7k",
       "name": "Hot Nights Racing"
+    },
+    "5659500": {
+      "rank": 5771,
+      "estimate": "<7k",
+      "name": "Cinder Vigil"
     }
   }
 }
