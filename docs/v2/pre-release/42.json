@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-19T05:35:18.178Z",
-  "entryCount": 39,
+  "updatedAt": "2026-12-19T15:59:55.044Z",
+  "entryCount": 40,
   "entries": {
     "1238450": {
       "rank": 1566,
@@ -168,6 +168,13 @@
       "name": "Whiskerwood",
       "releaseDate": "2025-11-06",
       "source": "historical"
+    },
+    "2558300": {
+      "rank": 2073,
+      "estimate": "7k+",
+      "name": "Netherwyn",
+      "releaseDate": "2026-12-19",
+      "source": "tracked"
     },
     "2564040": {
       "rank": 2114,

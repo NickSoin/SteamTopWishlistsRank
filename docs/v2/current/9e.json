@@ -1,26 +1,26 @@
 {
   "schemaVersion": 2,
   "kind": "current",
-  "updatedAt": "2026-12-19T05:35:18.178Z",
-  "entryCount": 22,
+  "updatedAt": "2026-12-19T15:59:55.044Z",
+  "entryCount": 23,
   "entries": {
     "1339490": {
-      "rank": 2779,
+      "rank": 2780,
       "estimate": "7k+",
       "name": "American Camper Simulator"
     },
     "1562030": {
-      "rank": 2364,
+      "rank": 2365,
       "estimate": "7k+",
       "name": "Ronin: Samurai Redemption"
     },
     "1664110": {
-      "rank": 3941,
+      "rank": 3942,
       "estimate": "<7k",
       "name": "City of Robots"
     },
     "2071870": {
-      "rank": 5000,
+      "rank": 5001,
       "estimate": "<7k",
       "name": "SCPCB: Unity"
     },
@@ -30,7 +30,7 @@
       "name": "Cryptica"
     },
     "2900990": {
-      "rank": 5093,
+      "rank": 5097,
       "estimate": "<7k",
       "name": "Eternal Haunt"
     },
@@ -40,12 +40,12 @@
       "name": "Amarillo's Desktop Pets"
     },
     "3204820": {
-      "rank": 3034,
+      "rank": 3035,
       "estimate": "<7k",
       "name": "RippleLoop"
     },
     "3254380": {
-      "rank": 4517,
+      "rank": 4516,
       "estimate": "<7k",
       "name": "We Grew Up in War"
     },
@@ -60,7 +60,7 @@
       "name": "Out Fishing"
     },
     "3834300": {
-      "rank": 3350,
+      "rank": 3351,
       "estimate": "<7k",
       "name": "Sin & Siege"
     },
@@ -70,12 +70,12 @@
       "name": "Tiny Chills - Not From Ear"
     },
     "3883610": {
-      "rank": 2038,
+      "rank": 2037,
       "estimate": "7k+",
       "name": "CarX Rally"
     },
     "3939340": {
-      "rank": 3719,
+      "rank": 3720,
       "estimate": "<7k",
       "name": "Tales of Kathay"
     },
@@ -90,29 +90,34 @@
       "name": "Titan Hunters"
     },
     "4898420": {
-      "rank": 5591,
+      "rank": 5590,
       "estimate": "<7k",
       "name": "CodePhantom"
     },
     "5080730": {
-      "rank": 5551,
+      "rank": 5367,
       "estimate": "<7k",
       "name": "LOVE alt delete"
     },
     "5346720": {
-      "rank": 2538,
+      "rank": 2537,
       "estimate": "7k+",
       "name": "Bad Ice Cream Resort"
     },
     "5379630": {
-      "rank": 4534,
+      "rank": 4521,
       "estimate": "<7k",
       "name": "Rehab Friday"
     },
     "5490230": {
-      "rank": 3313,
+      "rank": 3300,
       "estimate": "<7k",
       "name": "Underhum"
+    },
+    "5678890": {
+      "rank": 5080,
+      "estimate": "<7k",
+      "name": "Alundra"
     }
   }
 }

@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-19T05:35:18.178Z",
-  "entryCount": 48,
+  "updatedAt": "2026-12-19T15:59:55.044Z",
+  "entryCount": 49,
   "entries": {
     "301280": {
       "rank": 574,
@@ -340,6 +340,13 @@
       "estimate": "<7k",
       "name": "A Place for Hue",
       "releaseDate": "2026-12-14",
+      "source": "tracked"
+    },
+    "5641330": {
+      "rank": 3398,
+      "estimate": "<7k",
+      "name": "Nobunaga Arena",
+      "releaseDate": "2026-12-18",
       "source": "tracked"
     }
   }

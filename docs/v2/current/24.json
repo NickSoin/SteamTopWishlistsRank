@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "current",
-  "updatedAt": "2026-12-19T05:35:18.178Z",
-  "entryCount": 14,
+  "updatedAt": "2026-12-19T15:59:55.044Z",
+  "entryCount": 15,
   "entries": {
     "1143910": {
       "rank": 3062,
@@ -10,32 +10,32 @@
       "name": "DeathTower"
     },
     "1730460": {
-      "rank": 2723,
+      "rank": 2722,
       "estimate": "7k+",
       "name": "Nainai’s Recipe"
     },
     "1736220": {
-      "rank": 1347,
+      "rank": 1349,
       "estimate": "25k+",
       "name": "Might of Merchants"
     },
     "1784650": {
-      "rank": 2946,
+      "rank": 2947,
       "estimate": "7k+",
       "name": "BOSS FIGHTERS"
     },
     "1916800": {
-      "rank": 3512,
+      "rank": 3517,
       "estimate": "<7k",
       "name": "More Ore - The Incremental Idle RPG"
     },
     "1977100": {
-      "rank": 4737,
+      "rank": 4741,
       "estimate": "<7k",
       "name": "Timeless Heart VR"
     },
     "2344680": {
-      "rank": 3885,
+      "rank": 3887,
       "estimate": "<7k",
       "name": "Super VHS"
     },
@@ -45,34 +45,39 @@
       "name": "The Scramble Vice"
     },
     "3235570": {
-      "rank": 5460,
+      "rank": 5467,
       "estimate": "<7k",
       "name": "How Was Your Day?"
     },
     "3253930": {
-      "rank": 3192,
+      "rank": 3186,
       "estimate": "<7k",
       "name": "Rhythm Hotel"
     },
     "3722090": {
-      "rank": 2333,
+      "rank": 2334,
       "estimate": "7k+",
       "name": "Parasensor"
     },
     "3772190": {
-      "rank": 1299,
+      "rank": 1295,
       "estimate": "25k+",
       "name": "HALLOW BLADE"
     },
     "3958390": {
-      "rank": 5789,
+      "rank": 5794,
       "estimate": "<7k",
       "name": "Project: Haste"
     },
     "4119440": {
-      "rank": 4057,
+      "rank": 4054,
       "estimate": "<7k",
       "name": "Sker: The Bleeding Veil"
+    },
+    "4474280": {
+      "rank": 5734,
+      "estimate": "<7k",
+      "name": "HOSHiN ENGi Re:surrection"
     }
   }
 }
