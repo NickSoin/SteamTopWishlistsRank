@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "current",
-  "updatedAt": "2026-12-19T15:59:55.044Z",
-  "entryCount": 26,
+  "updatedAt": "2026-12-19T23:40:01.064Z",
+  "entryCount": 27,
   "entries": {
     "433970": {
       "rank": 1379,
@@ -10,12 +10,12 @@
       "name": "Destroyed Aperture"
     },
     "1374920": {
-      "rank": 5650,
+      "rank": 5655,
       "estimate": "<7k",
       "name": "StoryArcana"
     },
     "1953770": {
-      "rank": 2945,
+      "rank": 2950,
       "estimate": "7k+",
       "name": "Soulitaire"
     },
@@ -25,12 +25,12 @@
       "name": "GearGrit"
     },
     "2325200": {
-      "rank": 5771,
+      "rank": 5776,
       "estimate": "<7k",
       "name": "Legends of Castile"
     },
     "2506520": {
-      "rank": 1651,
+      "rank": 1652,
       "estimate": "15k+",
       "name": "GHOSTLESS"
     },
@@ -40,67 +40,67 @@
       "name": "Screenbound"
     },
     "2866330": {
-      "rank": 3019,
+      "rank": 3020,
       "estimate": "<7k",
       "name": "Astera"
     },
     "3134490": {
-      "rank": 5759,
+      "rank": 5767,
       "estimate": "<7k",
       "name": "Dead Metro"
     },
     "3378100": {
-      "rank": 1308,
+      "rank": 1310,
       "estimate": "25k+",
       "name": "Killer Chat! - Expanded Edition"
     },
     "3383670": {
-      "rank": 2136,
+      "rank": 2138,
       "estimate": "7k+",
       "name": "Hotel Investigation 09"
     },
     "3391000": {
-      "rank": 3772,
+      "rank": 3774,
       "estimate": "<7k",
       "name": "UNDISCLOSED"
     },
     "3397910": {
-      "rank": 3556,
+      "rank": 3560,
       "estimate": "<7k",
       "name": "Lootlands: Idle ARPG"
     },
     "3493410": {
-      "rank": 4249,
+      "rank": 4254,
       "estimate": "<7k",
       "name": "We Will Be Gods"
     },
     "4002600": {
-      "rank": 4745,
+      "rank": 4750,
       "estimate": "<7k",
       "name": "My Helpers"
     },
     "4012490": {
-      "rank": 2324,
+      "rank": 2319,
       "estimate": "7k+",
       "name": "MONOPHOBIA"
     },
     "4158420": {
-      "rank": 2342,
+      "rank": 2341,
       "estimate": "7k+",
       "name": "Starship Command: Orion Spur"
     },
     "4244420": {
-      "rank": 1979,
+      "rank": 1982,
       "estimate": "15k+",
       "name": "DreadHaven: The Last Colony"
     },
     "4287960": {
-      "rank": 2621,
+      "rank": 2622,
       "estimate": "7k+",
       "name": "Fractal Foundry"
     },
     "4311050": {
-      "rank": 4468,
+      "rank": 4473,
       "estimate": "<7k",
       "name": "Legend of Idle"
     },
@@ -110,17 +110,17 @@
       "name": "Yu-Gi-Oh! TAG FORCE GX"
     },
     "4424680": {
-      "rank": 4645,
+      "rank": 4653,
       "estimate": "<7k",
       "name": "Colonus"
     },
     "4562090": {
-      "rank": 3659,
+      "rank": 3661,
       "estimate": "<7k",
       "name": "Slime Girl: Sticky Love"
     },
     "4965150": {
-      "rank": 4049,
+      "rank": 3976,
       "estimate": "<7k",
       "name": "It Works: Electronics Repair Simulator - First Short Circuit"
     },
@@ -130,9 +130,14 @@
       "name": "Gold Dredge Simulator"
     },
     "5518120": {
-      "rank": 5050,
+      "rank": 5015,
       "estimate": "<7k",
       "name": "Exposed Livestream: Gamble"
+    },
+    "5734340": {
+      "rank": 5799,
+      "estimate": "<7k",
+      "name": "Dish & Found"
     }
   }
 }

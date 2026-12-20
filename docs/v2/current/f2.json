@@ -1,11 +1,11 @@
 {
   "schemaVersion": 2,
   "kind": "current",
-  "updatedAt": "2026-12-19T15:59:55.044Z",
-  "entryCount": 27,
+  "updatedAt": "2026-12-19T23:40:01.064Z",
+  "entryCount": 28,
   "entries": {
     "792380": {
-      "rank": 2148,
+      "rank": 2150,
       "estimate": "7k+",
       "name": "Survival Journals"
     },
@@ -15,42 +15,42 @@
       "name": "Ship Builder"
     },
     "1393630": {
-      "rank": 3327,
+      "rank": 3334,
       "estimate": "<7k",
       "name": "XGAMEX"
     },
     "1599490": {
-      "rank": 5413,
+      "rank": 5418,
       "estimate": "<7k",
       "name": "One Way Road"
     },
     "1812250": {
-      "rank": 5578,
+      "rank": 5582,
       "estimate": "<7k",
       "name": "Dono's Tale"
     },
     "2051160": {
-      "rank": 5061,
+      "rank": 5056,
       "estimate": "<7k",
       "name": "Port Control"
     },
     "2127980": {
-      "rank": 5377,
+      "rank": 5381,
       "estimate": "<7k",
       "name": "Project: Orc"
     },
     "2174430": {
-      "rank": 1894,
+      "rank": 1892,
       "estimate": "15k+",
       "name": "Welcome to Lightford"
     },
     "2255360": {
-      "rank": 5727,
+      "rank": 5737,
       "estimate": "<7k",
       "name": "Throwia"
     },
     "2338890": {
-      "rank": 4828,
+      "rank": 4832,
       "estimate": "<7k",
       "name": "Starship Colony"
     },
@@ -60,17 +60,17 @@
       "name": "BANDIT KNIGHT"
     },
     "2607420": {
-      "rank": 2572,
+      "rank": 2576,
       "estimate": "7k+",
       "name": "Cat Life Simulator"
     },
     "3628440": {
-      "rank": 4796,
+      "rank": 4797,
       "estimate": "<7k",
       "name": "Abyss Saga"
     },
     "3853440": {
-      "rank": 2430,
+      "rank": 2405,
       "estimate": "7k+",
       "name": "Astra: Your Virtual Assistant"
     },
@@ -85,17 +85,17 @@
       "name": "Sally Face 2"
     },
     "4073030": {
-      "rank": 2470,
+      "rank": 2474,
       "estimate": "7k+",
       "name": "Prince of Suburbia - I'm Pregnant!"
     },
     "4285280": {
-      "rank": 5245,
+      "rank": 5244,
       "estimate": "<7k",
       "name": "Martyr"
     },
     "4382260": {
-      "rank": 2183,
+      "rank": 2185,
       "estimate": "7k+",
       "name": "Castaway Diary: Portal to the Unknown Isles"
     },
@@ -110,34 +110,39 @@
       "name": "Pussyhugger Penetration"
     },
     "4562750": {
-      "rank": 4009,
+      "rank": 4012,
       "estimate": "<7k",
       "name": "Dungeon Sweeper Plus"
     },
     "4786800": {
-      "rank": 5137,
+      "rank": 5129,
       "estimate": "<7k",
       "name": "No Return Address"
     },
     "4909780": {
-      "rank": 1863,
+      "rank": 1861,
       "estimate": "15k+",
       "name": "Medium Rare"
     },
     "5014960": {
-      "rank": 2509,
+      "rank": 2510,
       "estimate": "7k+",
       "name": "Amphibian"
     },
     "5307420": {
-      "rank": 4513,
+      "rank": 4516,
       "estimate": "<7k",
       "name": "Rewolt"
     },
     "5427070": {
-      "rank": 1853,
+      "rank": 1855,
       "estimate": "15k+",
       "name": "KeyCapy"
+    },
+    "5566610": {
+      "rank": 3940,
+      "estimate": "<7k",
+      "name": "FOCOM: Forward Operations Commander"
     }
   }
 }
