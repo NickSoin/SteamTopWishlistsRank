@@ -1,16 +1,16 @@
 {
   "schemaVersion": 2,
   "kind": "current",
-  "updatedAt": "2026-12-20T05:42:45.270Z",
-  "entryCount": 20,
+  "updatedAt": "2026-12-20T11:28:16.702Z",
+  "entryCount": 21,
   "entries": {
     "1060850": {
-      "rank": 5039,
+      "rank": 5041,
       "estimate": "<7k",
       "name": "Spleen"
     },
     "1334230": {
-      "rank": 2028,
+      "rank": 2029,
       "estimate": "7k+",
       "name": "Revolution: The Spark"
     },
@@ -30,7 +30,7 @@
       "name": "The Big Lez Video Game"
     },
     "2517940": {
-      "rank": 1075,
+      "rank": 1076,
       "estimate": "25k+",
       "name": "Century of Steam"
     },
@@ -40,12 +40,12 @@
       "name": "Price for Freedom: Gold and Sand"
     },
     "2576350": {
-      "rank": 5482,
+      "rank": 5484,
       "estimate": "<7k",
       "name": "Mansion of Memories: Prologue"
     },
     "2588830": {
-      "rank": 4104,
+      "rank": 4106,
       "estimate": "<7k",
       "name": "FATHER"
     },
@@ -55,32 +55,32 @@
       "name": "The Edge of Water"
     },
     "2697620": {
-      "rank": 1128,
+      "rank": 1129,
       "estimate": "25k+",
       "name": "Combo Devils"
     },
     "3226830": {
-      "rank": 2678,
+      "rank": 2682,
       "estimate": "7k+",
       "name": "Canvas City"
     },
     "3338980": {
-      "rank": 3903,
+      "rank": 3904,
       "estimate": "<7k",
       "name": "Ichor Online"
     },
     "3685330": {
-      "rank": 4132,
+      "rank": 4134,
       "estimate": "<7k",
       "name": "Orbifold"
     },
     "4078810": {
-      "rank": 5510,
+      "rank": 5498,
       "estimate": "<7k",
       "name": "Musicasa"
     },
     "4179890": {
-      "rank": 4222,
+      "rank": 4223,
       "estimate": "<7k",
       "name": "Monarchs at Play"
     },
@@ -95,14 +95,19 @@
       "name": "PIO: A Robot’s Story"
     },
     "4993490": {
-      "rank": 5119,
+      "rank": 5123,
       "estimate": "<7k",
       "name": "Grampage: Life at 67"
     },
     "5098660": {
-      "rank": 1977,
+      "rank": 1970,
       "estimate": "15k+",
       "name": "Five Hearts Under One Roof season3"
+    },
+    "5418400": {
+      "rank": 5628,
+      "estimate": "<7k",
+      "name": "Reshine ‒ Medical Relics"
     }
   }
 }

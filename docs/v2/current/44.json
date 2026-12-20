@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "current",
-  "updatedAt": "2026-12-20T05:42:45.270Z",
-  "entryCount": 18,
+  "updatedAt": "2026-12-20T11:28:16.702Z",
+  "entryCount": 19,
   "entries": {
     "1447250": {
       "rank": 514,
@@ -10,17 +10,17 @@
       "name": "Junxions"
     },
     "1468110": {
-      "rank": 1497,
+      "rank": 1499,
       "estimate": "25k+",
       "name": "Elements"
     },
     "2071630": {
-      "rank": 2457,
+      "rank": 2458,
       "estimate": "7k+",
       "name": "ExpressLane"
     },
     "2365920": {
-      "rank": 3049,
+      "rank": 3054,
       "estimate": "<7k",
       "name": "Scarlet Record"
     },
@@ -40,7 +40,7 @@
       "name": "Blighted"
     },
     "3144430": {
-      "rank": 2456,
+      "rank": 2457,
       "estimate": "7k+",
       "name": "Exovia"
     },
@@ -55,17 +55,17 @@
       "name": "GCR2 Geoff Crammond"
     },
     "3642910": {
-      "rank": 62,
+      "rank": 63,
       "estimate": "300k+",
       "name": "Wyldheart"
     },
     "3664200": {
-      "rank": 3866,
+      "rank": 3864,
       "estimate": "<7k",
       "name": "Unhinged"
     },
     "3760140": {
-      "rank": 5070,
+      "rank": 5072,
       "estimate": "<7k",
       "name": "Nocturnals: Cacti Coast"
     },
@@ -75,24 +75,29 @@
       "name": "Ramshackle"
     },
     "4515800": {
-      "rank": 3024,
+      "rank": 3026,
       "estimate": "<7k",
       "name": "The Veil Chronicles: Nix University | Part 1"
     },
     "5241360": {
-      "rank": 1121,
+      "rank": 1108,
       "estimate": "25k+",
       "name": "Vampire Survivors: Final Update"
     },
     "5440970": {
-      "rank": 2550,
+      "rank": 2551,
       "estimate": "7k+",
       "name": "Terraglass"
     },
     "5532370": {
-      "rank": 4615,
+      "rank": 4595,
       "estimate": "<7k",
       "name": "Princess Reconquista"
+    },
+    "5634360": {
+      "rank": 5827,
+      "estimate": "<7k",
+      "name": "Logging Simulator"
     }
   }
 }

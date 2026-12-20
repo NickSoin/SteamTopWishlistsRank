@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-20T05:42:45.270Z",
-  "entryCount": 36,
+  "updatedAt": "2026-12-20T11:28:16.702Z",
+  "entryCount": 37,
   "entries": {
     "916350": {
       "rank": 1449,
@@ -23,6 +23,13 @@
       "estimate": "7k+",
       "name": "DESOLUS",
       "releaseDate": "2026-10-15",
+      "source": "tracked"
+    },
+    "1038080": {
+      "rank": 3534,
+      "estimate": "<7k",
+      "name": "FortressCraft : Phoenix",
+      "releaseDate": "2026-12-20",
       "source": "tracked"
     },
     "1080450": {
