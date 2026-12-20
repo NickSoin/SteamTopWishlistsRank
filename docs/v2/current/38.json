@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "current",
-  "updatedAt": "2026-12-20T11:28:16.702Z",
-  "entryCount": 22,
+  "updatedAt": "2026-12-20T19:29:11.903Z",
+  "entryCount": 23,
   "entries": {
     "1158190": {
       "rank": 983,
@@ -15,7 +15,7 @@
       "name": "Shadow of the Road"
     },
     "1345910": {
-      "rank": 4838,
+      "rank": 4844,
       "estimate": "<7k",
       "name": "The Airline Project: Next Gen"
     },
@@ -25,7 +25,7 @@
       "name": "Archrebel Tactics"
     },
     "2200940": {
-      "rank": 5036,
+      "rank": 5042,
       "estimate": "<7k",
       "name": "Sword of the Necromancer: Revenant"
     },
@@ -40,22 +40,22 @@
       "name": "Goodbye Seoul"
     },
     "2592230": {
-      "rank": 2585,
+      "rank": 2589,
       "estimate": "7k+",
       "name": "Spectra"
     },
     "2787850": {
-      "rank": 916,
+      "rank": 917,
       "estimate": "40k+",
       "name": "Runa"
     },
     "3088510": {
-      "rank": 1831,
+      "rank": 1834,
       "estimate": "15k+",
       "name": "Spellsided"
     },
     "3417550": {
-      "rank": 5084,
+      "rank": 5091,
       "estimate": "<7k",
       "name": "POLDERS: A Dutch City Builder"
     },
@@ -65,22 +65,22 @@
       "name": "All Living Things"
     },
     "3815130": {
-      "rank": 5824,
+      "rank": 5786,
       "estimate": "<7k",
       "name": "SurviRail: Deep Space"
     },
     "3924780": {
-      "rank": 1107,
+      "rank": 1108,
       "estimate": "25k+",
       "name": "Thveit"
     },
     "3963860": {
-      "rank": 3506,
+      "rank": 3509,
       "estimate": "<7k",
       "name": "Tax It Easy"
     },
     "4234840": {
-      "rank": 3921,
+      "rank": 3925,
       "estimate": "<7k",
       "name": "Tribal Favors"
     },
@@ -95,12 +95,12 @@
       "name": "Fields of Aaru"
     },
     "4478910": {
-      "rank": 4933,
+      "rank": 4936,
       "estimate": "<7k",
       "name": "HITORIASOBI"
     },
     "4550700": {
-      "rank": 5142,
+      "rank": 5132,
       "estimate": "<7k",
       "name": "Pup & Mole: Gold Rush"
     },
@@ -110,9 +110,14 @@
       "name": "World of Slime"
     },
     "4774560": {
-      "rank": 1467,
+      "rank": 1466,
       "estimate": "25k+",
       "name": "Anomalous Coffee Machine 3"
+    },
+    "5293910": {
+      "rank": 5163,
+      "estimate": "<7k",
+      "name": "Voskae"
     }
   }
 }
