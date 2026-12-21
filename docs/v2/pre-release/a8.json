@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-21T06:05:12.203Z",
-  "entryCount": 52,
+  "updatedAt": "2026-12-21T19:52:56.813Z",
+  "entryCount": 53,
   "entries": {
     "730430": {
       "rank": 1072,
@@ -305,6 +305,13 @@
       "estimate": "<7k",
       "name": "Suicide Mr. Fury",
       "releaseDate": "2026-09-07",
+      "source": "tracked"
+    },
+    "4502660": {
+      "rank": 2156,
+      "estimate": "7k+",
+      "name": "Homeguard",
+      "releaseDate": "2026-12-21",
       "source": "tracked"
     },
     "4540820": {

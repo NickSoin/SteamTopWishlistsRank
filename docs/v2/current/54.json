@@ -1,16 +1,16 @@
 {
   "schemaVersion": 2,
   "kind": "current",
-  "updatedAt": "2026-12-21T06:05:12.203Z",
-  "entryCount": 25,
+  "updatedAt": "2026-12-21T19:52:56.813Z",
+  "entryCount": 26,
   "entries": {
     "1031000": {
-      "rank": 3461,
+      "rank": 3415,
       "estimate": "<7k",
       "name": "Moving Castle"
     },
     "1061210": {
-      "rank": 3761,
+      "rank": 3769,
       "estimate": "<7k",
       "name": "Trucker's Dynasty - Cuba Libre"
     },
@@ -20,7 +20,7 @@
       "name": "Dad by the Sword"
     },
     "1635640": {
-      "rank": 1988,
+      "rank": 1991,
       "estimate": "15k+",
       "name": "Rhythm Quest"
     },
@@ -30,37 +30,37 @@
       "name": "Hollowsk 1999 3D"
     },
     "1825030": {
-      "rank": 1458,
+      "rank": 1460,
       "estimate": "25k+",
       "name": "Daomei Village"
     },
     "2173770": {
-      "rank": 729,
+      "rank": 725,
       "estimate": "40k+",
       "name": "The Wings of Dawn"
     },
     "2398920": {
-      "rank": 3380,
+      "rank": 3382,
       "estimate": "<7k",
       "name": "PREDATORS"
     },
     "2421280": {
-      "rank": 2021,
+      "rank": 2022,
       "estimate": "7k+",
       "name": "My Happy Life"
     },
     "2518320": {
-      "rank": 5701,
+      "rank": 5705,
       "estimate": "<7k",
       "name": "Dead Underworld"
     },
     "2825550": {
-      "rank": 1015,
+      "rank": 1012,
       "estimate": "25k+",
       "name": "Police Simulator"
     },
     "2888960": {
-      "rank": 991,
+      "rank": 993,
       "estimate": "40k+",
       "name": "Graytail"
     },
@@ -70,12 +70,12 @@
       "name": "Zlin City: Diorama"
     },
     "3305930": {
-      "rank": 561,
+      "rank": 562,
       "estimate": "40k+",
       "name": "Panzer Strike"
     },
     "3426460": {
-      "rank": 3122,
+      "rank": 3125,
       "estimate": "<7k",
       "name": "Greyvale Rivalry - Season 1"
     },
@@ -85,7 +85,7 @@
       "name": "Bus Simulator : Ultimate"
     },
     "3692670": {
-      "rank": 4221,
+      "rank": 4224,
       "estimate": "<7k",
       "name": "Illusive Domain"
     },
@@ -95,17 +95,17 @@
       "name": "The Secret of Weepstone"
     },
     "3831680": {
-      "rank": 1367,
+      "rank": 1370,
       "estimate": "25k+",
       "name": "SCP Containment Breach"
     },
     "3897280": {
-      "rank": 2609,
+      "rank": 2604,
       "estimate": "7k+",
       "name": "Totopia"
     },
     "3959230": {
-      "rank": 5474,
+      "rank": 5463,
       "estimate": "<7k",
       "name": "Daisy la Fleur"
     },
@@ -120,14 +120,19 @@
       "name": "Exogear"
     },
     "4910010": {
-      "rank": 1190,
+      "rank": 1191,
       "estimate": "25k+",
       "name": "Static Hour"
     },
     "5398840": {
-      "rank": 4613,
+      "rank": 4606,
       "estimate": "<7k",
       "name": "Supersexual"
+    },
+    "5430380": {
+      "rank": 5824,
+      "estimate": "<7k",
+      "name": "Banker Milo: Tidy Up the Bank"
     }
   }
 }

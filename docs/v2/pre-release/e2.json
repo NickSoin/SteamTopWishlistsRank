@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-21T06:05:12.203Z",
-  "entryCount": 45,
+  "updatedAt": "2026-12-21T19:52:56.813Z",
+  "entryCount": 46,
   "entries": {
     "975370": {
       "rank": 8,
@@ -312,6 +312,13 @@
       "estimate": "<7k",
       "name": "Task Bar Cube",
       "releaseDate": "2026-10-25",
+      "source": "tracked"
+    },
+    "5128700": {
+      "rank": 3689,
+      "estimate": "<7k",
+      "name": "JUST SHOVEL IT!",
+      "releaseDate": "2026-12-21",
       "source": "tracked"
     },
     "5167550": {

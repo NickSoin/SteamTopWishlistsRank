@@ -1,21 +1,21 @@
 {
   "schemaVersion": 2,
   "kind": "current",
-  "updatedAt": "2026-12-21T06:05:12.203Z",
-  "entryCount": 26,
+  "updatedAt": "2026-12-21T19:52:56.813Z",
+  "entryCount": 27,
   "entries": {
     "654860": {
-      "rank": 4521,
+      "rank": 4523,
       "estimate": "<7k",
       "name": "Panic in Puzzle World"
     },
     "1620240": {
-      "rank": 4231,
+      "rank": 4233,
       "estimate": "<7k",
       "name": "Best Mall Simulator"
     },
     "2103670": {
-      "rank": 5796,
+      "rank": 5799,
       "estimate": "<7k",
       "name": "Sword Islands"
     },
@@ -25,12 +25,12 @@
       "name": "Resolve"
     },
     "2147700": {
-      "rank": 5281,
+      "rank": 5283,
       "estimate": "<7k",
       "name": "Umbral Core"
     },
     "2273650": {
-      "rank": 3640,
+      "rank": 3644,
       "estimate": "<7k",
       "name": "SCP: JOSIE"
     },
@@ -40,22 +40,22 @@
       "name": "D.O.R.F. Real-Time Strategic Conflict"
     },
     "2749920": {
-      "rank": 993,
+      "rank": 995,
       "estimate": "40k+",
       "name": "The Transylvania Adventure of Simon Quest"
     },
     "2853290": {
-      "rank": 2428,
+      "rank": 2430,
       "estimate": "7k+",
       "name": "Free Stars: Children of Infinity"
     },
     "3151140": {
-      "rank": 1860,
+      "rank": 1864,
       "estimate": "15k+",
       "name": "Shelf Heroes"
     },
     "3197890": {
-      "rank": 1534,
+      "rank": 1536,
       "estimate": "15k+",
       "name": "LURKS WITHIN WALLS"
     },
@@ -65,12 +65,12 @@
       "name": "Bergfried"
     },
     "3765000": {
-      "rank": 3043,
+      "rank": 3047,
       "estimate": "<7k",
       "name": "Seaworks: Trap Season"
     },
     "3851280": {
-      "rank": 5795,
+      "rank": 5798,
       "estimate": "<7k",
       "name": "WHODUNNIT"
     },
@@ -80,7 +80,7 @@
       "name": "Total War: WARHAMMER 40,000"
     },
     "4202270": {
-      "rank": 3241,
+      "rank": 3242,
       "estimate": "<7k",
       "name": "Husk Protocol"
     },
@@ -90,7 +90,7 @@
       "name": "Burn-9"
     },
     "4564640": {
-      "rank": 1414,
+      "rank": 1416,
       "estimate": "25k+",
       "name": "SATED"
     },
@@ -100,39 +100,44 @@
       "name": "Curse Of The Abandoned Floor"
     },
     "4568460": {
-      "rank": 4726,
+      "rank": 4724,
       "estimate": "<7k",
       "name": "TIL THEY CROAK"
     },
     "4765520": {
-      "rank": 3987,
+      "rank": 3922,
       "estimate": "<7k",
       "name": "Beyond The Frame"
     },
     "4788240": {
-      "rank": 347,
+      "rank": 348,
       "estimate": "80k+",
       "name": "Night Shift Hospital"
     },
     "5200480": {
-      "rank": 5794,
+      "rank": 5792,
       "estimate": "<7k",
       "name": "The Infinite Shift: Backrooms"
     },
     "5437130": {
-      "rank": 5816,
+      "rank": 5785,
       "estimate": "<7k",
       "name": "Re:Sister ~Two Siblings, One Secret Life~"
     },
     "5444680": {
-      "rank": 4450,
+      "rank": 4421,
       "estimate": "<7k",
       "name": "Catgirl Fantasy: Oath of the Night Sky"
     },
     "5496250": {
-      "rank": 493,
+      "rank": 489,
       "estimate": "80k+",
       "name": "D1AL+ogue : Hardwire"
+    },
+    "5539470": {
+      "rank": 5525,
+      "estimate": "<7k",
+      "name": "NO PLATES"
     }
   }
 }

@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-21T06:05:12.203Z",
-  "entryCount": 30,
+  "updatedAt": "2026-12-21T19:52:56.813Z",
+  "entryCount": 31,
   "entries": {
     "1159290": {
       "rank": 574,
@@ -214,6 +214,13 @@
       "estimate": "<7k",
       "name": "Project Motor Racing: GT Icons Pack",
       "releaseDate": "2026-06-23",
+      "source": "tracked"
+    },
+    "4689930": {
+      "rank": 3620,
+      "estimate": "<7k",
+      "name": "Spin Cycle",
+      "releaseDate": "2026-12-21",
       "source": "tracked"
     }
   }

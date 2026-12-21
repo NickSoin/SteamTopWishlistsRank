@@ -1,11 +1,11 @@
 {
   "schemaVersion": 2,
   "kind": "current",
-  "updatedAt": "2026-12-21T06:05:12.203Z",
-  "entryCount": 22,
+  "updatedAt": "2026-12-21T19:52:56.813Z",
+  "entryCount": 23,
   "entries": {
     "1036430": {
-      "rank": 3168,
+      "rank": 3179,
       "estimate": "<7k",
       "name": "Neverdark"
     },
@@ -15,7 +15,7 @@
       "name": "The Lost Wild"
     },
     "1991250": {
-      "rank": 2274,
+      "rank": 2275,
       "estimate": "7k+",
       "name": "Automation Station"
     },
@@ -25,7 +25,7 @@
       "name": "Begone Beast"
     },
     "2492620": {
-      "rank": 1813,
+      "rank": 1818,
       "estimate": "15k+",
       "name": "Fattening Career"
     },
@@ -40,47 +40,47 @@
       "name": "Mansion of Memories"
     },
     "2791260": {
-      "rank": 2820,
+      "rank": 2813,
       "estimate": "7k+",
       "name": "Iron Inc."
     },
     "2847820": {
-      "rank": 4564,
+      "rank": 4565,
       "estimate": "<7k",
       "name": "Elderwood Online"
     },
     "2902600": {
-      "rank": 4146,
+      "rank": 4148,
       "estimate": "<7k",
       "name": "Call of Elyndra"
     },
     "2989890": {
-      "rank": 3311,
+      "rank": 3315,
       "estimate": "<7k",
       "name": "Formula Circus"
     },
     "3016940": {
-      "rank": 5817,
+      "rank": 5820,
       "estimate": "<7k",
       "name": "Garden of Ants"
     },
     "3070430": {
-      "rank": 2039,
+      "rank": 2040,
       "estimate": "7k+",
       "name": "Nova Era:Atom"
     },
     "3217880": {
-      "rank": 5543,
+      "rank": 5548,
       "estimate": "<7k",
       "name": "End of Ember"
     },
     "3648480": {
-      "rank": 5117,
+      "rank": 5119,
       "estimate": "<7k",
       "name": "Endless War"
     },
     "3792170": {
-      "rank": 3938,
+      "rank": 3937,
       "estimate": "<7k",
       "name": "LOVE WMC"
     },
@@ -90,29 +90,34 @@
       "name": "BioShock"
     },
     "4213960": {
-      "rank": 5257,
+      "rank": 5258,
       "estimate": "<7k",
       "name": "Messenger of Death: Blood Bond"
     },
     "4221060": {
-      "rank": 3025,
+      "rank": 3022,
       "estimate": "<7k",
       "name": "The Collective"
     },
     "4341010": {
-      "rank": 1389,
+      "rank": 1391,
       "estimate": "25k+",
       "name": "Lost Track"
     },
     "4928080": {
-      "rank": 3175,
+      "rank": 3178,
       "estimate": "<7k",
       "name": "Seikyu Let’s Go!"
     },
     "4959400": {
-      "rank": 1513,
-      "estimate": "15k+",
+      "rank": 1489,
+      "estimate": "25k+",
       "name": "UNCUT"
+    },
+    "5810610": {
+      "rank": 5780,
+      "estimate": "<7k",
+      "name": "Finger Parkour"
     }
   }
 }

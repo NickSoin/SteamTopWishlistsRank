@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-21T06:05:12.203Z",
-  "entryCount": 33,
+  "updatedAt": "2026-12-21T19:52:56.813Z",
+  "entryCount": 34,
   "entries": {
     "230210": {
       "rank": 15,
@@ -115,6 +115,13 @@
       "name": "Nickelodeon All-Star Brawl 2",
       "releaseDate": "2023-11-07",
       "source": "historical"
+    },
+    "2079620": {
+      "rank": 5560,
+      "estimate": "<7k",
+      "name": "The Chronicles of Myrtana: Archolos — Hardcore Mode",
+      "releaseDate": "2026-12-21",
+      "source": "tracked"
     },
     "2113920": {
       "rank": 1712,

@@ -1,28 +1,23 @@
 {
   "schemaVersion": 2,
   "kind": "current",
-  "updatedAt": "2026-12-21T06:05:12.203Z",
+  "updatedAt": "2026-12-21T19:52:56.813Z",
   "entryCount": 15,
   "entries": {
     "1389140": {
-      "rank": 5185,
+      "rank": 5182,
       "estimate": "<7k",
       "name": "Jury Trial"
     },
     "1924600": {
-      "rank": 412,
+      "rank": 413,
       "estimate": "80k+",
       "name": "March of Giants"
     },
     "2007430": {
-      "rank": 2739,
+      "rank": 2741,
       "estimate": "7k+",
       "name": "Blast Cats"
-    },
-    "2079620": {
-      "rank": 5560,
-      "estimate": "<7k",
-      "name": "The Chronicles of Myrtana: Archolos — Hardcore Mode"
     },
     "2376260": {
       "rank": 112,
@@ -30,17 +25,17 @@
       "name": "Mariachi Legends"
     },
     "2946140": {
-      "rank": 2202,
+      "rank": 2206,
       "estimate": "7k+",
       "name": "Windpunk"
     },
     "3169300": {
-      "rank": 3844,
+      "rank": 3840,
       "estimate": "<7k",
       "name": "Rainchaser"
     },
     "3188510": {
-      "rank": 1470,
+      "rank": 1474,
       "estimate": "25k+",
       "name": "Project SEVER"
     },
@@ -50,34 +45,39 @@
       "name": "THE LIFT: Supernatural Handyman Simulator"
     },
     "3732830": {
-      "rank": 4093,
+      "rank": 4092,
       "estimate": "<7k",
       "name": "Dark Cards of Candlewood"
     },
     "3788800": {
-      "rank": 79,
+      "rank": 80,
       "estimate": "300k+",
       "name": "Atomic Heart 2"
     },
     "4439240": {
-      "rank": 3975,
+      "rank": 3947,
       "estimate": "<7k",
       "name": "Forza Horizon 6: Racers Paradise"
     },
     "4581370": {
-      "rank": 1931,
+      "rank": 1934,
       "estimate": "15k+",
       "name": "Where Dolls Hang"
     },
     "4915490": {
-      "rank": 2599,
+      "rank": 2596,
       "estimate": "7k+",
       "name": "MoonHack"
     },
     "5429600": {
-      "rank": 4652,
+      "rank": 4619,
       "estimate": "<7k",
       "name": "Sea Adventure"
+    },
+    "5633780": {
+      "rank": 5356,
+      "estimate": "<7k",
+      "name": "Mulle Meck bygger bilar"
     }
   }
 }
