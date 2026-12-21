@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-21T00:07:38.462Z",
-  "entryCount": 30,
+  "updatedAt": "2026-12-21T06:05:12.203Z",
+  "entryCount": 31,
   "entries": {
     "771580": {
       "rank": 187,
@@ -216,6 +216,13 @@
       "estimate": "<7k",
       "name": "CarSim Racing",
       "releaseDate": "2026-11-03",
+      "source": "tracked"
+    },
+    "4828800": {
+      "rank": 1794,
+      "estimate": "15k+",
+      "name": "Alice's Desktop Adventure",
+      "releaseDate": "2026-12-20",
       "source": "tracked"
     }
   }

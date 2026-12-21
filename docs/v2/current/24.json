@@ -1,11 +1,11 @@
 {
   "schemaVersion": 2,
   "kind": "current",
-  "updatedAt": "2026-12-21T00:07:38.462Z",
-  "entryCount": 15,
+  "updatedAt": "2026-12-21T06:05:12.203Z",
+  "entryCount": 16,
   "entries": {
     "1143910": {
-      "rank": 3075,
+      "rank": 3078,
       "estimate": "<7k",
       "name": "DeathTower"
     },
@@ -20,7 +20,7 @@
       "name": "Might of Merchants"
     },
     "1784650": {
-      "rank": 2962,
+      "rank": 2968,
       "estimate": "7k+",
       "name": "BOSS FIGHTERS"
     },
@@ -45,27 +45,32 @@
       "name": "The Scramble Vice"
     },
     "3235570": {
-      "rank": 5491,
+      "rank": 5492,
       "estimate": "<7k",
       "name": "How Was Your Day?"
     },
     "3253930": {
-      "rank": 3183,
+      "rank": 3184,
       "estimate": "<7k",
       "name": "Rhythm Hotel"
     },
+    "3604040": {
+      "rank": 5829,
+      "estimate": "<7k",
+      "name": "Occult Trap"
+    },
     "3722090": {
-      "rank": 2340,
+      "rank": 2341,
       "estimate": "7k+",
       "name": "Parasensor"
     },
     "3772190": {
-      "rank": 1283,
+      "rank": 1279,
       "estimate": "25k+",
       "name": "HALLOW BLADE"
     },
     "3958390": {
-      "rank": 5816,
+      "rank": 5818,
       "estimate": "<7k",
       "name": "Project: Haste"
     },
@@ -75,7 +80,7 @@
       "name": "Sker: The Bleeding Veil"
     },
     "4474280": {
-      "rank": 5411,
+      "rank": 5295,
       "estimate": "<7k",
       "name": "HOSHiN ENGi Re:surrection"
     }

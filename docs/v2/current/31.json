@@ -1,11 +1,11 @@
 {
   "schemaVersion": 2,
   "kind": "current",
-  "updatedAt": "2026-12-21T00:07:38.462Z",
-  "entryCount": 25,
+  "updatedAt": "2026-12-21T06:05:12.203Z",
+  "entryCount": 26,
   "entries": {
     "993960": {
-      "rank": 2092,
+      "rank": 2090,
       "estimate": "7k+",
       "name": "The Faceless Double"
     },
@@ -20,12 +20,12 @@
       "name": "Sanctuary: Shattered Sun"
     },
     "1931040": {
-      "rank": 1268,
+      "rank": 1269,
       "estimate": "25k+",
       "name": "Dreamsettler"
     },
     "2003070": {
-      "rank": 3285,
+      "rank": 3287,
       "estimate": "<7k",
       "name": "Orc Warchief: Prologue"
     },
@@ -45,17 +45,17 @@
       "name": "HellPunk: Purgatorium"
     },
     "3251540": {
-      "rank": 998,
+      "rank": 999,
       "estimate": "40k+",
       "name": "Oil Rig Simulator"
     },
     "3353880": {
-      "rank": 3539,
+      "rank": 3540,
       "estimate": "<7k",
       "name": "What a Legend!"
     },
     "3438910": {
-      "rank": 3266,
+      "rank": 3269,
       "estimate": "<7k",
       "name": "Project RR"
     },
@@ -65,17 +65,17 @@
       "name": "BACKROOMS"
     },
     "3675340": {
-      "rank": 4643,
+      "rank": 4645,
       "estimate": "<7k",
       "name": "Killing Things With Your Friends"
     },
     "3718500": {
-      "rank": 1614,
+      "rank": 1615,
       "estimate": "15k+",
       "name": "The Bagman"
     },
     "3739350": {
-      "rank": 2459,
+      "rank": 2460,
       "estimate": "7k+",
       "name": "Path of the Yaoguai"
     },
@@ -85,49 +85,54 @@
       "name": "KingFish"
     },
     "4026590": {
-      "rank": 3690,
+      "rank": 3691,
       "estimate": "<7k",
       "name": "Nocthra"
     },
     "4272900": {
-      "rank": 5185,
+      "rank": 5186,
       "estimate": "<7k",
       "name": "MW: Living Legends"
     },
     "4316620": {
-      "rank": 670,
+      "rank": 669,
       "estimate": "40k+",
       "name": "SUNDOWN"
     },
     "4338750": {
-      "rank": 2030,
+      "rank": 2029,
       "estimate": "7k+",
       "name": "Stack Order"
     },
     "4480060": {
-      "rank": 2027,
+      "rank": 2026,
       "estimate": "7k+",
       "name": "Hidden Folks 2"
     },
     "4543660": {
-      "rank": 5667,
+      "rank": 5663,
       "estimate": "<7k",
       "name": "Warhammer 40,000: Battlesector - Courage & Catastrophe"
     },
     "4595230": {
-      "rank": 4233,
+      "rank": 4234,
       "estimate": "<7k",
       "name": "Headpat Special Taskforce"
     },
     "4701040": {
-      "rank": 1875,
+      "rank": 1873,
       "estimate": "15k+",
       "name": "Arms Dealer Simulator"
     },
     "4704920": {
-      "rank": 1720,
+      "rank": 1722,
       "estimate": "15k+",
       "name": "Prison Pocket Patrol"
+    },
+    "5415830": {
+      "rank": 5826,
+      "estimate": "<7k",
+      "name": "ONE MORE DIVE"
     }
   }
 }
