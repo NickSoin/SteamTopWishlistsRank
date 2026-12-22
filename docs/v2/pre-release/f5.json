@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-21T19:52:56.813Z",
-  "entryCount": 53,
+  "updatedAt": "2026-12-22T02:18:04.827Z",
+  "entryCount": 54,
   "entries": {
     "458430": {
       "rank": 911,
@@ -347,6 +347,13 @@
       "estimate": "7k+",
       "name": "King in the Mountain",
       "releaseDate": "2026-11-13",
+      "source": "tracked"
+    },
+    "4781800": {
+      "rank": 5194,
+      "estimate": "<7k",
+      "name": "Zoocatchers",
+      "releaseDate": "2026-12-21",
       "source": "tracked"
     },
     "4824220": {

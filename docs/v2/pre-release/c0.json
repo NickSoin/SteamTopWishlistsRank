@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-21T19:52:56.813Z",
-  "entryCount": 26,
+  "updatedAt": "2026-12-22T02:18:04.827Z",
+  "entryCount": 27,
   "entries": {
     "371640": {
       "rank": 3898,
@@ -177,6 +177,13 @@
       "estimate": "<7k",
       "name": "YuanRong",
       "releaseDate": "2026-11-23",
+      "source": "tracked"
+    },
+    "4914960": {
+      "rank": 2165,
+      "estimate": "7k+",
+      "name": "ORION",
+      "releaseDate": "2026-12-21",
       "source": "tracked"
     },
     "5186690": {

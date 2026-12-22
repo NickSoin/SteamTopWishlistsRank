@@ -1,16 +1,21 @@
 {
   "schemaVersion": 2,
   "kind": "current",
-  "updatedAt": "2026-12-21T19:52:56.813Z",
-  "entryCount": 15,
+  "updatedAt": "2026-12-22T02:18:04.827Z",
+  "entryCount": 17,
   "entries": {
+    "806750": {
+      "rank": 4202,
+      "estimate": "<7k",
+      "name": "Lovecraft Tales"
+    },
     "1866720": {
-      "rank": 4031,
+      "rank": 4032,
       "estimate": "<7k",
       "name": "Just a Chest"
     },
     "2501730": {
-      "rank": 1683,
+      "rank": 1682,
       "estimate": "15k+",
       "name": "Sex with the Devil 2"
     },
@@ -25,7 +30,7 @@
       "name": "Blade of Wiz"
     },
     "3483820": {
-      "rank": 1161,
+      "rank": 1160,
       "estimate": "25k+",
       "name": "Infinite Borders: Three Kingdoms"
     },
@@ -35,12 +40,12 @@
       "name": "Frutiger Space"
     },
     "4113160": {
-      "rank": 1508,
+      "rank": 1509,
       "estimate": "15k+",
       "name": "Begraved"
     },
     "4191980": {
-      "rank": 5721,
+      "rank": 5718,
       "estimate": "<7k",
       "name": "Zip Up"
     },
@@ -50,22 +55,22 @@
       "name": "Mega Man: Dual Override"
     },
     "4252430": {
-      "rank": 5405,
+      "rank": 5404,
       "estimate": "<7k",
       "name": "Atana"
     },
     "4465980": {
-      "rank": 2667,
+      "rank": 2665,
       "estimate": "7k+",
       "name": "The Declutterers : No Dumpster Left Empty"
     },
     "4551470": {
-      "rank": 3132,
+      "rank": 3131,
       "estimate": "<7k",
       "name": "Hey, Don't Look at Me"
     },
     "4605070": {
-      "rank": 4106,
+      "rank": 4107,
       "estimate": "<7k",
       "name": "Lyndaria 2: Dragon Passion"
     },
@@ -74,8 +79,13 @@
       "estimate": "<7k",
       "name": "In Us"
     },
+    "5000870": {
+      "rank": 3300,
+      "estimate": "<7k",
+      "name": "BreathBound"
+    },
     "5236550": {
-      "rank": 2643,
+      "rank": 2594,
       "estimate": "7k+",
       "name": "THE IRON GAMES"
     }

@@ -1,36 +1,36 @@
 {
   "schemaVersion": 2,
   "kind": "current",
-  "updatedAt": "2026-12-21T19:52:56.813Z",
-  "entryCount": 25,
+  "updatedAt": "2026-12-22T02:18:04.827Z",
+  "entryCount": 24,
   "entries": {
     "888780": {
-      "rank": 366,
+      "rank": 367,
       "estimate": "80k+",
       "name": "Adapt"
     },
     "1015370": {
-      "rank": 2934,
+      "rank": 2935,
       "estimate": "7k+",
       "name": "eXpanSIM"
     },
     "1518330": {
-      "rank": 1320,
+      "rank": 1319,
       "estimate": "25k+",
       "name": "Pirate Simulator"
     },
     "1545080": {
-      "rank": 2701,
+      "rank": 2702,
       "estimate": "7k+",
       "name": "Arran: The Book of Heroes"
     },
     "1574130": {
-      "rank": 3111,
+      "rank": 3112,
       "estimate": "<7k",
       "name": "The Ruins of Vagastia"
     },
     "1835570": {
-      "rank": 4162,
+      "rank": 4163,
       "estimate": "<7k",
       "name": "BioCrisis : Return 2 the Lab"
     },
@@ -45,27 +45,27 @@
       "name": "Prison Survival: Architect of Crime Simulator"
     },
     "2026450": {
-      "rank": 3474,
+      "rank": 3472,
       "estimate": "<7k",
       "name": "Stunt Derby"
     },
     "2106730": {
-      "rank": 925,
+      "rank": 926,
       "estimate": "40k+",
       "name": "Phantom Hellcat"
     },
     "3156020": {
-      "rank": 1464,
+      "rank": 1465,
       "estimate": "25k+",
       "name": "Gloomveil"
     },
     "3251280": {
-      "rank": 2072,
+      "rank": 2073,
       "estimate": "7k+",
       "name": "Rivals Hover League"
     },
     "3520410": {
-      "rank": 2033,
+      "rank": 2034,
       "estimate": "7k+",
       "name": "10hit"
     },
@@ -75,7 +75,7 @@
       "name": "Disposable Corps: Tactical Trench Warfare"
     },
     "3760360": {
-      "rank": 4381,
+      "rank": 4382,
       "estimate": "<7k",
       "name": "My Little Farm"
     },
@@ -90,17 +90,17 @@
       "name": "Rules of Engagement: The Grey State"
     },
     "3994840": {
-      "rank": 4195,
+      "rank": 4196,
       "estimate": "<7k",
       "name": "The Whisker Watch"
     },
     "4120350": {
-      "rank": 4545,
+      "rank": 4544,
       "estimate": "<7k",
       "name": "The Power of Truth - Book 1"
     },
     "4178100": {
-      "rank": 1339,
+      "rank": 1340,
       "estimate": "25k+",
       "name": "Whiskers Tale"
     },
@@ -115,7 +115,7 @@
       "name": "Deadzone Rogue 2"
     },
     "4536920": {
-      "rank": 4154,
+      "rank": 4153,
       "estimate": "<7k",
       "name": "Cards & Cannons"
     },
@@ -123,11 +123,6 @@
       "rank": 2087,
       "estimate": "7k+",
       "name": "METAXIA"
-    },
-    "4914960": {
-      "rank": 2165,
-      "estimate": "7k+",
-      "name": "ORION"
     }
   }
 }
