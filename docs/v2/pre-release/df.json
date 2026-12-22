@@ -1,9 +1,16 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-22T13:05:11.934Z",
-  "entryCount": 39,
+  "updatedAt": "2026-12-22T21:04:18.828Z",
+  "entryCount": 40,
   "entries": {
+    "720830": {
+      "rank": 3373,
+      "estimate": "<7k",
+      "name": "Subtransit Drive",
+      "releaseDate": "2026-12-22",
+      "source": "tracked"
+    },
     "990080": {
       "rank": 1,
       "estimate": "4m+",

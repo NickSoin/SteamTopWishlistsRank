@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-22T13:05:11.934Z",
-  "entryCount": 41,
+  "updatedAt": "2026-12-22T21:04:18.828Z",
+  "entryCount": 42,
   "entries": {
     "979690": {
       "rank": 26,
@@ -289,6 +289,13 @@
       "estimate": "7k+",
       "name": "Warlords IV: Heroes of Etheria",
       "releaseDate": "2026-11-20",
+      "source": "tracked"
+    },
+    "5183520": {
+      "rank": 2566,
+      "estimate": "7k+",
+      "name": "Wish Impossible",
+      "releaseDate": "2026-12-22",
       "source": "tracked"
     }
   }

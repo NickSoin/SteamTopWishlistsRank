@@ -1,31 +1,31 @@
 {
   "schemaVersion": 2,
   "kind": "current",
-  "updatedAt": "2026-12-22T13:05:11.934Z",
-  "entryCount": 18,
+  "updatedAt": "2026-12-22T21:04:18.828Z",
+  "entryCount": 19,
   "entries": {
     "665720": {
-      "rank": 5180,
+      "rank": 5179,
       "estimate": "<7k",
       "name": "SOULBREAKER"
     },
     "1291070": {
-      "rank": 4763,
+      "rank": 4758,
       "estimate": "<7k",
       "name": "GDevelop"
     },
     "1725980": {
-      "rank": 1927,
+      "rank": 1929,
       "estimate": "15k+",
       "name": "Godshard Chronicles"
     },
     "1751820": {
-      "rank": 4855,
+      "rank": 4854,
       "estimate": "<7k",
       "name": "Project OutFox"
     },
     "1948420": {
-      "rank": 3490,
+      "rank": 3487,
       "estimate": "<7k",
       "name": "Center Mass: Streets of Ramadi"
     },
@@ -35,22 +35,22 @@
       "name": "Surfpunk"
     },
     "2446620": {
-      "rank": 2708,
+      "rank": 2707,
       "estimate": "7k+",
       "name": "Communite"
     },
     "2449690": {
-      "rank": 5695,
+      "rank": 5693,
       "estimate": "<7k",
       "name": "Underdose"
     },
     "2451040": {
-      "rank": 1539,
+      "rank": 1542,
       "estimate": "15k+",
       "name": "Scarlet Lake"
     },
     "2962320": {
-      "rank": 1496,
+      "rank": 1495,
       "estimate": "25k+",
       "name": "Artificial Detective"
     },
@@ -60,17 +60,17 @@
       "name": "Corruption of Belrand - Princess Knight Lysithea"
     },
     "2964560": {
-      "rank": 1350,
+      "rank": 1349,
       "estimate": "25k+",
       "name": "Happy Bastards"
     },
     "3174780": {
-      "rank": 1237,
+      "rank": 1239,
       "estimate": "25k+",
       "name": "Deaths Of Peck"
     },
     "3222250": {
-      "rank": 4830,
+      "rank": 4828,
       "estimate": "<7k",
       "name": "Nudist College"
     },
@@ -93,6 +93,11 @@
       "rank": 1006,
       "estimate": "25k+",
       "name": "The 9th Dragon"
+    },
+    "5332100": {
+      "rank": 5836,
+      "estimate": "<7k",
+      "name": "Ukraine Under Fire"
     }
   }
 }

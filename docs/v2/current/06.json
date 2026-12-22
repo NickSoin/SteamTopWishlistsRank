@@ -1,11 +1,11 @@
 {
   "schemaVersion": 2,
   "kind": "current",
-  "updatedAt": "2026-12-22T13:05:11.934Z",
+  "updatedAt": "2026-12-22T21:04:18.828Z",
   "entryCount": 23,
   "entries": {
     "1350370": {
-      "rank": 3979,
+      "rank": 3976,
       "estimate": "<7k",
       "name": "Daybreak Slam"
     },
@@ -15,7 +15,7 @@
       "name": "Hunternet Starfighter"
     },
     "1531180": {
-      "rank": 1024,
+      "rank": 1023,
       "estimate": "25k+",
       "name": "Lost Isle"
     },
@@ -25,37 +25,37 @@
       "name": "The Backworld"
     },
     "1914710": {
-      "rank": 3918,
+      "rank": 3919,
       "estimate": "<7k",
       "name": "MikoVerse"
     },
     "2077890": {
-      "rank": 1378,
+      "rank": 1377,
       "estimate": "25k+",
       "name": "Green Hawk Platoon"
     },
     "2483660": {
-      "rank": 2788,
+      "rank": 2789,
       "estimate": "7k+",
       "name": "Bamboo Spring: A Story Cast in Bronze"
     },
     "2640920": {
-      "rank": 2065,
+      "rank": 2064,
       "estimate": "7k+",
       "name": "Network Engineer Simulator"
     },
     "3128610": {
-      "rank": 2970,
+      "rank": 2968,
       "estimate": "7k+",
       "name": "Plane Graveyard Simulator"
     },
     "3343970": {
-      "rank": 3834,
+      "rank": 3833,
       "estimate": "<7k",
       "name": "Simulario"
     },
     "3352150": {
-      "rank": 2086,
+      "rank": 2091,
       "estimate": "7k+",
       "name": "Bushcraft Simulator"
     },
@@ -75,48 +75,48 @@
       "name": "Compress(space)"
     },
     "3802950": {
-      "rank": 3180,
+      "rank": 3179,
       "estimate": "<7k",
       "name": "Trinity 64"
     },
     "3871570": {
-      "rank": 4772,
+      "rank": 4766,
       "estimate": "<7k",
       "name": "Eilean Mor: The Lost Keepers"
     },
     "4202300": {
-      "rank": 4488,
+      "rank": 4491,
       "estimate": "<7k",
       "name": "VIFA"
     },
     "4308420": {
-      "rank": 727,
+      "rank": 725,
       "estimate": "40k+",
       "name": "Arizona Sunshine®"
     },
     "4353330": {
-      "rank": 1513,
+      "rank": 1512,
       "estimate": "15k+",
       "name": "Rinthine"
     },
     "4390630": {
-      "rank": 5252,
+      "rank": 5253,
       "estimate": "<7k",
       "name": "Eyes On You"
     },
     "4484270": {
-      "rank": 3770,
+      "rank": 3729,
       "estimate": "<7k",
       "name": "Drug Dealer Simulator 3"
     },
     "4879300": {
-      "rank": 5721,
+      "rank": 5717,
       "estimate": "<7k",
       "name": "Xenomire"
     },
     "5672650": {
-      "rank": 2038,
-      "estimate": "7k+",
+      "rank": 1996,
+      "estimate": "15k+",
       "name": "Summit's Wrong"
     }
   }

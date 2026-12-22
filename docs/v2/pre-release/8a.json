@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-22T13:05:11.934Z",
-  "entryCount": 47,
+  "updatedAt": "2026-12-22T21:04:18.828Z",
+  "entryCount": 48,
   "entries": {
     "538030": {
       "rank": 87,
@@ -337,6 +337,13 @@
       "estimate": "<7k",
       "name": "Last Call Market",
       "releaseDate": "2026-12-15",
+      "source": "tracked"
+    },
+    "5628110": {
+      "rank": 958,
+      "estimate": "40k+",
+      "name": "OneShot: The Pancake Episode",
+      "releaseDate": "2026-12-22",
       "source": "tracked"
     }
   }

@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-22T13:05:11.934Z",
-  "entryCount": 39,
+  "updatedAt": "2026-12-22T21:04:18.828Z",
+  "entryCount": 40,
   "entries": {
     "758690": {
       "rank": 7,
@@ -277,6 +277,13 @@
       "estimate": "<7k",
       "name": "Sim Racing Telemetry - F1 26 (F1 25: 2026 Season Pack)",
       "releaseDate": "2026-06-17",
+      "source": "tracked"
+    },
+    "4895030": {
+      "rank": 4456,
+      "estimate": "<7k",
+      "name": "Backrooms Clicker",
+      "releaseDate": "2026-12-22",
       "source": "tracked"
     }
   }
