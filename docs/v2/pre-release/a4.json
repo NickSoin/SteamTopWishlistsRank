@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-22T02:18:04.827Z",
-  "entryCount": 53,
+  "updatedAt": "2026-12-22T13:05:11.934Z",
+  "entryCount": 54,
   "entries": {
     "534380": {
       "rank": 1,
@@ -312,6 +312,13 @@
       "estimate": "<7k",
       "name": "Dwarfspire",
       "releaseDate": "2026-12-09",
+      "source": "tracked"
+    },
+    "4556500": {
+      "rank": 2680,
+      "estimate": "7k+",
+      "name": "JASON, Coming of Age - Lexie Loft",
+      "releaseDate": "2026-12-22",
       "source": "tracked"
     },
     "4582080": {
