@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "current",
-  "updatedAt": "2026-12-22T21:04:18.828Z",
-  "entryCount": 16,
+  "updatedAt": "2026-12-23T06:30:56.871Z",
+  "entryCount": 17,
   "entries": {
     "806750": {
       "rank": 4200,
@@ -10,42 +10,42 @@
       "name": "Lovecraft Tales"
     },
     "1866720": {
-      "rank": 4031,
+      "rank": 4028,
       "estimate": "<7k",
       "name": "Just a Chest"
     },
     "2501730": {
-      "rank": 1681,
+      "rank": 1680,
       "estimate": "15k+",
       "name": "Sex with the Devil 2"
     },
     "3016620": {
-      "rank": 34,
+      "rank": 35,
       "estimate": "600k+",
       "name": "Alkahest"
     },
     "3125540": {
-      "rank": 3158,
+      "rank": 3160,
       "estimate": "<7k",
       "name": "Blade of Wiz"
     },
     "3483820": {
-      "rank": 1160,
+      "rank": 1162,
       "estimate": "25k+",
       "name": "Infinite Borders: Three Kingdoms"
     },
     "3591510": {
-      "rank": 421,
+      "rank": 420,
       "estimate": "80k+",
       "name": "Frutiger Space"
     },
     "4113160": {
-      "rank": 1508,
+      "rank": 1509,
       "estimate": "15k+",
       "name": "Begraved"
     },
     "4191980": {
-      "rank": 5706,
+      "rank": 5704,
       "estimate": "<7k",
       "name": "Zip Up"
     },
@@ -55,34 +55,39 @@
       "name": "Mega Man: Dual Override"
     },
     "4252430": {
-      "rank": 5405,
+      "rank": 5408,
       "estimate": "<7k",
       "name": "Atana"
     },
     "4465980": {
-      "rank": 2668,
+      "rank": 2669,
       "estimate": "7k+",
       "name": "The Declutterers : No Dumpster Left Empty"
     },
     "4551470": {
-      "rank": 3127,
+      "rank": 3126,
       "estimate": "<7k",
       "name": "Hey, Don't Look at Me"
     },
     "4605070": {
-      "rank": 4110,
+      "rank": 4111,
       "estimate": "<7k",
       "name": "Lyndaria 2: Dragon Passion"
     },
     "4640600": {
-      "rank": 4963,
+      "rank": 4965,
       "estimate": "<7k",
       "name": "In Us"
     },
     "5000870": {
-      "rank": 3285,
+      "rank": 3278,
       "estimate": "<7k",
       "name": "BreathBound"
+    },
+    "5236550": {
+      "rank": 2270,
+      "estimate": "7k+",
+      "name": "THE IRON GAMES"
     }
   }
 }

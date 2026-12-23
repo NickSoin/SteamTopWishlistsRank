@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-22T21:04:18.828Z",
-  "entryCount": 36,
+  "updatedAt": "2026-12-23T06:30:56.871Z",
+  "entryCount": 37,
   "entries": {
     "736590": {
       "rank": 75,
@@ -193,6 +193,13 @@
       "estimate": "7k+",
       "name": "Wabisabi SushiDerby",
       "releaseDate": "2026-07-15",
+      "source": "tracked"
+    },
+    "4239590": {
+      "rank": 2019,
+      "estimate": "7k+",
+      "name": "Sword Master Story",
+      "releaseDate": "2026-12-22",
       "source": "tracked"
     },
     "4327330": {

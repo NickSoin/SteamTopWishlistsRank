@@ -1,11 +1,11 @@
 {
   "schemaVersion": 2,
   "kind": "current",
-  "updatedAt": "2026-12-22T21:04:18.828Z",
-  "entryCount": 28,
+  "updatedAt": "2026-12-23T06:30:56.871Z",
+  "entryCount": 29,
   "entries": {
     "592380": {
-      "rank": 4806,
+      "rank": 4810,
       "estimate": "<7k",
       "name": "Apocalypse Cow"
     },
@@ -15,17 +15,17 @@
       "name": "The Free Shepherd"
     },
     "1030780": {
-      "rank": 1454,
+      "rank": 1455,
       "estimate": "25k+",
       "name": "Afterconflict"
     },
     "1277880": {
-      "rank": 1428,
+      "rank": 1431,
       "estimate": "25k+",
       "name": "The Adventures of Kincaid"
     },
     "1353030": {
-      "rank": 3995,
+      "rank": 3994,
       "estimate": "<7k",
       "name": "Eloquence"
     },
@@ -40,12 +40,12 @@
       "name": "Delilah"
     },
     "2121720": {
-      "rank": 3780,
+      "rank": 3785,
       "estimate": "<7k",
       "name": "Custom Fire"
     },
     "2138340": {
-      "rank": 2935,
+      "rank": 2934,
       "estimate": "7k+",
       "name": "Ships Simulator 2024"
     },
@@ -55,17 +55,17 @@
       "name": "ENDS"
     },
     "2943470": {
-      "rank": 4517,
+      "rank": 4519,
       "estimate": "<7k",
       "name": "Contract Cafe"
     },
     "2976140": {
-      "rank": 5271,
+      "rank": 5275,
       "estimate": "<7k",
       "name": "Campfire Cozy Friends"
     },
     "3185060": {
-      "rank": 643,
+      "rank": 644,
       "estimate": "40k+",
       "name": "Ruina Remake"
     },
@@ -75,7 +75,7 @@
       "name": "SACRATA"
     },
     "3453420": {
-      "rank": 5119,
+      "rank": 5121,
       "estimate": "<7k",
       "name": "Shroud of Gloom"
     },
@@ -85,12 +85,12 @@
       "name": "AfterQuest"
     },
     "3512280": {
-      "rank": 3999,
+      "rank": 3998,
       "estimate": "<7k",
       "name": "WILDERLOCKE"
     },
     "3552590": {
-      "rank": 4128,
+      "rank": 4130,
       "estimate": "<7k",
       "name": "Animal Bakery"
     },
@@ -100,7 +100,7 @@
       "name": "Escape the Scam Compound"
     },
     "3806350": {
-      "rank": 1770,
+      "rank": 1772,
       "estimate": "15k+",
       "name": "Harventure"
     },
@@ -110,7 +110,7 @@
       "name": "Dark Craft"
     },
     "3986120": {
-      "rank": 5465,
+      "rank": 5466,
       "estimate": "<7k",
       "name": "The Goddess's Will"
     },
@@ -130,12 +130,12 @@
       "name": "RuneKeeper"
     },
     "4556830": {
-      "rank": 2763,
+      "rank": 2765,
       "estimate": "7k+",
       "name": "Monster Park Tycoon"
     },
     "4908460": {
-      "rank": 1082,
+      "rank": 1081,
       "estimate": "25k+",
       "name": "Flame and Blame"
     },
@@ -143,6 +143,11 @@
       "rank": 4596,
       "estimate": "<7k",
       "name": "CASHKET"
+    },
+    "5857750": {
+      "rank": 5242,
+      "estimate": "<7k",
+      "name": "Resident Evil Requiem - Echoes of Spencer"
     }
   }
 }
