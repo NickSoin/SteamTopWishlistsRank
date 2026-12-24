@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-24T12:48:35.466Z",
-  "entryCount": 41,
+  "updatedAt": "2026-12-24T20:55:06.414Z",
+  "entryCount": 42,
   "entries": {
     "939960": {
       "rank": 17,
@@ -221,6 +221,13 @@
       "estimate": "7k+",
       "name": "Jigokuraku: BATTLE IN HELL'S PARADISE",
       "releaseDate": "2026-07-09",
+      "source": "tracked"
+    },
+    "4410960": {
+      "rank": 1203,
+      "estimate": "25k+",
+      "name": "Nurtale Nesche",
+      "releaseDate": "2026-12-24",
       "source": "tracked"
     },
     "4444510": {

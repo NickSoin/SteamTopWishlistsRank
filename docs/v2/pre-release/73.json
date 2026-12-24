@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-24T12:48:35.466Z",
-  "entryCount": 38,
+  "updatedAt": "2026-12-24T20:55:06.414Z",
+  "entryCount": 39,
   "entries": {
     "427940": {
       "rank": 24,
@@ -240,6 +240,13 @@
       "estimate": "<7k",
       "name": "Garisani Detective Agency",
       "releaseDate": "2026-07-14",
+      "source": "tracked"
+    },
+    "4600910": {
+      "rank": 3365,
+      "estimate": "<7k",
+      "name": "Dendron 64",
+      "releaseDate": "2026-12-24",
       "source": "tracked"
     },
     "4604330": {

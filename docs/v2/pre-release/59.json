@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-24T12:48:35.466Z",
-  "entryCount": 46,
+  "updatedAt": "2026-12-24T20:55:06.414Z",
+  "entryCount": 47,
   "entries": {
     "601360": {
       "rank": 122,
@@ -319,6 +319,13 @@
       "estimate": "7k+",
       "name": "Idle Startup",
       "releaseDate": "2026-06-21",
+      "source": "tracked"
+    },
+    "4843520": {
+      "rank": 3154,
+      "estimate": "<7k",
+      "name": "I Refuse the Bad Ending for fear of Muscle Loss",
+      "releaseDate": "2026-12-24",
       "source": "tracked"
     },
     "5342930": {

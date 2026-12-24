@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-24T12:48:35.466Z",
-  "entryCount": 46,
+  "updatedAt": "2026-12-24T20:55:06.414Z",
+  "entryCount": 47,
   "entries": {
     "780310": {
       "rank": 16,
@@ -272,6 +272,13 @@
       "estimate": "25k+",
       "name": "Love or Lust Beach Stories",
       "releaseDate": "2026-10-30",
+      "source": "tracked"
+    },
+    "3842330": {
+      "rank": 8763,
+      "estimate": "<7k",
+      "name": "Dungeon Dreams Wanderers",
+      "releaseDate": "2026-12-24",
       "source": "tracked"
     },
     "3983860": {

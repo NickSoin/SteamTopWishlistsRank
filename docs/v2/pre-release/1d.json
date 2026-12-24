@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-24T12:48:35.466Z",
-  "entryCount": 39,
+  "updatedAt": "2026-12-24T20:55:06.414Z",
+  "entryCount": 40,
   "entries": {
     "666150": {
       "rank": 48,
@@ -170,6 +170,13 @@
       "estimate": "<7k",
       "name": "Homeostasis",
       "releaseDate": "2026-08-10",
+      "source": "tracked"
+    },
+    "3868160": {
+      "rank": 1639,
+      "estimate": "15k+",
+      "name": "The Mortal",
+      "releaseDate": "2026-12-24",
       "source": "tracked"
     },
     "4047160": {
