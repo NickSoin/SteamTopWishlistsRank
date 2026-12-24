@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-24T00:44:37.059Z",
-  "entryCount": 50,
+  "updatedAt": "2026-12-24T12:48:35.466Z",
+  "entryCount": 51,
   "entries": {
     "1112390": {
       "rank": 3117,
@@ -338,6 +338,13 @@
       "estimate": "<7k",
       "name": "School Owner Simulator",
       "releaseDate": "2026-12-17",
+      "source": "tracked"
+    },
+    "4942400": {
+      "rank": 5683,
+      "estimate": "<7k",
+      "name": "RAIDEN FIGHTERS REMIX COLLECTION",
+      "releaseDate": "2026-12-24",
       "source": "tracked"
     },
     "5040220": {

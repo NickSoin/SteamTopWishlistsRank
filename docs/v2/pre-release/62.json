@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-24T00:44:37.059Z",
-  "entryCount": 44,
+  "updatedAt": "2026-12-24T12:48:35.466Z",
+  "entryCount": 45,
   "entries": {
     "261550": {
       "rank": 7,
@@ -312,6 +312,13 @@
       "estimate": "40k+",
       "name": "Groundwork Simulator",
       "releaseDate": "2026-10-22",
+      "source": "tracked"
+    },
+    "5669360": {
+      "rank": 3522,
+      "estimate": "<7k",
+      "name": "Zombie Rapture Blue",
+      "releaseDate": "2026-12-23",
       "source": "tracked"
     }
   }

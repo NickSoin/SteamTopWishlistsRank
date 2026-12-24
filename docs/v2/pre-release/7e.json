@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-24T00:44:37.059Z",
-  "entryCount": 33,
+  "updatedAt": "2026-12-24T12:48:35.466Z",
+  "entryCount": 34,
   "entries": {
     "580640": {
       "rank": 369,
@@ -219,6 +219,13 @@
       "estimate": "<7k",
       "name": "Just Weeding",
       "releaseDate": "2026-11-26",
+      "source": "tracked"
+    },
+    "5444680": {
+      "rank": 4265,
+      "estimate": "<7k",
+      "name": "Catgirl Fantasy: Oath of the Night Sky",
+      "releaseDate": "2026-12-24",
       "source": "tracked"
     },
     "5458740": {

@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-24T00:44:37.059Z",
-  "entryCount": 52,
+  "updatedAt": "2026-12-24T12:48:35.466Z",
+  "entryCount": 53,
   "entries": {
     "529340": {
       "rank": 19,
@@ -370,6 +370,13 @@
       "estimate": "<7k",
       "name": "Football Academy Simulator",
       "releaseDate": "2026-11-06",
+      "source": "tracked"
+    },
+    "5184500": {
+      "rank": 3412,
+      "estimate": "<7k",
+      "name": "F-2 MISSIONS: CASE ONE",
+      "releaseDate": "2026-12-23",
       "source": "tracked"
     }
   }

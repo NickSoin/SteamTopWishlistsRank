@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-24T00:44:37.059Z",
-  "entryCount": 46,
+  "updatedAt": "2026-12-24T12:48:35.466Z",
+  "entryCount": 47,
   "entries": {
     "914890": {
       "rank": 644,
@@ -312,6 +312,13 @@
       "estimate": "<7k",
       "name": "Patience Balls",
       "releaseDate": "2026-11-12",
+      "source": "tracked"
+    },
+    "4986590": {
+      "rank": 2984,
+      "estimate": "7k+",
+      "name": "CAPITALIUM",
+      "releaseDate": "2026-12-24",
       "source": "tracked"
     },
     "5076560": {

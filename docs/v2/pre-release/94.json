@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-24T00:44:37.059Z",
-  "entryCount": 40,
+  "updatedAt": "2026-12-24T12:48:35.466Z",
+  "entryCount": 41,
   "entries": {
     "1209470": {
       "rank": 50,
@@ -235,6 +235,13 @@
       "estimate": "40k+",
       "name": "Nothing To Declare",
       "releaseDate": "2026-07-25",
+      "source": "tracked"
+    },
+    "3934280": {
+      "rank": 7371,
+      "estimate": "<7k",
+      "name": "Pledged to a Princess",
+      "releaseDate": "2026-12-24",
       "source": "tracked"
     },
     "4404070": {

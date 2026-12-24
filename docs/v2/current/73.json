@@ -1,11 +1,11 @@
 {
   "schemaVersion": 2,
   "kind": "current",
-  "updatedAt": "2026-12-24T00:44:37.059Z",
-  "entryCount": 21,
+  "updatedAt": "2026-12-24T12:48:35.466Z",
+  "entryCount": 22,
   "entries": {
     "649560": {
-      "rank": 2879,
+      "rank": 2883,
       "estimate": "7k+",
       "name": "L.A.P.D. 2195"
     },
@@ -15,7 +15,7 @@
       "name": "WRAITH OPS"
     },
     "1355680": {
-      "rank": 5608,
+      "rank": 5614,
       "estimate": "<7k",
       "name": "Ardent Seas"
     },
@@ -25,17 +25,17 @@
       "name": "Himig"
     },
     "1547010": {
-      "rank": 3150,
+      "rank": 3153,
       "estimate": "<7k",
       "name": "NEET"
     },
     "1999930": {
-      "rank": 1110,
+      "rank": 1111,
       "estimate": "25k+",
       "name": "Never's End"
     },
     "2615420": {
-      "rank": 2082,
+      "rank": 2085,
       "estimate": "7k+",
       "name": "Portal: Ambition"
     },
@@ -50,22 +50,22 @@
       "name": "Catly"
     },
     "3008890": {
-      "rank": 4587,
+      "rank": 4588,
       "estimate": "<7k",
       "name": "Rolus in the Outskirts"
     },
     "3009440": {
-      "rank": 2254,
+      "rank": 2255,
       "estimate": "7k+",
       "name": "Dungeon Baller"
     },
     "3069820": {
-      "rank": 5317,
+      "rank": 5322,
       "estimate": "<7k",
       "name": "Good News"
     },
     "3398670": {
-      "rank": 5005,
+      "rank": 5007,
       "estimate": "<7k",
       "name": "Ripple Park"
     },
@@ -75,12 +75,12 @@
       "name": "P.O.N."
     },
     "3951190": {
-      "rank": 2694,
+      "rank": 2695,
       "estimate": "7k+",
       "name": "High On Life VR"
     },
     "4162780": {
-      "rank": 2016,
+      "rank": 2019,
       "estimate": "7k+",
       "name": "Demon Love Origins"
     },
@@ -90,24 +90,29 @@
       "name": "Muramasa: Revenant Blades"
     },
     "4300540": {
-      "rank": 3243,
+      "rank": 3246,
       "estimate": "<7k",
       "name": "The Demon Party"
     },
     "4476320": {
-      "rank": 2878,
+      "rank": 2880,
       "estimate": "7k+",
       "name": "Feed The Void"
     },
     "4600910": {
-      "rank": 3376,
+      "rank": 3365,
       "estimate": "<7k",
       "name": "Dendron 64"
     },
     "5039320": {
-      "rank": 4323,
+      "rank": 4329,
       "estimate": "<7k",
       "name": "Saturn 94"
+    },
+    "5764910": {
+      "rank": 5495,
+      "estimate": "<7k",
+      "name": "Dez Mil (10,000)"
     }
   }
 }
