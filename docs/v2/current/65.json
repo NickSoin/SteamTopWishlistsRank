@@ -1,26 +1,26 @@
 {
   "schemaVersion": 2,
   "kind": "current",
-  "updatedAt": "2026-12-23T17:37:08.052Z",
-  "entryCount": 25,
+  "updatedAt": "2026-12-24T00:44:37.059Z",
+  "entryCount": 26,
   "entries": {
     "748250": {
-      "rank": 4488,
+      "rank": 4478,
       "estimate": "<7k",
       "name": "Hellsplit: Labyrinth"
     },
     "1061280": {
-      "rank": 1793,
+      "rank": 1795,
       "estimate": "15k+",
       "name": "Plastic Love"
     },
     "1279500": {
-      "rank": 5391,
+      "rank": 5389,
       "estimate": "<7k",
       "name": "Nine Chronicles"
     },
     "1292510": {
-      "rank": 1855,
+      "rank": 1857,
       "estimate": "15k+",
       "name": "Everstorm"
     },
@@ -30,17 +30,22 @@
       "name": "Determinant"
     },
     "1628120": {
-      "rank": 5165,
+      "rank": 5164,
       "estimate": "<7k",
       "name": "Rollers of the Realm: Reunion"
     },
     "1806210": {
-      "rank": 5818,
+      "rank": 5815,
       "estimate": "<7k",
       "name": "Spellcraft"
     },
+    "2560540": {
+      "rank": 5298,
+      "estimate": "<7k",
+      "name": "Historia Realis: Rome"
+    },
     "2651390": {
-      "rank": 2183,
+      "rank": 2180,
       "estimate": "7k+",
       "name": "Fallen Elf:Darklight Tower"
     },
@@ -55,17 +60,17 @@
       "name": "Fable"
     },
     "3200520": {
-      "rank": 5683,
+      "rank": 5680,
       "estimate": "<7k",
       "name": "Banban's Garten: Distorting Clay"
     },
     "3296970": {
-      "rank": 3679,
+      "rank": 3677,
       "estimate": "<7k",
       "name": "Häxeri"
     },
     "3325610": {
-      "rank": 2540,
+      "rank": 2542,
       "estimate": "7k+",
       "name": "IDET"
     },
@@ -75,12 +80,12 @@
       "name": "Tomb Raider: Legacy of Atlantis"
     },
     "3581140": {
-      "rank": 3279,
+      "rank": 3283,
       "estimate": "<7k",
       "name": "Clockwork Maiden"
     },
     "3591390": {
-      "rank": 3531,
+      "rank": 3527,
       "estimate": "<7k",
       "name": "Vivi and the Magical Island"
     },
@@ -95,38 +100,38 @@
       "name": "Demonbane: Ascension"
     },
     "4151050": {
-      "rank": 3249,
+      "rank": 3248,
       "estimate": "<7k",
       "name": "Divided Empire: SENGOKU"
     },
     "4279750": {
-      "rank": 2502,
+      "rank": 2501,
       "estimate": "7k+",
       "name": "Magic Academy"
     },
     "4348630": {
-      "rank": 5808,
+      "rank": 5804,
       "estimate": "<7k",
       "name": "Bus Station Simulator"
     },
     "5037250": {
-      "rank": 3860,
+      "rank": 3856,
       "estimate": "<7k",
       "name": "CASE: Animatronics Redux"
     },
     "5060540": {
-      "rank": 2550,
+      "rank": 2541,
       "estimate": "7k+",
       "name": "Project 1815"
     },
     "5092570": {
-      "rank": 862,
+      "rank": 861,
       "estimate": "40k+",
       "name": "Bay 12: Mech Repair"
     },
     "5857780": {
-      "rank": 3130,
-      "estimate": "<7k",
+      "rank": 2485,
+      "estimate": "7k+",
       "name": "Resident Evil Requiem - Anniversary Kit"
     }
   }

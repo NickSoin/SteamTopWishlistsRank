@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-23T17:37:08.052Z",
-  "entryCount": 47,
+  "updatedAt": "2026-12-24T00:44:37.059Z",
+  "entryCount": 48,
   "entries": {
     "1273260": {
       "rank": 1227,
@@ -260,6 +260,13 @@
       "estimate": "25k+",
       "name": "吾皇万岁",
       "releaseDate": "2026-06-05",
+      "source": "tracked"
+    },
+    "3907570": {
+      "rank": 1496,
+      "estimate": "25k+",
+      "name": "Silent Authority: Blood & Bourbon",
+      "releaseDate": "2026-12-23",
       "source": "tracked"
     },
     "3950130": {

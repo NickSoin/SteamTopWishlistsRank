@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-23T17:37:08.052Z",
-  "entryCount": 40,
+  "updatedAt": "2026-12-24T00:44:37.059Z",
+  "entryCount": 41,
   "entries": {
     "423640": {
       "rank": 509,
@@ -193,6 +193,13 @@
       "estimate": "<7k",
       "name": "FlowerBots",
       "releaseDate": "2026-12-08",
+      "source": "tracked"
+    },
+    "3919900": {
+      "rank": 954,
+      "estimate": "40k+",
+      "name": "Dead Zone Revive",
+      "releaseDate": "2026-12-23",
       "source": "tracked"
     },
     "4063080": {
