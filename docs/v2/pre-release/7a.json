@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-25T06:45:42.340Z",
-  "entryCount": 44,
+  "updatedAt": "2026-12-25T17:30:55.658Z",
+  "entryCount": 45,
   "entries": {
     "1219240": {
       "rank": 736,
@@ -19,6 +19,13 @@
       "name": "Greak: Memories of Azur",
       "releaseDate": "2021-08-17",
       "source": "historical"
+    },
+    "1361330": {
+      "rank": 4431,
+      "estimate": "<7k",
+      "name": "Симулятор Бухания Online",
+      "releaseDate": "2026-12-25",
+      "source": "tracked"
     },
     "1383150": {
       "rank": 806,

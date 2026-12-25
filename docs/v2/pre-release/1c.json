@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-25T06:45:42.340Z",
-  "entryCount": 35,
+  "updatedAt": "2026-12-25T17:30:55.658Z",
+  "entryCount": 36,
   "entries": {
     "897450": {
       "rank": 15,
@@ -212,6 +212,13 @@
       "estimate": "<7k",
       "name": "Smile Protocol",
       "releaseDate": "2026-08-07",
+      "source": "tracked"
+    },
+    "4651180": {
+      "rank": 3789,
+      "estimate": "<7k",
+      "name": "Virtual Karting",
+      "releaseDate": "2026-12-25",
       "source": "tracked"
     },
     "4734560": {

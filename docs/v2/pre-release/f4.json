@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-25T06:45:42.340Z",
-  "entryCount": 49,
+  "updatedAt": "2026-12-25T17:30:55.658Z",
+  "entryCount": 50,
   "entries": {
     "858820": {
       "rank": 1,
@@ -275,6 +275,13 @@
       "estimate": "80k+",
       "name": "YOU ARE THE MONSTER",
       "releaseDate": "2026-06-18",
+      "source": "tracked"
+    },
+    "4028630": {
+      "rank": 7476,
+      "estimate": "<7k",
+      "name": "Hadal",
+      "releaseDate": "2026-12-25",
       "source": "tracked"
     },
     "4237210": {
