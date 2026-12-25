@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-24T20:55:06.414Z",
-  "entryCount": 28,
+  "updatedAt": "2026-12-25T06:45:42.340Z",
+  "entryCount": 29,
   "entries": {
     "1167820": {
       "rank": 635,
@@ -200,6 +200,13 @@
       "estimate": "25k+",
       "name": "HOOD",
       "releaseDate": "2026-11-27",
+      "source": "tracked"
+    },
+    "5526900": {
+      "rank": 2221,
+      "estimate": "7k+",
+      "name": "Blood Axe",
+      "releaseDate": "2026-12-24",
       "source": "tracked"
     }
   }

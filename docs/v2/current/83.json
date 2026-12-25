@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "current",
-  "updatedAt": "2026-12-24T20:55:06.414Z",
-  "entryCount": 26,
+  "updatedAt": "2026-12-25T06:45:42.340Z",
+  "entryCount": 27,
   "entries": {
     "1373910": {
       "rank": 73,
@@ -10,12 +10,12 @@
       "name": "Anvil Empires"
     },
     "1521010": {
-      "rank": 4775,
+      "rank": 4779,
       "estimate": "<7k",
       "name": "Pigglet in Mrs. Big Bad Werewolf"
     },
     "1576780": {
-      "rank": 1800,
+      "rank": 1803,
       "estimate": "15k+",
       "name": "WWII Online: Chokepoint"
     },
@@ -35,7 +35,7 @@
       "name": "SacriFire"
     },
     "1670080": {
-      "rank": 3884,
+      "rank": 3887,
       "estimate": "<7k",
       "name": "Tiny Room Stories: Rift Escape"
     },
@@ -45,7 +45,7 @@
       "name": "EXOCIDE"
     },
     "1735880": {
-      "rank": 1826,
+      "rank": 1827,
       "estimate": "15k+",
       "name": "Drake Frontier"
     },
@@ -55,17 +55,17 @@
       "name": "Luminous Nights"
     },
     "2500690": {
-      "rank": 2942,
+      "rank": 2940,
       "estimate": "7k+",
       "name": "Dumbriel: Magnificent Adventure in Hell"
     },
     "2715540": {
-      "rank": 36,
+      "rank": 34,
       "estimate": "600k+",
       "name": "STAR WARS: Knights of the Old Republic Remake™"
     },
     "3449440": {
-      "rank": 3540,
+      "rank": 3538,
       "estimate": "<7k",
       "name": "Bishojo Mangekyo Ibun Snow Woman"
     },
@@ -75,12 +75,12 @@
       "name": "Inquisitor Shepherd"
     },
     "3982150": {
-      "rank": 5604,
+      "rank": 5603,
       "estimate": "<7k",
       "name": "Low Level Hunters"
     },
     "4085850": {
-      "rank": 3695,
+      "rank": 3696,
       "estimate": "<7k",
       "name": "Tokyo Outbreak: Zero"
     },
@@ -90,12 +90,12 @@
       "name": "President's Ambition-Project Beauty-R"
     },
     "4187860": {
-      "rank": 2712,
+      "rank": 2713,
       "estimate": "7k+",
       "name": "Sunday Scaries"
     },
     "4203890": {
-      "rank": 2137,
+      "rank": 2139,
       "estimate": "7k+",
       "name": "Pirate Panic!"
     },
@@ -105,22 +105,22 @@
       "name": "Midnight Watcher: Village"
     },
     "4492740": {
-      "rank": 1230,
+      "rank": 1229,
       "estimate": "25k+",
       "name": "Flipwitch - Temples of Temptation"
     },
     "4508230": {
-      "rank": 1851,
+      "rank": 1850,
       "estimate": "15k+",
       "name": "Fallbearers"
     },
     "4584160": {
-      "rank": 5121,
+      "rank": 5125,
       "estimate": "<7k",
       "name": "Deck of Potential"
     },
     "4669960": {
-      "rank": 336,
+      "rank": 337,
       "estimate": "80k+",
       "name": "Dungeon Lurker"
     },
@@ -130,9 +130,14 @@
       "name": "Horn Of Africa"
     },
     "5257300": {
-      "rank": 2257,
+      "rank": 2228,
       "estimate": "7k+",
       "name": "Puddle Pond: Mouse Fishing"
+    },
+    "5631960": {
+      "rank": 5703,
+      "estimate": "<7k",
+      "name": "DeadBit: Extraction"
     }
   }
 }

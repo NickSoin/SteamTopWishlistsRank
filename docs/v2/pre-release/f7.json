@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-24T20:55:06.414Z",
-  "entryCount": 31,
+  "updatedAt": "2026-12-25T06:45:42.340Z",
+  "entryCount": 32,
   "entries": {
     "1071140": {
       "rank": 202,
@@ -184,6 +184,13 @@
       "estimate": "<7k",
       "name": "In Search of Freedom",
       "releaseDate": "2026-08-29",
+      "source": "tracked"
+    },
+    "4172060": {
+      "rank": 1849,
+      "estimate": "15k+",
+      "name": "DRAMAtical Murder re:code NITRO ARCHIVE",
+      "releaseDate": "2026-12-24",
       "source": "tracked"
     },
     "4247230": {
