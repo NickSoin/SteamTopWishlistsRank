@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-26T00:18:39.105Z",
-  "entryCount": 46,
+  "updatedAt": "2026-12-26T06:45:19.606Z",
+  "entryCount": 47,
   "entries": {
     "743380": {
       "rank": 664,
@@ -317,6 +317,13 @@
       "estimate": "<7k",
       "name": "Scavenge Protocol",
       "releaseDate": "2026-08-01",
+      "source": "tracked"
+    },
+    "4908860": {
+      "rank": 4900,
+      "estimate": "<7k",
+      "name": "Kanade Escape",
+      "releaseDate": "2026-12-25",
       "source": "tracked"
     },
     "5076320": {
