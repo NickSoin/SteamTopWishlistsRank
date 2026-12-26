@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-25T17:30:55.658Z",
-  "entryCount": 34,
+  "updatedAt": "2026-12-26T00:18:39.105Z",
+  "entryCount": 35,
   "entries": {
     "230210": {
       "rank": 15,
@@ -242,6 +242,13 @@
       "estimate": "<7k",
       "name": "NEOVERSE 2: Companion Star",
       "releaseDate": "2026-12-15",
+      "source": "tracked"
+    },
+    "5429600": {
+      "rank": 4313,
+      "estimate": "<7k",
+      "name": "Sea Adventure",
+      "releaseDate": "2026-12-25",
       "source": "tracked"
     }
   }

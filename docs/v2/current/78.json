@@ -1,11 +1,11 @@
 {
   "schemaVersion": 2,
   "kind": "current",
-  "updatedAt": "2026-12-25T17:30:55.658Z",
-  "entryCount": 17,
+  "updatedAt": "2026-12-26T00:18:39.105Z",
+  "entryCount": 18,
   "entries": {
     "1536910": {
-      "rank": 3346,
+      "rank": 3345,
       "estimate": "<7k",
       "name": "Snow Plow"
     },
@@ -15,12 +15,12 @@
       "name": "Alien Deathstorm"
     },
     "2617870": {
-      "rank": 3424,
+      "rank": 3428,
       "estimate": "<7k",
       "name": "PSYCHOFINGER"
     },
     "2706790": {
-      "rank": 2352,
+      "rank": 2353,
       "estimate": "7k+",
       "name": "Quantic River"
     },
@@ -30,22 +30,22 @@
       "name": "Game Quest: The Backlog Battler"
     },
     "3489070": {
-      "rank": 4511,
+      "rank": 4514,
       "estimate": "<7k",
       "name": "Cozy Beach"
     },
     "3584290": {
-      "rank": 3455,
+      "rank": 3454,
       "estimate": "<7k",
       "name": "Falling Undercover: Nox Syndicate"
     },
     "3617080": {
-      "rank": 4997,
+      "rank": 4998,
       "estimate": "<7k",
       "name": "Short Short Fictions"
     },
     "3652160": {
-      "rank": 4960,
+      "rank": 4963,
       "estimate": "<7k",
       "name": "Glowing Lamps"
     },
@@ -60,22 +60,22 @@
       "name": "Rogue Rollers"
     },
     "4036130": {
-      "rank": 3880,
+      "rank": 3877,
       "estimate": "<7k",
       "name": "Mecha Force"
     },
     "4278840": {
-      "rank": 4409,
+      "rank": 4414,
       "estimate": "<7k",
       "name": "Call The Exterminator"
     },
     "4553110": {
-      "rank": 5261,
+      "rank": 5260,
       "estimate": "<7k",
       "name": "NEVER LOOK BACK"
     },
     "4724190": {
-      "rank": 4393,
+      "rank": 4396,
       "estimate": "<7k",
       "name": "Into the Planet's Flesh"
     },
@@ -85,9 +85,14 @@
       "name": "Roco Kingdom"
     },
     "5275640": {
-      "rank": 4605,
+      "rank": 4607,
       "estimate": "<7k",
       "name": "Heroes Never Die"
+    },
+    "5661920": {
+      "rank": 5809,
+      "estimate": "<7k",
+      "name": "Hellcat Crisis: Bunny Warfare"
     }
   }
 }

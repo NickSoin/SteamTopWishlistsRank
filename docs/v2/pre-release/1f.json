@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-25T17:30:55.658Z",
-  "entryCount": 55,
+  "updatedAt": "2026-12-26T00:18:39.105Z",
+  "entryCount": 56,
   "entries": {
     "830540": {
       "rank": 1466,
@@ -388,6 +388,13 @@
       "estimate": "<7k",
       "name": "LYSSA: Goddess of Rage",
       "releaseDate": "2026-12-04",
+      "source": "tracked"
+    },
+    "5288740": {
+      "rank": 1363,
+      "estimate": "25k+",
+      "name": "Lumi: A Cat in the Mist",
+      "releaseDate": "2026-12-25",
       "source": "tracked"
     },
     "5478910": {

@@ -1,21 +1,21 @@
 {
   "schemaVersion": 2,
   "kind": "current",
-  "updatedAt": "2026-12-25T17:30:55.658Z",
-  "entryCount": 13,
+  "updatedAt": "2026-12-26T00:18:39.105Z",
+  "entryCount": 14,
   "entries": {
     "1593010": {
-      "rank": 556,
+      "rank": 558,
       "estimate": "40k+",
       "name": "The Store is Closed"
     },
     "1607300": {
-      "rank": 4298,
+      "rank": 4302,
       "estimate": "<7k",
       "name": "March March!"
     },
     "1621890": {
-      "rank": 5793,
+      "rank": 5789,
       "estimate": "<7k",
       "name": "Serial Killer Life"
     },
@@ -25,7 +25,7 @@
       "name": "NAME OF THE WILL"
     },
     "2319400": {
-      "rank": 5512,
+      "rank": 5513,
       "estimate": "<7k",
       "name": "Rootown"
     },
@@ -35,17 +35,17 @@
       "name": "Zero Losses"
     },
     "2657580": {
-      "rank": 4799,
+      "rank": 4800,
       "estimate": "<7k",
       "name": "Anterris"
     },
     "3836490": {
-      "rank": 1591,
+      "rank": 1590,
       "estimate": "15k+",
       "name": "Lead The Dragon"
     },
     "4074370": {
-      "rank": 5108,
+      "rank": 5110,
       "estimate": "<7k",
       "name": "Zupay: Shadows of Independence"
     },
@@ -60,14 +60,19 @@
       "name": "Arise Dark Lord"
     },
     "5074630": {
-      "rank": 4821,
+      "rank": 4820,
       "estimate": "<7k",
       "name": "Fleshgrinder"
     },
     "5133580": {
-      "rank": 1540,
+      "rank": 1538,
       "estimate": "15k+",
       "name": "ZOMBILLIONAIRE"
+    },
+    "5590860": {
+      "rank": 5824,
+      "estimate": "<7k",
+      "name": "Hose to Mars"
     }
   }
 }
