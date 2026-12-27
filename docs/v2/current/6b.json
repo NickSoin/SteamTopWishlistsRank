@@ -1,11 +1,11 @@
 {
   "schemaVersion": 2,
   "kind": "current",
-  "updatedAt": "2026-12-26T16:58:50.998Z",
-  "entryCount": 23,
+  "updatedAt": "2026-12-26T23:57:48.179Z",
+  "entryCount": 24,
   "entries": {
     "463940": {
-      "rank": 5156,
+      "rank": 5158,
       "estimate": "<7k",
       "name": "Shadow Over Isolation"
     },
@@ -20,12 +20,12 @@
       "name": "Taxi Simulator"
     },
     "1179020": {
-      "rank": 1455,
+      "rank": 1456,
       "estimate": "25k+",
       "name": "Red Frost"
     },
     "2388920": {
-      "rank": 3537,
+      "rank": 3538,
       "estimate": "<7k",
       "name": "Soulers"
     },
@@ -35,17 +35,17 @@
       "name": "Construction Simulator: Evolution"
     },
     "2783280": {
-      "rank": 2069,
+      "rank": 2068,
       "estimate": "7k+",
       "name": "Cat Secretary"
     },
     "2898700": {
-      "rank": 4062,
+      "rank": 4064,
       "estimate": "<7k",
       "name": "Wanna Sleep All Day,But"
     },
     "2932260": {
-      "rank": 886,
+      "rank": 887,
       "estimate": "40k+",
       "name": "Trine 6: Together in Time"
     },
@@ -55,32 +55,37 @@
       "name": "Horny Kingdom"
     },
     "3429280": {
-      "rank": 1685,
+      "rank": 1689,
       "estimate": "15k+",
       "name": "ATOM RPG 2"
     },
     "3605330": {
-      "rank": 5054,
+      "rank": 5053,
       "estimate": "<7k",
       "name": "Grand Mountain Adventure 2"
     },
     "3693430": {
-      "rank": 5734,
+      "rank": 5742,
       "estimate": "<7k",
       "name": "Formula of the witch: be with light"
     },
     "3764040": {
-      "rank": 5821,
+      "rank": 5831,
       "estimate": "<7k",
       "name": "Plush Time"
     },
     "3875670": {
-      "rank": 2714,
+      "rank": 2717,
       "estimate": "7k+",
       "name": "Winemaker Simulator"
     },
+    "4289470": {
+      "rank": 4103,
+      "estimate": "<7k",
+      "name": "DREAMTONE"
+    },
     "4498500": {
-      "rank": 2282,
+      "rank": 2284,
       "estimate": "7k+",
       "name": "Kopno: Blightfall"
     },
@@ -90,17 +95,17 @@
       "name": "Guilty or Not"
     },
     "4972950": {
-      "rank": 4890,
+      "rank": 4894,
       "estimate": "<7k",
       "name": "Lootdeck"
     },
     "4979450": {
-      "rank": 2116,
+      "rank": 2109,
       "estimate": "7k+",
       "name": "SALVARE"
     },
     "5024450": {
-      "rank": 4318,
+      "rank": 4324,
       "estimate": "<7k",
       "name": "Callsign: Stargazer"
     },
@@ -110,13 +115,13 @@
       "name": "Highways & Co."
     },
     "5407220": {
-      "rank": 5480,
+      "rank": 5418,
       "estimate": "<7k",
       "name": "Patternbook"
     },
     "5626230": {
-      "rank": 2048,
-      "estimate": "7k+",
+      "rank": 1958,
+      "estimate": "15k+",
       "name": "Lust & Lead"
     }
   }

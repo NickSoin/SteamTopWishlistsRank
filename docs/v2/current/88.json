@@ -1,31 +1,31 @@
 {
   "schemaVersion": 2,
   "kind": "current",
-  "updatedAt": "2026-12-26T16:58:50.998Z",
-  "entryCount": 23,
+  "updatedAt": "2026-12-26T23:57:48.179Z",
+  "entryCount": 24,
   "entries": {
     "765700": {
-      "rank": 4283,
+      "rank": 4289,
       "estimate": "<7k",
       "name": "Tactical Galactical"
     },
     "1570660": {
-      "rank": 5365,
+      "rank": 5367,
       "estimate": "<7k",
       "name": "Medieval Apocalypse"
     },
     "1619660": {
-      "rank": 5001,
+      "rank": 5002,
       "estimate": "<7k",
       "name": "Kambulin"
     },
     "2135000": {
-      "rank": 3535,
+      "rank": 3536,
       "estimate": "<7k",
       "name": "Norigin"
     },
     "2559110": {
-      "rank": 3873,
+      "rank": 3875,
       "estimate": "<7k",
       "name": "Spiral Clicker 2"
     },
@@ -35,37 +35,37 @@
       "name": "Zarya"
     },
     "2817120": {
-      "rank": 4434,
+      "rank": 4438,
       "estimate": "<7k",
       "name": "Substrata"
     },
     "3004280": {
-      "rank": 1692,
+      "rank": 1695,
       "estimate": "15k+",
       "name": "World of Magic: Rise of Magic"
     },
     "3050090": {
-      "rank": 742,
+      "rank": 743,
       "estimate": "40k+",
       "name": "Thalassomania"
     },
     "3097730": {
-      "rank": 1869,
+      "rank": 1870,
       "estimate": "15k+",
       "name": "Re:VER PROJECT -TOKYO-"
     },
     "3143530": {
-      "rank": 2173,
+      "rank": 2175,
       "estimate": "7k+",
       "name": "Shadow Project"
     },
     "3241270": {
-      "rank": 3903,
+      "rank": 3905,
       "estimate": "<7k",
       "name": "Into the Void"
     },
     "3299820": {
-      "rank": 1212,
+      "rank": 1213,
       "estimate": "25k+",
       "name": "Gretel & Hansel"
     },
@@ -75,12 +75,12 @@
       "name": "Backroom Cleaners"
     },
     "3451790": {
-      "rank": 2967,
+      "rank": 2945,
       "estimate": "7k+",
       "name": "ALL LIGHT IS GONE"
     },
     "3642020": {
-      "rank": 2999,
+      "rank": 3000,
       "estimate": "7k+",
       "name": "El Paso, Elsewhere 2"
     },
@@ -90,7 +90,7 @@
       "name": "Westlanders"
     },
     "4090310": {
-      "rank": 790,
+      "rank": 791,
       "estimate": "40k+",
       "name": "Primal Repairs"
     },
@@ -100,24 +100,29 @@
       "name": "ALATURKA"
     },
     "4278970": {
-      "rank": 485,
+      "rank": 486,
       "estimate": "80k+",
       "name": "Bad Magpie"
     },
     "4466430": {
-      "rank": 1268,
+      "rank": 1264,
       "estimate": "25k+",
       "name": "Caspian's Quest"
     },
     "4697700": {
-      "rank": 4108,
+      "rank": 4029,
       "estimate": "<7k",
       "name": "Battlefield Rats"
     },
     "5539850": {
-      "rank": 5761,
+      "rank": 5705,
       "estimate": "<7k",
       "name": "Road To Zero"
+    },
+    "5661850": {
+      "rank": 5825,
+      "estimate": "<7k",
+      "name": "Unfallen"
     }
   }
 }

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 2,
   "kind": "current",
-  "updatedAt": "2026-12-26T16:58:50.998Z",
-  "entryCount": 25,
+  "updatedAt": "2026-12-26T23:57:48.179Z",
+  "entryCount": 26,
   "entries": {
     "811760": {
-      "rank": 953,
+      "rank": 955,
       "estimate": "40k+",
       "name": "The Last Exterminator"
     },
@@ -15,7 +15,7 @@
       "name": "Wild Life"
     },
     "1187640": {
-      "rank": 1450,
+      "rank": 1451,
       "estimate": "25k+",
       "name": "Totemic"
     },
@@ -25,32 +25,32 @@
       "name": "Housebreaker"
     },
     "1695530": {
-      "rank": 2519,
+      "rank": 2520,
       "estimate": "7k+",
       "name": "Seen 2"
     },
     "1702630": {
-      "rank": 3647,
+      "rank": 3648,
       "estimate": "<7k",
       "name": "Arcadian Rift"
     },
     "2524200": {
-      "rank": 1342,
+      "rank": 1344,
       "estimate": "25k+",
       "name": "KILLA"
     },
     "2606300": {
-      "rank": 3899,
+      "rank": 3900,
       "estimate": "<7k",
       "name": "Sticker Kittens"
     },
     "2941630": {
-      "rank": 2323,
+      "rank": 2326,
       "estimate": "7k+",
       "name": "Dungeons and Dining Tables"
     },
     "2976470": {
-      "rank": 4625,
+      "rank": 4627,
       "estimate": "<7k",
       "name": "Shape Sender Deluxe"
     },
@@ -65,17 +65,17 @@
       "name": "Earths Edge"
     },
     "3162900": {
-      "rank": 1660,
+      "rank": 1664,
       "estimate": "15k+",
       "name": "Return to Zeroes"
     },
     "3287720": {
-      "rank": 5241,
+      "rank": 5244,
       "estimate": "<7k",
       "name": "ELISSA ：Body in the bedroom"
     },
     "3305750": {
-      "rank": 2285,
+      "rank": 2286,
       "estimate": "7k+",
       "name": "TIMEMOON"
     },
@@ -85,7 +85,7 @@
       "name": "I Have No Change"
     },
     "3643250": {
-      "rank": 4951,
+      "rank": 4950,
       "estimate": "<7k",
       "name": "Chiklet's Human Products"
     },
@@ -95,17 +95,17 @@
       "name": "Solbrand"
     },
     "4024670": {
-      "rank": 5174,
+      "rank": 5177,
       "estimate": "<7k",
       "name": "Moanarchy"
     },
     "4327490": {
-      "rank": 2144,
+      "rank": 2145,
       "estimate": "7k+",
       "name": "Alarial's Blessing"
     },
     "4731000": {
-      "rank": 5234,
+      "rank": 5225,
       "estimate": "<7k",
       "name": "Steel Platoon"
     },
@@ -115,12 +115,12 @@
       "name": "Fish & Ships"
     },
     "5219390": {
-      "rank": 4719,
+      "rank": 4717,
       "estimate": "<7k",
       "name": "Lust Case"
     },
     "5231510": {
-      "rank": 3988,
+      "rank": 3916,
       "estimate": "<7k",
       "name": "SCRAP THE GIANT"
     },
@@ -128,6 +128,11 @@
       "rank": 5458,
       "estimate": "<7k",
       "name": "Bondoq: Desktop Gunners"
+    },
+    "5791010": {
+      "rank": 5493,
+      "estimate": "<7k",
+      "name": "Hackusation - Ban Your Friends"
     }
   }
 }
