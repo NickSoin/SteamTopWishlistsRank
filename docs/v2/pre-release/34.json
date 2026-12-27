@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-27T06:13:01.918Z",
-  "entryCount": 36,
+  "updatedAt": "2026-12-27T17:06:24.757Z",
+  "entryCount": 37,
   "entries": {
     "606160": {
       "rank": 145,
@@ -184,6 +184,13 @@
       "name": "Warhammer 40,000: Rogue Trader - Void Shadows",
       "releaseDate": "2024-09-24",
       "source": "historical"
+    },
+    "3673110": {
+      "rank": 5407,
+      "estimate": "<7k",
+      "name": "Backrooms: Prop Hunt",
+      "releaseDate": "2026-12-27",
+      "source": "tracked"
     },
     "3688130": {
       "rank": 643,

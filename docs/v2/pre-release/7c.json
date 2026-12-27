@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-27T06:13:01.918Z",
-  "entryCount": 61,
+  "updatedAt": "2026-12-27T17:06:24.757Z",
+  "entryCount": 62,
   "entries": {
     "748020": {
       "rank": 911,
@@ -316,6 +316,13 @@
       "estimate": "<7k",
       "name": "Explosiovania",
       "releaseDate": "2026-11-12",
+      "source": "tracked"
+    },
+    "3791760": {
+      "rank": 9401,
+      "estimate": "<7k",
+      "name": "Your Fox Wife",
+      "releaseDate": "2026-12-27",
       "source": "tracked"
     },
     "4002270": {
