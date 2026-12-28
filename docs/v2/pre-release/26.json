@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-28T07:17:02.885Z",
-  "entryCount": 40,
+  "updatedAt": "2026-12-28T21:22:51.962Z",
+  "entryCount": 41,
   "entries": {
     "758690": {
       "rank": 7,
@@ -207,6 +207,13 @@
       "estimate": "15k+",
       "name": "Horns of Deliverance",
       "releaseDate": "2026-10-12",
+      "source": "tracked"
+    },
+    "4154290": {
+      "rank": 8909,
+      "estimate": "<7k",
+      "name": "REC in Peace",
+      "releaseDate": "2026-12-28",
       "source": "tracked"
     },
     "4218620": {

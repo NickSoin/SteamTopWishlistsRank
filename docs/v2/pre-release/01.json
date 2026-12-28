@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-28T07:17:02.885Z",
-  "entryCount": 46,
+  "updatedAt": "2026-12-28T21:22:51.962Z",
+  "entryCount": 47,
   "entries": {
     "427410": {
       "rank": 31,
@@ -282,6 +282,13 @@
       "estimate": "40k+",
       "name": "Warhammer 40,000: Darktide - Skitarii Class Deluxe Edition",
       "releaseDate": "2026-06-23",
+      "source": "tracked"
+    },
+    "4374750": {
+      "rank": 5820,
+      "estimate": "<7k",
+      "name": "Bound By Fate - Cursed Soulmates",
+      "releaseDate": "2026-12-28",
       "source": "tracked"
     },
     "4424750": {

@@ -1,16 +1,16 @@
 {
   "schemaVersion": 2,
   "kind": "current",
-  "updatedAt": "2026-12-28T07:17:02.885Z",
-  "entryCount": 15,
+  "updatedAt": "2026-12-28T21:22:51.962Z",
+  "entryCount": 16,
   "entries": {
     "1143910": {
-      "rank": 3102,
+      "rank": 3104,
       "estimate": "<7k",
       "name": "DeathTower"
     },
     "1730460": {
-      "rank": 2749,
+      "rank": 2754,
       "estimate": "7k+",
       "name": "Nainai’s Recipe"
     },
@@ -20,64 +20,69 @@
       "name": "Might of Merchants"
     },
     "1784650": {
-      "rank": 3009,
+      "rank": 3012,
       "estimate": "<7k",
       "name": "BOSS FIGHTERS"
     },
     "1916800": {
-      "rank": 3571,
+      "rank": 3576,
       "estimate": "<7k",
       "name": "More Ore - The Incremental Idle RPG"
     },
     "1977100": {
-      "rank": 4790,
+      "rank": 4794,
       "estimate": "<7k",
       "name": "Timeless Heart VR"
     },
     "2344680": {
-      "rank": 3926,
+      "rank": 3929,
       "estimate": "<7k",
       "name": "Super VHS"
     },
     "2559370": {
-      "rank": 533,
+      "rank": 534,
       "estimate": "40k+",
       "name": "The Scramble Vice"
     },
     "3235570": {
-      "rank": 5535,
+      "rank": 5544,
       "estimate": "<7k",
       "name": "How Was Your Day?"
     },
     "3253930": {
-      "rank": 3181,
+      "rank": 3184,
       "estimate": "<7k",
       "name": "Rhythm Hotel"
     },
     "3604040": {
-      "rank": 5722,
+      "rank": 5720,
       "estimate": "<7k",
       "name": "Occult Trap"
     },
     "3722090": {
-      "rank": 2365,
+      "rank": 2368,
       "estimate": "7k+",
       "name": "Parasensor"
     },
     "3772190": {
-      "rank": 1210,
+      "rank": 1209,
       "estimate": "25k+",
       "name": "HALLOW BLADE"
     },
     "4119440": {
-      "rank": 4057,
+      "rank": 4058,
       "estimate": "<7k",
       "name": "Sker: The Bleeding Veil"
     },
     "4474280": {
-      "rank": 4665,
+      "rank": 4661,
       "estimate": "<7k",
       "name": "HOSHiN ENGi Re:surrection"
+    },
+    "5547240": {
+      "rank": 5472,
+      "estimate": "<7k",
+      "name": "Kill A Million Zombies"
     }
   }
 }
