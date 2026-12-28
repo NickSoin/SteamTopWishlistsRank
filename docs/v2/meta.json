@@ -3,17 +3,17 @@
   "shardAlgorithm": "fnv1a32-low8",
   "shardCount": 256,
   "trackingSince": "2026-05-15",
-  "generatedAt": "2026-12-28T00:09:14.542Z",
+  "generatedAt": "2026-12-28T07:17:02.885Z",
   "current": {
-    "updatedAt": "2026-12-28T00:09:14.542Z",
-    "entryCount": 5863
+    "updatedAt": "2026-12-28T07:17:02.885Z",
+    "entryCount": 5866
   },
   "released": {
-    "updatedAt": "2026-12-28T00:09:14.542Z",
-    "entryCount": 4613
+    "updatedAt": "2026-12-28T07:17:02.885Z",
+    "entryCount": 4615
   },
   "preRelease": {
-    "updatedAt": "2026-12-28T00:09:14.542Z",
-    "entryCount": 10750
+    "updatedAt": "2026-12-28T07:17:02.885Z",
+    "entryCount": 10752
   }
 }

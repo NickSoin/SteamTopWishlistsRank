@@ -1,26 +1,31 @@
 {
   "schemaVersion": 2,
   "kind": "current",
-  "updatedAt": "2026-12-28T00:09:14.542Z",
-  "entryCount": 17,
+  "updatedAt": "2026-12-28T07:17:02.885Z",
+  "entryCount": 18,
   "entries": {
     "904510": {
       "rank": 1432,
       "estimate": "25k+",
       "name": "ARTIFICIAL"
     },
+    "1418380": {
+      "rank": 3905,
+      "estimate": "<7k",
+      "name": "Forester Simulator"
+    },
     "1707680": {
-      "rank": 1033,
+      "rank": 1034,
       "estimate": "25k+",
       "name": "Referee Simulator"
     },
     "1890780": {
-      "rank": 1819,
+      "rank": 1821,
       "estimate": "15k+",
       "name": "Szrot"
     },
     "2118890": {
-      "rank": 1741,
+      "rank": 1742,
       "estimate": "15k+",
       "name": "Backrooms VHS"
     },
@@ -30,7 +35,7 @@
       "name": "Stormbinders"
     },
     "2229910": {
-      "rank": 2490,
+      "rank": 2491,
       "estimate": "7k+",
       "name": "Demiurgos"
     },
@@ -45,32 +50,32 @@
       "name": "Home Wars: Battlefield"
     },
     "3398880": {
-      "rank": 3342,
+      "rank": 3345,
       "estimate": "<7k",
       "name": "Castle V Castle"
     },
     "3570350": {
-      "rank": 2478,
+      "rank": 2479,
       "estimate": "7k+",
       "name": "Silkgrove"
     },
     "3730680": {
-      "rank": 2692,
+      "rank": 2693,
       "estimate": "7k+",
       "name": "Table Tactics: physics-driven tabletop battles"
     },
     "3746560": {
-      "rank": 1608,
+      "rank": 1609,
       "estimate": "15k+",
       "name": "Ethernia"
     },
     "3798840": {
-      "rank": 2282,
+      "rank": 2283,
       "estimate": "7k+",
       "name": "Reytrieve Odyssey"
     },
     "4060650": {
-      "rank": 4593,
+      "rank": 4590,
       "estimate": "<7k",
       "name": "Serena: Yellow Creek"
     },
@@ -80,12 +85,12 @@
       "name": "Cartel Pilots Wanted"
     },
     "4683260": {
-      "rank": 497,
+      "rank": 498,
       "estimate": "80k+",
       "name": "Project Rabbit"
     },
     "4940800": {
-      "rank": 5616,
+      "rank": 5619,
       "estimate": "<7k",
       "name": "Global Plates"
     }

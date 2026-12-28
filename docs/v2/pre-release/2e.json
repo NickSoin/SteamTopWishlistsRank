@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-28T00:09:14.542Z",
-  "entryCount": 29,
+  "updatedAt": "2026-12-28T07:17:02.885Z",
+  "entryCount": 30,
   "entries": {
     "1167820": {
       "rank": 635,
@@ -200,6 +200,13 @@
       "estimate": "25k+",
       "name": "HOOD",
       "releaseDate": "2026-11-27",
+      "source": "tracked"
+    },
+    "5282060": {
+      "rank": 5737,
+      "estimate": "<7k",
+      "name": "Fashion Mall Story",
+      "releaseDate": "2026-12-27",
       "source": "tracked"
     },
     "5526900": {

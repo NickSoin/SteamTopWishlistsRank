@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-28T00:09:14.542Z",
-  "entryCount": 46,
+  "updatedAt": "2026-12-28T07:17:02.885Z",
+  "entryCount": 47,
   "entries": {
     "315210": {
       "rank": 48,
@@ -236,6 +236,13 @@
       "name": "Innocent Grape",
       "releaseDate": "2024-06-21",
       "source": "historical"
+    },
+    "3222720": {
+      "rank": 3995,
+      "estimate": "<7k",
+      "name": "Dawn of the Abyss",
+      "releaseDate": "2026-12-27",
+      "source": "tracked"
     },
     "3573190": {
       "rank": 4590,
