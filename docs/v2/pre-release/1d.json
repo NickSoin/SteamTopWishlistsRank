@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-29T07:28:59.804Z",
-  "entryCount": 40,
+  "updatedAt": "2026-12-29T18:20:14.749Z",
+  "entryCount": 41,
   "entries": {
     "666150": {
       "rank": 48,
@@ -219,6 +219,13 @@
       "estimate": "<7k",
       "name": "Home Store Simulator",
       "releaseDate": "2026-08-17",
+      "source": "tracked"
+    },
+    "4482970": {
+      "rank": 5775,
+      "estimate": "<7k",
+      "name": "Overbooked",
+      "releaseDate": "2026-12-29",
       "source": "tracked"
     },
     "4527190": {
