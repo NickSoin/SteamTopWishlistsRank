@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-28T21:22:51.962Z",
-  "entryCount": 30,
+  "updatedAt": "2026-12-29T07:28:59.804Z",
+  "entryCount": 31,
   "entries": {
     "898890": {
       "rank": 231,
@@ -184,6 +184,13 @@
       "estimate": "80k+",
       "name": "STAGE TOUR",
       "releaseDate": "2026-12-09",
+      "source": "tracked"
+    },
+    "4560870": {
+      "rank": 8802,
+      "estimate": "<7k",
+      "name": "ガッチャ！サバイバー",
+      "releaseDate": "2026-12-28",
       "source": "tracked"
     },
     "4599470": {
