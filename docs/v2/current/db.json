@@ -1,26 +1,26 @@
 {
   "schemaVersion": 2,
   "kind": "current",
-  "updatedAt": "2026-12-29T18:20:14.749Z",
-  "entryCount": 24,
+  "updatedAt": "2026-12-30T01:33:43.765Z",
+  "entryCount": 25,
   "entries": {
     "801140": {
-      "rank": 3340,
+      "rank": 3346,
       "estimate": "<7k",
       "name": "Unitystation"
     },
     "1355060": {
-      "rank": 2402,
+      "rank": 2405,
       "estimate": "7k+",
       "name": "Supermarket Manager"
     },
     "1657050": {
-      "rank": 4540,
+      "rank": 4542,
       "estimate": "<7k",
       "name": "Worlds Of The Future"
     },
     "1700930": {
-      "rank": 2510,
+      "rank": 2511,
       "estimate": "7k+",
       "name": "Furcifer's Fungeon"
     },
@@ -35,27 +35,27 @@
       "name": "Newton's Playground"
     },
     "2439770": {
-      "rank": 435,
+      "rank": 436,
       "estimate": "80k+",
       "name": "PROJECT MIX"
     },
     "2469560": {
-      "rank": 3631,
+      "rank": 3621,
       "estimate": "<7k",
       "name": "Cantos"
     },
     "2771630": {
-      "rank": 1372,
+      "rank": 1375,
       "estimate": "25k+",
       "name": "PRECOGNITION"
     },
     "2787060": {
-      "rank": 5183,
+      "rank": 5184,
       "estimate": "<7k",
       "name": "Another Hour Another Planet"
     },
     "2870250": {
-      "rank": 1252,
+      "rank": 1254,
       "estimate": "25k+",
       "name": "Layers Deep"
     },
@@ -70,22 +70,22 @@
       "name": "Wizard Cats"
     },
     "3301900": {
-      "rank": 4275,
+      "rank": 4279,
       "estimate": "<7k",
       "name": "VenusBlood RAGNAROK International"
     },
     "3564990": {
-      "rank": 1703,
+      "rank": 1702,
       "estimate": "15k+",
       "name": "Vale's Echo"
     },
     "3763470": {
-      "rank": 1319,
+      "rank": 1321,
       "estimate": "25k+",
       "name": "Wu-Tang: Rise of the Deceiver"
     },
     "4077550": {
-      "rank": 1749,
+      "rank": 1747,
       "estimate": "15k+",
       "name": "Mousetrap: Theft & Bondage"
     },
@@ -95,34 +95,39 @@
       "name": "Pikku Adventure"
     },
     "4530800": {
-      "rank": 1846,
+      "rank": 1844,
       "estimate": "15k+",
       "name": "Monster Cuisine"
     },
     "4534260": {
-      "rank": 5402,
+      "rank": 5399,
       "estimate": "<7k",
       "name": "Kodama: Slumber of the Gods"
     },
     "4668080": {
-      "rank": 4963,
+      "rank": 4962,
       "estimate": "<7k",
       "name": "VCR83"
     },
     "4970880": {
-      "rank": 4222,
+      "rank": 4221,
       "estimate": "<7k",
       "name": "Black Gold: Star KTV Affairs"
     },
     "5039980": {
-      "rank": 4143,
+      "rank": 4145,
       "estimate": "<7k",
       "name": "Chat, Should We Head Over There?"
     },
     "5473450": {
-      "rank": 3034,
+      "rank": 3036,
       "estimate": "<7k",
       "name": "Wonderful Neoran Valley"
+    },
+    "5548020": {
+      "rank": 5881,
+      "estimate": "<7k",
+      "name": "Dark Fantasy Vault"
     }
   }
 }
