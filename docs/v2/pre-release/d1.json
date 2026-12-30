@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-30T13:09:03.396Z",
-  "entryCount": 39,
+  "updatedAt": "2026-12-30T21:56:32.075Z",
+  "entryCount": 40,
   "entries": {
     "1091870": {
       "rank": 1362,
@@ -261,6 +261,13 @@
       "estimate": "80k+",
       "name": "DYNASTY WARRIORS 3: Complete Edition Remastered",
       "releaseDate": "2026-09-30",
+      "source": "tracked"
+    },
+    "3871030": {
+      "rank": 5784,
+      "estimate": "<7k",
+      "name": "Necromancer",
+      "releaseDate": "2026-12-30",
       "source": "tracked"
     },
     "3997240": {

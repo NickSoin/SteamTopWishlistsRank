@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-30T13:09:03.396Z",
-  "entryCount": 40,
+  "updatedAt": "2026-12-30T21:56:32.075Z",
+  "entryCount": 41,
   "entries": {
     "674140": {
       "rank": 537,
@@ -209,6 +209,13 @@
       "estimate": "80k+",
       "name": "Sovereign Tower",
       "releaseDate": "2026-08-06",
+      "source": "tracked"
+    },
+    "4313160": {
+      "rank": 3385,
+      "estimate": "<7k",
+      "name": "Castle of the Winds",
+      "releaseDate": "2026-12-30",
       "source": "tracked"
     },
     "4375230": {
