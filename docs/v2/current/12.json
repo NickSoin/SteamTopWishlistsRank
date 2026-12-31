@@ -1,11 +1,11 @@
 {
   "schemaVersion": 2,
   "kind": "current",
-  "updatedAt": "2026-12-30T21:56:32.075Z",
-  "entryCount": 14,
+  "updatedAt": "2026-12-31T07:06:37.226Z",
+  "entryCount": 15,
   "entries": {
     "1188870": {
-      "rank": 1959,
+      "rank": 1960,
       "estimate": "15k+",
       "name": "Earthbreakers"
     },
@@ -15,7 +15,7 @@
       "name": "Anitons"
     },
     "1621900": {
-      "rank": 4189,
+      "rank": 4190,
       "estimate": "<7k",
       "name": "Nightclub Manager: Violet Vibe"
     },
@@ -25,12 +25,12 @@
       "name": "Ashfall"
     },
     "2375790": {
-      "rank": 1336,
+      "rank": 1337,
       "estimate": "25k+",
       "name": "Aftergods"
     },
     "2463510": {
-      "rank": 4724,
+      "rank": 4726,
       "estimate": "<7k",
       "name": "Atlas Brave"
     },
@@ -45,14 +45,19 @@
       "name": "Inverted Journey"
     },
     "3253950": {
-      "rank": 4373,
+      "rank": 4377,
       "estimate": "<7k",
       "name": "Awaking Beauty"
     },
     "3620350": {
-      "rank": 3897,
+      "rank": 3898,
       "estimate": "<7k",
       "name": "Two Realms: Whispers from the Rift"
+    },
+    "3754350": {
+      "rank": 5891,
+      "estimate": "<7k",
+      "name": "WE ARE SO COOKED"
     },
     "3833280": {
       "rank": 528,
@@ -60,7 +65,7 @@
       "name": "Loulan: The Cursed Sand"
     },
     "4299520": {
-      "rank": 2358,
+      "rank": 2360,
       "estimate": "7k+",
       "name": "Those Who Rule 2"
     },
@@ -70,7 +75,7 @@
       "name": "Banana Airways"
     },
     "5598790": {
-      "rank": 1677,
+      "rank": 1673,
       "estimate": "15k+",
       "name": "ReStory: Chill Electronics Repairs - Commodore DLC"
     }

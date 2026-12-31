@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-30T21:56:32.075Z",
-  "entryCount": 38,
+  "updatedAt": "2026-12-31T07:06:37.226Z",
+  "entryCount": 39,
   "entries": {
     "950180": {
       "rank": 218,
@@ -207,6 +207,13 @@
       "estimate": "25k+",
       "name": "Lost Camp",
       "releaseDate": "2026-11-27",
+      "source": "tracked"
+    },
+    "4486230": {
+      "rank": 8766,
+      "estimate": "<7k",
+      "name": "Dig n Fight",
+      "releaseDate": "2026-12-30",
       "source": "tracked"
     },
     "4522150": {

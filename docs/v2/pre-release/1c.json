@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-30T21:56:32.075Z",
-  "entryCount": 36,
+  "updatedAt": "2026-12-31T07:06:37.226Z",
+  "entryCount": 37,
   "entries": {
     "897450": {
       "rank": 15,
@@ -219,6 +219,13 @@
       "estimate": "<7k",
       "name": "Virtual Karting",
       "releaseDate": "2026-12-25",
+      "source": "tracked"
+    },
+    "4733370": {
+      "rank": 3505,
+      "estimate": "<7k",
+      "name": "Dimension Contortion Lover!!",
+      "releaseDate": "2026-12-30",
       "source": "tracked"
     },
     "4734560": {
