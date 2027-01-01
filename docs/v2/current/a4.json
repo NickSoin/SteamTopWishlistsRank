@@ -1,16 +1,16 @@
 {
   "schemaVersion": 2,
   "kind": "current",
-  "updatedAt": "2026-12-31T18:04:50.121Z",
-  "entryCount": 21,
+  "updatedAt": "2027-01-01T01:54:06.341Z",
+  "entryCount": 22,
   "entries": {
     "1415600": {
-      "rank": 2495,
+      "rank": 2496,
       "estimate": "7k+",
       "name": "Frequency: Chernobyl"
     },
     "1655750": {
-      "rank": 3864,
+      "rank": 3865,
       "estimate": "<7k",
       "name": "Uboat Mechanic Simulator"
     },
@@ -20,17 +20,17 @@
       "name": "Unawake"
     },
     "1993410": {
-      "rank": 3826,
+      "rank": 3828,
       "estimate": "<7k",
       "name": "Laws of Nadragia"
     },
     "2675650": {
-      "rank": 317,
+      "rank": 318,
       "estimate": "80k+",
       "name": "Decrepit"
     },
     "3301350": {
-      "rank": 3128,
+      "rank": 3133,
       "estimate": "<7k",
       "name": "Sleep Well Cemetery"
     },
@@ -45,7 +45,7 @@
       "name": "Magnavis"
     },
     "3539320": {
-      "rank": 2846,
+      "rank": 2847,
       "estimate": "7k+",
       "name": "Scribble Wolf"
     },
@@ -60,22 +60,22 @@
       "name": "LANDLORD"
     },
     "3818090": {
-      "rank": 1607,
+      "rank": 1611,
       "estimate": "15k+",
       "name": "Haunted Room! Urami-chan"
     },
     "3998040": {
-      "rank": 3725,
+      "rank": 3714,
       "estimate": "<7k",
       "name": "Fossilfuel 3"
     },
     "4099630": {
-      "rank": 1151,
+      "rank": 1152,
       "estimate": "25k+",
       "name": "Tiling Town"
     },
     "4144420": {
-      "rank": 2235,
+      "rank": 2233,
       "estimate": "7k+",
       "name": "Ghosts in the City"
     },
@@ -85,17 +85,17 @@
       "name": "Last Night Last Call"
     },
     "4260290": {
-      "rank": 4803,
+      "rank": 4809,
       "estimate": "<7k",
       "name": "Wonderful Body Wanted"
     },
     "4462580": {
-      "rank": 1170,
+      "rank": 1171,
       "estimate": "25k+",
       "name": "BLIGHTEN"
     },
     "4597950": {
-      "rank": 2631,
+      "rank": 2630,
       "estimate": "7k+",
       "name": "Tower Tanks"
     },
@@ -105,9 +105,14 @@
       "name": "War Fantasy"
     },
     "5148890": {
-      "rank": 5172,
+      "rank": 5174,
       "estimate": "<7k",
       "name": "Simpcity NTR"
+    },
+    "5528980": {
+      "rank": 5902,
+      "estimate": "<7k",
+      "name": "Hexfire"
     }
   }
 }

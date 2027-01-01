@@ -1,21 +1,21 @@
 {
   "schemaVersion": 2,
   "kind": "current",
-  "updatedAt": "2026-12-31T18:04:50.121Z",
-  "entryCount": 17,
+  "updatedAt": "2027-01-01T01:54:06.341Z",
+  "entryCount": 18,
   "entries": {
     "887680": {
-      "rank": 4872,
+      "rank": 4874,
       "estimate": "<7k",
       "name": "不当英雄ROGUELIKE HERO"
     },
     "893670": {
-      "rank": 4067,
+      "rank": 4069,
       "estimate": "<7k",
       "name": "Silent Night"
     },
     "1176330": {
-      "rank": 5440,
+      "rank": 5443,
       "estimate": "<7k",
       "name": "Your Principal"
     },
@@ -35,12 +35,12 @@
       "name": "Slime 64"
     },
     "2017120": {
-      "rank": 3681,
+      "rank": 3680,
       "estimate": "<7k",
       "name": "Nowhere Manor"
     },
     "2334320": {
-      "rank": 1851,
+      "rank": 1850,
       "estimate": "15k+",
       "name": "The Rising Cult"
     },
@@ -50,7 +50,7 @@
       "name": "Arisen Force: Vonimir"
     },
     "2437940": {
-      "rank": 2208,
+      "rank": 2209,
       "estimate": "7k+",
       "name": "Crossroads Inn 2 - Tavern Manager"
     },
@@ -60,7 +60,7 @@
       "name": "Thalassophobia"
     },
     "2511600": {
-      "rank": 5654,
+      "rank": 5657,
       "estimate": "<7k",
       "name": "TERRE・Scramble！"
     },
@@ -70,24 +70,29 @@
       "name": "MonCraft 199X"
     },
     "4139200": {
-      "rank": 1951,
+      "rank": 1950,
       "estimate": "15k+",
       "name": "Prism 2033"
     },
     "4155970": {
-      "rank": 3846,
+      "rank": 3845,
       "estimate": "<7k",
       "name": "Chrono Seoul"
     },
     "4511570": {
-      "rank": 5466,
+      "rank": 5471,
       "estimate": "<7k",
       "name": "HOLO-KINGDOM"
     },
     "4590810": {
-      "rank": 3719,
+      "rank": 3716,
       "estimate": "<7k",
       "name": "Old China: Strange Tales"
+    },
+    "5696690": {
+      "rank": 5884,
+      "estimate": "<7k",
+      "name": "Crawl to Raydan"
     }
   }
 }

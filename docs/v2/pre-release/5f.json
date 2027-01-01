@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2026-12-31T18:04:50.121Z",
-  "entryCount": 31,
+  "updatedAt": "2027-01-01T01:54:06.341Z",
+  "entryCount": 32,
   "entries": {
     "1194810": {
       "rank": 21,
@@ -138,6 +138,13 @@
       "name": "I Am Cat",
       "releaseDate": "2024-12-05",
       "source": "historical"
+    },
+    "3223200": {
+      "rank": 9790,
+      "estimate": "<7k",
+      "name": "The Tower to God",
+      "releaseDate": "2026-12-31",
+      "source": "tracked"
     },
     "3613690": {
       "rank": 9007,
