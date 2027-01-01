@@ -1,36 +1,36 @@
 {
   "schemaVersion": 2,
   "kind": "current",
-  "updatedAt": "2027-01-01T01:54:06.341Z",
-  "entryCount": 32,
+  "updatedAt": "2027-01-01T14:19:04.955Z",
+  "entryCount": 33,
   "entries": {
     "858200": {
-      "rank": 5748,
+      "rank": 5747,
       "estimate": "<7k",
       "name": "Scratch The Cat"
     },
     "913170": {
-      "rank": 5575,
+      "rank": 5569,
       "estimate": "<7k",
       "name": "LetsGal"
     },
     "1026220": {
-      "rank": 4537,
+      "rank": 4539,
       "estimate": "<7k",
       "name": "Knights Province"
     },
     "1222150": {
-      "rank": 3433,
+      "rank": 3435,
       "estimate": "<7k",
       "name": "Her War"
     },
     "1285720": {
-      "rank": 2477,
+      "rank": 2478,
       "estimate": "7k+",
       "name": "The Hauntings"
     },
     "1303400": {
-      "rank": 1754,
+      "rank": 1753,
       "estimate": "15k+",
       "name": "Whisker Squadron: Untitled Space Game"
     },
@@ -40,37 +40,37 @@
       "name": "We Harvest Shadows"
     },
     "2052710": {
-      "rank": 3069,
+      "rank": 3073,
       "estimate": "<7k",
       "name": "Hello Again"
     },
     "2321890": {
-      "rank": 2096,
+      "rank": 2093,
       "estimate": "7k+",
       "name": "Swordeye"
     },
     "2356360": {
-      "rank": 867,
+      "rank": 866,
       "estimate": "40k+",
       "name": "Build the Garden of Easden"
     },
     "2374540": {
-      "rank": 1397,
+      "rank": 1396,
       "estimate": "25k+",
       "name": "DeadRoot"
     },
     "3058740": {
-      "rank": 3627,
+      "rank": 3628,
       "estimate": "<7k",
       "name": "Odds Chronicles"
     },
     "3105190": {
-      "rank": 2761,
+      "rank": 2762,
       "estimate": "7k+",
       "name": "CHILDREN OF SATURN"
     },
     "3196640": {
-      "rank": 960,
+      "rank": 955,
       "estimate": "40k+",
       "name": "SUPERIOT"
     },
@@ -90,32 +90,32 @@
       "name": "Papa Needs a Headshot"
     },
     "3850670": {
-      "rank": 2913,
+      "rank": 2914,
       "estimate": "7k+",
       "name": "HAUNTED: Escape the Dollhouse"
     },
     "3872160": {
-      "rank": 2605,
+      "rank": 2603,
       "estimate": "7k+",
       "name": "Envido"
     },
     "3872810": {
-      "rank": 5401,
+      "rank": 5400,
       "estimate": "<7k",
       "name": "Mythic Yi"
     },
     "3919810": {
-      "rank": 1631,
+      "rank": 1629,
       "estimate": "15k+",
       "name": "Moulder"
     },
     "4048250": {
-      "rank": 4649,
+      "rank": 4647,
       "estimate": "<7k",
       "name": "Jiří Kára Simulátor"
     },
     "4188680": {
-      "rank": 2083,
+      "rank": 2084,
       "estimate": "7k+",
       "name": "Walled Haven"
     },
@@ -125,17 +125,17 @@
       "name": "Scars of Honor"
     },
     "4363380": {
-      "rank": 1888,
+      "rank": 1887,
       "estimate": "15k+",
       "name": "Wicked Delights"
     },
     "4441950": {
-      "rank": 1509,
+      "rank": 1507,
       "estimate": "15k+",
       "name": "Aliens Took My Stuff"
     },
     "4450440": {
-      "rank": 3867,
+      "rank": 3868,
       "estimate": "<7k",
       "name": "Crown Warden"
     },
@@ -150,12 +150,12 @@
       "name": "Haunted Attractions Inc."
     },
     "4787210": {
-      "rank": 1682,
+      "rank": 1680,
       "estimate": "15k+",
       "name": "Sunny Island"
     },
     "4970830": {
-      "rank": 4968,
+      "rank": 4956,
       "estimate": "<7k",
       "name": "Villion:Code"
     },
@@ -163,6 +163,11 @@
       "rank": 3010,
       "estimate": "<7k",
       "name": "Solar Imperium"
+    },
+    "5592570": {
+      "rank": 5873,
+      "estimate": "<7k",
+      "name": "A Skeleton Game"
     }
   }
 }

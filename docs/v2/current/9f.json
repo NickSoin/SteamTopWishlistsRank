@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "current",
-  "updatedAt": "2027-01-01T01:54:06.341Z",
-  "entryCount": 14,
+  "updatedAt": "2027-01-01T14:19:04.955Z",
+  "entryCount": 15,
   "entries": {
     "2109770": {
       "rank": 8,
@@ -10,7 +10,7 @@
       "name": "Kingmakers"
     },
     "2116860": {
-      "rank": 5854,
+      "rank": 5853,
       "estimate": "<7k",
       "name": "Crimerunner"
     },
@@ -35,7 +35,7 @@
       "name": "Local Supermarket Tycoon"
     },
     "3334760": {
-      "rank": 1341,
+      "rank": 1340,
       "estimate": "25k+",
       "name": "Awaysis"
     },
@@ -45,34 +45,39 @@
       "name": "The Twilight Project"
     },
     "3965580": {
-      "rank": 3957,
+      "rank": 3960,
       "estimate": "<7k",
       "name": "卦藏千相：六爻卷"
     },
     "4181040": {
-      "rank": 2972,
+      "rank": 2973,
       "estimate": "7k+",
       "name": "Immortal Rebirth"
     },
     "4480080": {
-      "rank": 2858,
+      "rank": 2855,
       "estimate": "7k+",
       "name": "Scream Operator: Haunted House Manager"
     },
     "4518240": {
-      "rank": 496,
+      "rank": 497,
       "estimate": "80k+",
       "name": "Commie Bobrs"
     },
     "4660170": {
-      "rank": 1518,
+      "rank": 1514,
       "estimate": "15k+",
       "name": "Witch Shop Simulator"
     },
     "4785910": {
-      "rank": 3259,
+      "rank": 3260,
       "estimate": "<7k",
       "name": "Meowstead"
+    },
+    "4920690": {
+      "rank": 5766,
+      "estimate": "<7k",
+      "name": "Rigor Movers"
     }
   }
 }

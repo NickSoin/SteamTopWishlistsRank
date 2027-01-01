@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2027-01-01T01:54:06.341Z",
-  "entryCount": 43,
+  "updatedAt": "2027-01-01T14:19:04.955Z",
+  "entryCount": 44,
   "entries": {
     "1170080": {
       "rank": 986,
@@ -289,6 +289,13 @@
       "estimate": "<7k",
       "name": "How to grow a man : Turning Chumps to Hunks",
       "releaseDate": "2026-11-16",
+      "source": "tracked"
+    },
+    "4902130": {
+      "rank": 4702,
+      "estimate": "<7k",
+      "name": "崇祯模拟器",
+      "releaseDate": "2027-01-01",
       "source": "tracked"
     },
     "5053040": {

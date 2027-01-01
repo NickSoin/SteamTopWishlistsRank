@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2027-01-01T01:54:06.341Z",
-  "entryCount": 58,
+  "updatedAt": "2027-01-01T14:19:04.955Z",
+  "entryCount": 59,
   "entries": {
     "619390": {
       "rank": 926,
@@ -386,6 +386,13 @@
       "estimate": "<7k",
       "name": "Suika Game",
       "releaseDate": "2026-07-26",
+      "source": "tracked"
+    },
+    "4572930": {
+      "rank": 9115,
+      "estimate": "<7k",
+      "name": "Just More Doors : REFRAMED & REDACTED",
+      "releaseDate": "2027-01-01",
       "source": "tracked"
     },
     "4574820": {

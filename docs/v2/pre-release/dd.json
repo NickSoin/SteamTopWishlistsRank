@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "kind": "pre_release",
-  "updatedAt": "2027-01-01T01:54:06.341Z",
-  "entryCount": 43,
+  "updatedAt": "2027-01-01T14:19:04.955Z",
+  "entryCount": 44,
   "entries": {
     "615530": {
       "rank": 223,
@@ -221,6 +221,13 @@
       "estimate": "15k+",
       "name": "Last Breath 最后的气息",
       "releaseDate": "2026-08-27",
+      "source": "tracked"
+    },
+    "4362490": {
+      "rank": 2665,
+      "estimate": "7k+",
+      "name": "99 NIGHTS IN THE APOCALYPSE",
+      "releaseDate": "2027-01-01",
       "source": "tracked"
     },
     "4438540": {
