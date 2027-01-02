@@ -1,21 +1,21 @@
 {
   "schemaVersion": 2,
   "kind": "current",
-  "updatedAt": "2027-01-01T22:07:07.265Z",
-  "entryCount": 30,
+  "updatedAt": "2027-01-02T06:58:02.123Z",
+  "entryCount": 31,
   "entries": {
     "1126210": {
-      "rank": 3055,
+      "rank": 3059,
       "estimate": "<7k",
       "name": "the machine that BREATHES"
     },
     "1432340": {
-      "rank": 3592,
+      "rank": 3597,
       "estimate": "<7k",
       "name": "Loveland"
     },
     "1441100": {
-      "rank": 4508,
+      "rank": 4510,
       "estimate": "<7k",
       "name": "Anatine"
     },
@@ -25,12 +25,12 @@
       "name": "Fragile Existence"
     },
     "1961710": {
-      "rank": 5638,
+      "rank": 5642,
       "estimate": "<7k",
       "name": "Poker Warlords"
     },
     "1988900": {
-      "rank": 5609,
+      "rank": 5613,
       "estimate": "<7k",
       "name": "Cooking Crew"
     },
@@ -40,57 +40,57 @@
       "name": "Dig In"
     },
     "2556470": {
-      "rank": 512,
+      "rank": 513,
       "estimate": "40k+",
       "name": "Fantastic Haven"
     },
     "2741160": {
-      "rank": 5423,
+      "rank": 5428,
       "estimate": "<7k",
       "name": "Red Metal"
     },
     "2960750": {
-      "rank": 5605,
+      "rank": 5611,
       "estimate": "<7k",
       "name": "Skylark 64"
     },
     "2984460": {
-      "rank": 3469,
+      "rank": 3467,
       "estimate": "<7k",
       "name": "amFM"
     },
     "3027810": {
-      "rank": 2130,
+      "rank": 2134,
       "estimate": "7k+",
       "name": "Touhou Infinite Nocturne"
     },
     "3050210": {
-      "rank": 5409,
+      "rank": 5415,
       "estimate": "<7k",
       "name": "Exjanitor: Data Cleanup"
     },
     "3199500": {
-      "rank": 116,
+      "rank": 117,
       "estimate": "200k+",
       "name": "My Time at Evershine"
     },
     "3348690": {
-      "rank": 2805,
+      "rank": 2806,
       "estimate": "7k+",
       "name": "Lionhearts"
     },
     "3538440": {
-      "rank": 5408,
+      "rank": 5413,
       "estimate": "<7k",
       "name": "Fugue Shot: Minigame Roguelike"
     },
     "3571380": {
-      "rank": 5841,
+      "rank": 5854,
       "estimate": "<7k",
       "name": "Travel Pack!"
     },
     "3655040": {
-      "rank": 5242,
+      "rank": 5243,
       "estimate": "<7k",
       "name": "ESCAPE Protocol: Online"
     },
@@ -110,7 +110,7 @@
       "name": "Rural Cat Trails"
     },
     "4174160": {
-      "rank": 390,
+      "rank": 391,
       "estimate": "80k+",
       "name": "Project: Doors"
     },
@@ -120,32 +120,32 @@
       "name": "City Masterplan"
     },
     "4606560": {
-      "rank": 2693,
+      "rank": 2694,
       "estimate": "7k+",
       "name": "Finding Frankie 2"
     },
     "4623640": {
-      "rank": 3667,
+      "rank": 3669,
       "estimate": "<7k",
       "name": "I Died as a Virgin and My Sex Life Began Once I Became a Ghost!"
     },
     "4625350": {
-      "rank": 1405,
+      "rank": 1400,
       "estimate": "25k+",
       "name": "Pipe it: Sketchy Plumber Simulator"
     },
     "4830390": {
-      "rank": 5693,
+      "rank": 5700,
       "estimate": "<7k",
       "name": "Horny Nights"
     },
     "4856440": {
-      "rank": 1249,
+      "rank": 1243,
       "estimate": "25k+",
       "name": "RPG MAKER U2U"
     },
     "4898550": {
-      "rank": 2948,
+      "rank": 2949,
       "estimate": "7k+",
       "name": "Heat: Pedal to the Metal"
     },
@@ -153,6 +153,11 @@
       "rank": 1728,
       "estimate": "15k+",
       "name": "Projekt: Passion - Season 3"
+    },
+    "5455310": {
+      "rank": 5495,
+      "estimate": "<7k",
+      "name": "Grainlock: New Rift"
     }
   }
 }
